@@ -1,15 +1,7 @@
-// Paste into the browser console on a provider's deprecation page (or run it
-// through a browser automation tool). It prints every table as tab-separated
-// rows plus a sha256 of that text.
-//
-// Layout of the output:
-//   #<table number><TAB><nearest heading above the table>
-//   <table number><TAB><cell><TAB><cell>...
-// A cell that spans k rows starts with ^k^. Footnote superscripts become [^n].
-//
-// Save the "rows" text as data/sources/<provider>.tsv with no edits, and put
-// the sha256 in data/sources/sources.json. `python -m modelbom.build` refuses
-// to run if the file and the recorded hash don't match.
+// Run in the browser console on a provider's deprecation page.
+// Prints all tables as TSV plus a sha256 of that text.
+// Format: "#<n>\t<heading>" then "<n>\t<cell>\t<cell>...". ^k^ = rowspan k, [^n] = footnote.
+// Save the output as data/sources/<provider>.tsv as-is and put the hash in sources.json.
 
 (async () => {
   const root = document.querySelector("main") || document.body;

@@ -1,9 +1,6 @@
-"""Turn the markdown tables in a saved docs page into the same TSV layout the
-browser snippet produces, so every source goes through one kind of parser.
+"""Convert markdown tables to the same TSV format extract_tables.js outputs.
 
-Usage: python scripts/md_tables_to_tsv.py page.md > out.tsv
-
-Only tables are kept. Prose from the page is not stored in this repo.
+usage: python scripts/md_tables_to_tsv.py page.md > out.tsv
 """
 
 import re
@@ -23,7 +20,7 @@ def convert(text: str) -> str:
         if line.startswith("|"):
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if all(re.fullmatch(r"-+", c) for c in cells):
-                continue  # the |---|---| separator row
+                continue
             if not in_table:
                 table_no += 1
                 out.append(f"#{table_no}\t{section}")

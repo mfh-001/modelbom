@@ -1,8 +1,4 @@
-"""The shape of one calendar entry.
-
-Every entry must point back to the provider page it came from. If a value is
-not on that page, it stays empty. We never fill gaps with guesses.
-"""
+"""Calendar entry models. Anything not on the source page stays None."""
 
 from __future__ import annotations
 
@@ -13,17 +9,17 @@ from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
 
 class Status(str, Enum):
-    active = "active"            # no retirement announced
-    legacy = "legacy"            # provider says it will be retired, date may or may not be set
-    deprecated = "deprecated"    # retirement announced, still callable
-    rerouted = "rerouted"        # calls still succeed but go to a different model
-    retired = "retired"          # calls fail
+    active = "active"
+    legacy = "legacy"
+    deprecated = "deprecated"
+    rerouted = "rerouted"  # still works, but answered by a different model
+    retired = "retired"
 
 
 class DateKind(str, Enum):
-    exact = "exact"              # the provider gives a fixed date
-    not_before = "not_before"    # "not sooner than", the earliest possible date
-    none = "none"                # no date announced
+    exact = "exact"
+    not_before = "not_before"  # anthropic's "not sooner than"
+    none = "none"
 
 
 class Source(BaseModel):

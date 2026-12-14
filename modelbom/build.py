@@ -1,9 +1,4 @@
-"""Build data/calendar.json from the snapshots in data/sources.
-
-    python -m modelbom.build
-
-Fails loudly if a snapshot changed since it was captured or a row can't be read.
-"""
+"""python -m modelbom.build -> writes data/calendar.json and site/calendar.json"""
 
 from __future__ import annotations
 

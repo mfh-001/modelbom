@@ -22,7 +22,7 @@ def by_id(cal, key):
     return matches[0]
 
 
-# ---------- the snapshots are untouched ----------
+# snapshots
 
 def test_snapshots_match_capture_hashes():
     for src in json.loads((SOURCES / "sources.json").read_text()):
@@ -55,7 +55,7 @@ def test_committed_calendar_is_up_to_date(cal):
     assert committed == json.loads(cal.model_dump_json()), "run: python -m modelbom.build"
 
 
-# ---------- known values, checked by hand against the pages on 2026-12-14 ----------
+# values checked by hand against the live pages on 2026-12-14
 
 @pytest.mark.parametrize("key,status,date,replacement", [
     ("openai/gpt-4o", "deprecated", "2027-01-14", "gpt-6-luna"),
@@ -99,7 +99,7 @@ def test_openai_feature_rows_are_not_models(cal):
     assert not any(e.model_id == "Assistants API" for e in cal.entries)
 
 
-# ---------- helpers ----------
+# helpers
 
 def test_parse_date_formats():
     assert parse_date("Dec 11, 2026") == dt.date(2026, 12, 11)

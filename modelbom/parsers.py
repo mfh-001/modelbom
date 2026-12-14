@@ -1,11 +1,6 @@
-"""Turn extracted provider tables (data/sources/*.tsv) into calendar entries.
+"""Parsers for the captured provider tables in data/sources/*.tsv.
 
-Rules we follow everywhere:
-- A value comes from the source row or it stays empty.
-- When we derive something (for example "retired" because the shutdown date is
-  before the day we read the page), the rule is written next to the code and
-  shown on the site.
-- Rows we can't parse raise an error. They are never skipped silently.
+If a row doesn't look like we expect, raise. Don't skip it.
 """
 
 from __future__ import annotations
@@ -17,8 +12,6 @@ from dataclasses import dataclass, field
 from .schema import DateKind, Entry, Source, Status
 
 
-# ---------- reading the TSV snapshots ----------
-
 @dataclass
 class Table:
     number: int
@@ -26,15 +19,15 @@ class Table:
     header: list[str]
     rows: list[list[str]] = field(default_factory=list)
     raw: list[str] = field(default_factory=list)
-    # for rows that reuse cells from a row above (row span), the raw line those cells came from
+    # raw line the rowspan cells came from, if this row reused any
     span_origin: list[str | None] = field(default_factory=list)
 
 
 def read_tables(text: str) -> dict[int, Table]:
-    """Read the '#n<TAB>title' + 'n<TAB>cells' layout. Expands row spans marked ^k^."""
+    """Parse the TSV from extract_tables.js. Cells marked ^k^ span k rows."""
     tables: dict[int, Table] = {}
     titles: dict[int, str] = {}
-    pending: dict[int, list[tuple[int, str]]] = {}  # table -> [(rows_left, value)] per column
+    pending: dict[int, list[tuple[int, str]]] = {}  # per column: (rows left, value)
     origin: dict[int, str | None] = {}
     for line in text.split("\n"):
         if not line:
@@ -51,7 +44,7 @@ def read_tables(text: str) -> dict[int, Table]:
             pending[num] = [(0, "")] * len(cells)
             continue
         t = tables[num]
-        # rebuild full row: columns still covered by an earlier rowspan come first
+        # fill in columns still covered by a rowspan from above
         full: list[str] = []
         it = iter(cells)
         spans = pending[num]
@@ -78,8 +71,6 @@ def read_tables(text: str) -> dict[int, Table]:
     return tables
 
 
-# ---------- small helpers ----------
-
 FOOTNOTE = re.compile(r"\[\^(\d+)\]")
 
 
@@ -99,7 +90,7 @@ def parse_date(s: str) -> dt.date:
 
 
 def empty(s: str | None) -> bool:
-    return s is None or s.strip() in ("", "\u2014", "-", "N/A")  # \u2014 is the dash some pages use for "none"
+    return s is None or s.strip() in ("", "\u2014", "-", "N/A")  # azure uses an em dash for empty cells
 
 
 def clean_id_text(s: str) -> str:
@@ -131,10 +122,7 @@ class Ctx:
         return self.retrieved_at.date()
 
 
-# ---------- OpenAI ----------
-# Tables: "Upcoming deprecations" (status column), "Past deprecations".
-# Rows about features or endpoints (no `model-id` in backticks) are left out of the
-# model calendar for now.
+# openai: only the two model tables. feature/endpoint rows are skipped for now.
 
 def parse_openai(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     out: list[Entry] = []
@@ -150,8 +138,7 @@ def parse_openai(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
         for n, row in enumerate(t.rows):
             cell = row[i_model].strip()
             if not cell.startswith("`"):
-                # A feature, an endpoint, or something done *on* a model
-                # ("Fine-tuning on `ada`"). Not a model shutdown.
+                # feature/endpoint rows, or things like "Fine-tuning on `ada`"
                 continue
             ids = re.findall(r"`([^`]+)`", cell.split(" Historical price")[0])
             date_cell = row[i_date].replace("**", "").strip()
@@ -184,8 +171,7 @@ def parse_openai(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
                         if t.title == "Upcoming deprecations" else []),
                     source=ctx.source(t, n),
                 ))
-    # The same model can appear twice when OpenAI re-announced a date. Keep the
-    # later shutdown date and say so.
+    # gpt-4-0314 shows up twice with different dates. keep the later one.
     by_id: dict[str, Entry] = {}
     for e in out:
         prev = by_id.get(e.id)
@@ -201,9 +187,8 @@ def parse_openai(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     return list(by_id.values())
 
 
-# ---------- Anthropic ----------
-# Table 0 is the model status table. Later tables are the deprecation history,
-# which also lists the recommended replacement and older retired models.
+# anthropic: table 0 is the status table, the rest is deprecation history
+# (replacements + old models that aren't in table 0 anymore)
 
 def parse_anthropic(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     status_t = tables[0]
@@ -247,12 +232,12 @@ def parse_anthropic(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
         ))
         seen.add(mid)
 
-    # Older models only appear in the history tables.
+    # models that only show up in the history tables
     for mid, (replacement, t, n) in repl.items():
         if mid in seen:
             continue
         date = parse_date(t.rows[n][0])
-        # Derived: the retirement date is before the day we read the page.
+        # page doesn't give a status here, so go by the date
         status = Status.retired if date < ctx.read_on else Status.deprecated
         out.append(Entry(
             id=f"anthropic/{mid}",
@@ -270,12 +255,11 @@ def parse_anthropic(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     return out
 
 
-# ---------- Google (Gemini API) ----------
-# No status column. Rules:
-#   "No shutdown date announced"          -> active, no date
-#   "N/A" + replacement says "routes"     -> rerouted, no date
-#   a date + replacement says "route"     -> rerouted if the date has passed, else deprecated
-#   a date otherwise                      -> retired if passed, else deprecated
+# google: no status column, so:
+# no date announced -> active
+# N/A + "routes" note -> rerouted
+# date + "route" note -> rerouted once the date passes, deprecated before
+# date otherwise -> retired once passed, deprecated before
 
 def parse_google(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     out: dict[str, Entry] = {}
@@ -332,10 +316,8 @@ def parse_google(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     return list(out.values())
 
 
-# ---------- AWS Bedrock (legacy lifecycle page) ----------
-# Every model on this page is Legacy or past EOL. Dates can differ by region, so
-# each region group is its own entry. Rule: EOL date before the day we read the
-# page -> retired, otherwise legacy.
+# bedrock legacy page: everything is legacy or past EOL. dates differ by region,
+# so one entry per region group. past EOL -> retired, else legacy.
 
 def parse_bedrock(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     out: list[Entry] = []
@@ -381,11 +363,8 @@ def parse_bedrock(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     return out
 
 
-# ---------- Microsoft Foundry (Azure) ----------
-# Lifecycle labels on the page: GA, Preview, Legacy, Deprecated, Retired.
-# GA and Preview models still have a scheduled retirement date.
-# Fine-tuning schedules (the table with training/deployment dates) are not
-# included yet.
+# azure/foundry: GA and Preview models still have a retirement date.
+# fine-tuning table not handled yet.
 
 AZURE_STATUS = {"ga": Status.active, "preview": Status.active, "legacy": Status.legacy,
                 "deprecated": Status.deprecated, "retired": Status.retired}
@@ -397,7 +376,7 @@ def parse_azure(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     for t in tables.values():
         h = [c.lower() for c in t.header]
         if "lifecycle" not in h:
-            continue  # fine-tuning table
+            continue
         for n, row in enumerate(t.rows):
             model, version, life, date_s, repl = row
             date_s, notes_a = strip_footnotes(date_s)
