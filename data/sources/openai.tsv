@@ -1,0 +1,152 @@
+#0	Upcoming deprecations
+0	Shutdown date	Affected model	Status	Recommended replacement	Notice date
+0	**Dec 11, 2026**	`gpt-5`, `gpt-5-2025-08-07`	Deprecated	`gpt-6.2-sol`	Jun 11, 2026
+0	**Dec 11, 2026**	`gpt-5-mini`, `gpt-5-mini-2025-08-07`	Deprecated	`gpt-6.1-terra`	Jun 11, 2026
+0	**Dec 11, 2026**	`gpt-5-nano`, `gpt-5-nano-2025-08-07`	Deprecated	`gpt-6-luna`	Jun 11, 2026
+0	**Dec 11, 2026**	`gpt-5-pro`, `gpt-5-pro-2025-10-06`	Deprecated	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
+0	**Dec 11, 2026**	`o3`, `o3-2025-04-16`	Deprecated	`gpt-6.2-sol`	Jun 11, 2026
+0	**Dec 11, 2026**	`o3-pro`, `o3-pro-2025-06-10`	Deprecated	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
+0	**Jan 6, 2027**	`tts-1`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
+0	**Jan 6, 2027**	`tts-1-hd`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
+0	**Jan 6, 2027**	`gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
+0	**Jan 14, 2027**	`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`	Deprecated	`gpt-6-luna`	Oct 14, 2026
+0	**Jan 14, 2027**	`gpt-4o-mini`, `gpt-4o-mini-2024-07-18`	Deprecated	`gpt-6-luna`	Oct 14, 2026
+0	**Jan 14, 2027**	`gpt-4.1`, `gpt-4.1-2025-04-14`	Deprecated	`gpt-6-luna`	Oct 14, 2026
+0	**Jan 14, 2027**	`gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`	Deprecated	`gpt-6-luna`	Oct 14, 2026
+0	**Jan 20, 2027**	`gpt-realtime`, `gpt-realtime-2025-08-28`	Deprecated	`gpt-realtime-2.1`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-audio`, `gpt-audio-2025-08-28`	Deprecated	`gpt-audio-1.5`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-4o-audio`	Deprecated	`gpt-audio-1.5`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-4o-realtime`	Deprecated	`gpt-realtime-2.1`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`	Deprecated	`gpt-realtime-2.1-mini`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-audio-mini`, `gpt-audio-mini-2025-12-15`	Deprecated	`gpt-audio-1.5`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-4o-mini-realtime`	Deprecated	`gpt-realtime-2.1-mini`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-4o-mini-audio`	Deprecated	`gpt-audio-1.5`	Jul 20, 2026
+0	**Jan 20, 2027**	`gpt-4o-mini-transcribe-2025-03-20`	Deprecated	`gpt-4o-mini-transcribe-2025-12-15`	Jul 20, 2026
+0	**Feb 1, 2027**	`gpt-5.5-cyber-preview`	Deprecated	The most capable cyber model available to you.	Nov 5, 2026
+0	**Feb 10, 2027**	`gpt-image-2`, `gpt-image-2-2026-04-21`	Deprecated	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Nov 10, 2026
+0	**Feb 26, 2027**	`whisper-1`	Deprecated	`gpt-live-transcribe` or `gpt-transcribe`	Aug 26, 2026
+0	**Feb 26, 2027**	`gpt-4o-transcribe`	Deprecated	`gpt-live-transcribe` or `gpt-transcribe`	Aug 26, 2026
+0	**Feb 26, 2027**	`gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`	Deprecated	`gpt-live-transcribe` or `gpt-transcribe`	Aug 26, 2026
+0	**Feb 26, 2027**	`gpt-4o-transcribe-diarize`	Deprecated	`gpt-live-transcribe` or `gpt-transcribe`	Aug 26, 2026
+0	**Apr 1, 2027**	`gpt-5.3-codex`	Deprecated	`gpt-6.2-sol`	Oct 1, 2026
+0	**Apr 1, 2027**	`gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`	Deprecated	`gpt-6-luna`	Oct 1, 2026
+0	**Apr 1, 2027**	`gpt-5.1`, `gpt-5.1-2025-11-13`	Deprecated	`gpt-6.2-sol`	Oct 1, 2026
+0	**Jun 1, 2027**	`gpt-realtime-2`	Deprecated	`gpt-realtime-2.1`	Dec 1, 2026
+0	**Jun 1, 2027**	`gpt-live-1`	Deprecated	`gpt-live-1.1`	Dec 1, 2026
+#1	Feature and endpoint deprecations
+1	Shutdown date	Affected feature or endpoint	Status	Recommended replacement	Notice date
+1	**Dec 15, 2026**	Self-serve fine-tuning API and dashboard	Restricted access	See the [fine-tuning timeline](#update-to-openais-self-serve-fine-tuning).	May 7, 2026
+1	**Jan 11, 2027**	GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority`	Deprecated	The same models with EU data residency and Standard processing (`service_tier: default`), or the [GPT-6.2 model family](https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra.md).	Nov 18, 2026
+1	**Feb 26, 2027**	`/v1/audio/translations`	Deprecated	[`/v1/realtime/translations`](https://developers.openai.com/api/docs/guides/realtime-translation.md)	Aug 26, 2026
+#2	Update to OpenAI’s self-serve fine-tuning
+2	Endpoint	What changes
+2	`/jobs` and its subpaths	You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.
+2	`/checkpoints/{fine_tuned_model_checkpoint}/permissions` and its subpaths	Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place.
+2	`/alpha/graders/run` and `/alpha/graders/validate`	You can no longer run or validate standalone fine-tuning graders.
+2	`/model_limits`	You can no longer retrieve training limits through the API.
+#3	Update to OpenAI’s self-serve fine-tuning
+3	Date	Update
+3	May 7, 2026	Organizations that have never run a fine-tuning job can no longer create one.
+3	July 2, 2026	Organizations that haven’t run inference on a fine-tuned model in the past 60 days can no longer create training jobs.
+3	Dec 15, 2026	The self-serve fine-tuning API and the **Fine-tuning** tab in the Platform dashboard are no longer available.
+#4	Past deprecations
+4	Shutdown date	Affected model or feature	Listed replacement	Notice date
+4	**Dec 1, 2026**	`gpt-image-1-mini`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
+4	**Dec 1, 2026**	`gpt-image-1.5`, `gpt-image-1.5-2025-12-16`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
+4	**Dec 1, 2026**	`chatgpt-image-latest`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
+4	**Nov 30, 2026**	`/v1/prompts` and reusable prompt objects	[Move prompts into code](https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object.md)	Jun 3, 2026
+4	**Nov 30, 2026**	Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows	[Promptfoo](https://developers.openai.com/api/docs/guides/evals.md). [Fine-tuning](#update-to-openais-self-serve-fine-tuning)	Jun 3, 2026
+4	**Nov 30, 2026**	Agent Builder	[Agents SDK or ChatGPT Workspace Agents](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder.md)	Jun 3, 2026
+4	**Oct 23, 2026**	`gpt-3.5-turbo-0125`, `gpt-3.5-turbo`, `gpt-3.5-turbo-completions`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-4-0613`, `gpt-4`, `gpt-4-0613-completions`, `gpt-4-completions`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-4-1106-preview`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-completions`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-4.1-nano`, `gpt-4.1-nano-2025-04-14`	`gpt-5.6-luna`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-4o-2024-05-13`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`gpt-image-1`	`gpt-image-2.5-sunburst` or `gpt-image-2.5-flare`	Apr 22, 2026
+4	**Oct 23, 2026**	`o1-2024-12-17`, `o1`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`o1-pro-2025-03-19`, `o1-pro`	`gpt-5.6-sol` (`reasoning.mode: pro`)	Apr 22, 2026
+4	**Oct 23, 2026**	`o3-mini-2025-01-31`, `o3-mini`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Oct 23, 2026**	`ft-o4-mini-2025-04-16`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Oct 23, 2026**	`o4-mini-2025-04-16`, `o4-mini`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Oct 1, 2026**	`gpt-5.4-cyber`	The most capable cyber model available to you.	Sep 11, 2026
+4	**Sep 28, 2026**	`gpt-3.5-turbo-instruct`	`gpt-5.6-terra`	Sep 26, 2025
+4	**Sep 28, 2026**	`babbage-002`	`gpt-5.6-terra`	Sep 26, 2025
+4	**Sep 28, 2026**	`davinci-002`	`gpt-5.6-terra`	Sep 26, 2025
+4	**Sep 28, 2026**	`gpt-3.5-turbo-1106`	`gpt-5.6-terra`	Sep 26, 2025
+4	**Sep 24, 2026**	Videos API	No one-to-one replacement	Mar 24, 2026
+4	**Sep 24, 2026**	`sora-2`	No one-to-one replacement	Mar 24, 2026
+4	**Sep 24, 2026**	`sora-2-pro`	No one-to-one replacement	Mar 24, 2026
+4	**Sep 24, 2026**	`sora-2-2025-10-06`	No one-to-one replacement	Mar 24, 2026
+4	**Sep 24, 2026**	`sora-2-2025-12-08`	No one-to-one replacement	Mar 24, 2026
+4	**Sep 24, 2026**	`sora-2-pro-2025-10-06`	No one-to-one replacement	Mar 24, 2026
+4	**Aug 26, 2026**	Assistants API	Responses API and Conversations API ([migration guide](https://developers.openai.com/api/docs/assistants/migration.md))	Aug 26, 2025
+4	**Aug 10, 2026**	`gpt-5.2-chat-latest`	`gpt-5.6-sol`	May 8, 2026
+4	**Aug 10, 2026**	`gpt-5.3-chat-latest`	`gpt-5.6-sol`	May 8, 2026
+4	**Jul 23, 2026**	`computer-use-preview-2025-03-11`, `computer-use-preview`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-4o-mini-search-preview-2025-03-11`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-4o-search-preview-2025-03-11`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5-chat-latest`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5-codex`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5.1-chat-latest`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5.1-codex`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5.1-codex-max`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5.1-codex-mini`	`gpt-5.6-terra`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-audio-mini-2025-10-06`	`gpt-audio-1.5`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-realtime-mini-2025-10-06`	`gpt-realtime-2.1-mini`	Apr 22, 2026
+4	**Jul 23, 2026**	`o3-deep-research-2025-06-26`, `o3-deep-research`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`o4-mini-deep-research-2025-06-26`, `o4-mini-deep-research`	`gpt-5.6-sol`	Apr 22, 2026
+4	**Jul 23, 2026**	`gpt-5.2-codex`	`gpt-5.6-sol`	Apr 22, 2026
+4	**May 12, 2026**	`dall-e-2`	[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)	Nov 14, 2025
+4	**May 12, 2026**	`dall-e-3`	[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)	Nov 14, 2025
+4	**May 12, 2026**	OpenAI-Beta: realtime=v1	[Realtime API migration guide](https://developers.openai.com/api/docs/guides/realtime.md#beta-to-ga-migration)	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-realtime-preview`	`gpt-realtime-1.5`	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-realtime-preview-2025-06-03`	`gpt-realtime-1.5`	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-realtime-preview-2024-12-17`	`gpt-realtime-1.5`	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-mini-realtime-preview`	`gpt-realtime-mini`	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-audio-preview`	`gpt-audio-1.5`	Sep 15, 2025
+4	**May 7, 2026**	`gpt-4o-mini-audio-preview`	`gpt-audio-mini`	Sep 15, 2025
+4	**Mar 26, 2026**	`gpt-4-0314`	`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning	Sep 26, 2025
+4	**Mar 26, 2026**	`gpt-4-0125-preview` (including `gpt-4-turbo-preview` and `gpt-4-turbo-preview-completions`, which point to this snapshot)	`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning	Sep 26, 2025
+4	**Feb 17, 2026**	`chatgpt-4o-latest`	`gpt-5.1-chat-latest`	Nov 18, 2025
+4	**Feb 12, 2026**	`codex-mini-latest`	`gpt-5-codex-mini`	Nov 17, 2025
+4	**Oct 27, 2025**	`text-moderation-007`	`omni-moderation`	Apr 28, 2025
+4	**Oct 27, 2025**	`text-moderation-stable`	`omni-moderation`	Apr 28, 2025
+4	**Oct 27, 2025**	`text-moderation-latest`	`omni-moderation`	Apr 28, 2025
+4	**Oct 27, 2025**	`o1-mini`	`o4-mini`	Apr 28, 2025
+4	**Oct 10, 2025**	`gpt-4o-realtime-preview-2024-10-01`	`gpt-realtime-1.5`	Jun 10, 2025
+4	**Oct 10, 2025**	`gpt-4o-audio-preview-2024-10-01`	`gpt-audio-1.5`	Jun 10, 2025
+4	**Jul 28, 2025**	`o1-preview`	`o3`	Apr 28, 2025
+4	**Jul 14, 2025**	`gpt-4.5-preview`	`gpt-4.1`	Apr 14, 2025
+4	**Jun 6, 2025**	`gpt-4-32k` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens	`gpt-4o`	Jun 6, 2024
+4	**Jun 6, 2025**	`gpt-4-32k-0613` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens	`gpt-4o`	Jun 6, 2024
+4	**Jun 6, 2025**	`gpt-4-32k-0314` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens	`gpt-4o`	Jun 13, 2023
+4	**Dec 18, 2024**	OpenAI-Beta: assistants=v1	OpenAI-Beta: assistants=v2 ([migration guide](https://developers.openai.com/api/docs/assistants/migration.md))	Oct 2, 2024
+4	**Dec 6, 2024**	`gpt-4-vision-preview` Historical price $10.00 / 1M input tokens + $30 / 1M output tokens	`gpt-4o`	Jun 6, 2024
+4	**Dec 6, 2024**	`gpt-4-1106-vision-preview` Historical price $10.00 / 1M input tokens + $30 / 1M output tokens	`gpt-4o`	Jun 6, 2024
+4	**Oct 28, 2024**	New fine-tuning training on `babbage-002`	`gpt-4o-mini`	Aug 29, 2024
+4	**Oct 28, 2024**	New fine-tuning training on `davinci-002`	`gpt-4o-mini`	Aug 29, 2024
+4	**Sep 13, 2024**	`gpt-3.5-turbo-0613` Historical price $1.50 / 1M input tokens + $2.00 / 1M output tokens	`gpt-3.5-turbo`	Nov 6, 2023
+4	**Sep 13, 2024**	`gpt-3.5-turbo-16k-0613` Historical price $3.00 / 1M input tokens + $4.00 / 1M output tokens	`gpt-3.5-turbo`	Nov 6, 2023
+4	**Sep 13, 2024**	`gpt-3.5-turbo-0301` Historical price $15.00 / 1M input tokens + $20.00 / 1M output tokens	`gpt-3.5-turbo`	Jun 13, 2023
+4	**Jun 13, 2024** Earliest estimate	`gpt-4-0314` Historical price $30.00 / 1M input tokens + $60.00 / 1M output tokens	`gpt-4o`	Jun 13, 2023
+4	**Jan 4, 2024**	`/v1/fine-tunes`	`/v1/fine_tuning/jobs`	Aug 22, 2023
+4	**Jan 4, 2024**	`text-ada-001` Historical price $0.40 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-babbage-001` Historical price $0.50 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-curie-001` Historical price $2.00 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-davinci-001` Historical price $20.00 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-davinci-002` Historical price $20.00 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-davinci-003` Historical price $20.00 / 1M tokens	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`ada` Historical price $0.40 / 1M tokens	`babbage-002`	Jul 6, 2023
+4	**Jan 4, 2024**	`babbage` Historical price $0.50 / 1M tokens	`babbage-002`	Jul 6, 2023
+4	**Jan 4, 2024**	`curie` Historical price $2.00 / 1M tokens	`davinci-002`	Jul 6, 2023
+4	**Jan 4, 2024**	`davinci` Historical price $20.00 / 1M tokens	`davinci-002`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-davinci-002` (base GPT models)	`gpt-3.5-turbo-instruct`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-davinci-edit-001`	`gpt-4o`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-davinci-edit-001`	`gpt-4o`	Jul 6, 2023
+4	**Jan 4, 2024**	`/v1/edits`	`/v1/chat/completions`	Jul 6, 2023
+4	**Jan 4, 2024**	Fine-tuning on `ada` Training price $0.40 / 1M tokens. Usage price $1.60 / 1M tokens	`babbage-002`	Jul 6, 2023
+4	**Jan 4, 2024**	Fine-tuning on `babbage` Training price $0.60 / 1M tokens. Usage price $2.40 / 1M tokens	`babbage-002`	Jul 6, 2023
+4	**Jan 4, 2024**	Fine-tuning on `curie` Training price $3.00 / 1M tokens. Usage price $12.00 / 1M tokens	`davinci-002`	Jul 6, 2023
+4	**Jan 4, 2024**	Fine-tuning on `davinci` Training price $30.00 / 1M tokens. Usage price $120.00 / 1K tokens	`davinci-002`, `gpt-3.5-turbo`, `gpt-4o`	Jul 6, 2023
+4	**Jan 4, 2024**	<a id="first-generation-text-embedding-models

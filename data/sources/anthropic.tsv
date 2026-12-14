@@ -1,0 +1,60 @@
+0	API model name	Current state	Deprecated	Tentative retirement date
+0	claude-fable-5-2	Active	N/A	Not sooner than November 9, 2027
+0	claude-mythos-5-2	Active	N/A	Not sooner than November 9, 2027
+0	claude-fable-5-1	Active	N/A	Not sooner than September 1, 2027
+0	claude-mythos-5-1	Active	N/A	Not sooner than September 1, 2027
+0	claude-fable-5	Active	N/A	Not sooner than June 9, 2027
+0	claude-mythos-5	Active	N/A	Not sooner than June 9, 2027
+0	claude-mythos-preview	Deprecated	June 9, 2026	To be announced
+0	claude-opus-5-5	Active	N/A	Not sooner than September 22, 2027
+0	claude-opus-5	Active	N/A	Not sooner than July 24, 2027
+0	claude-opus-4-8	Active	N/A	Not sooner than May 28, 2027
+0	claude-opus-4-7	Active	N/A	Not sooner than April 16, 2027
+0	claude-opus-4-6	Active	N/A	Not sooner than February 5, 2027
+0	claude-opus-4-5-20251101	Deprecated	November 23, 2026	January 22, 2027
+0	claude-opus-4-1-20250805	Retired	June 5, 2026	August 5, 2026
+0	claude-opus-4-20250514	Retired	April 14, 2026	June 15, 2026
+0	claude-sonnet-5-5	Active	N/A	Not sooner than September 28, 2027
+0	claude-sonnet-5	Active	N/A	Not sooner than June 30, 2027
+0	claude-sonnet-4-6	Active	N/A	Not sooner than February 17, 2027
+0	claude-sonnet-4-5-20250929	Retired	September 30, 2026	November 30, 2026
+0	claude-sonnet-4-20250514	Retired	April 14, 2026	June 15, 2026
+0	claude-3-7-sonnet-20250219	Retired	October 28, 2025	February 19, 2026
+0	claude-haiku-5-5	Active	N/A	Not sooner than October 7, 2027
+0	claude-haiku-4-5-20251001	Active	N/A	Not sooner than October 15, 2026
+0	claude-3-5-haiku-20241022	Retired	December 19, 2025	February 19, 2026
+0	claude-3-haiku-20240307	Retired	February 19, 2026	April 20, 2026
+1	Retirement date	Deprecated model	Recommended replacement
+1	January 22, 2027	claude-opus-4-5-20251101	claude-opus-5-5
+2	Retirement date	Deprecated model	Recommended replacement
+2	November 30, 2026	claude-sonnet-4-5-20250929	claude-sonnet-5-5
+3	Retirement date	Deprecated model	Recommended replacement
+3	August 5, 2026	claude-opus-4-1-20250805	claude-opus-4-8
+4	Retirement date	Deprecated model	Recommended replacement
+4	June 15, 2026	claude-sonnet-4-20250514	claude-sonnet-5-5
+4	June 15, 2026	claude-opus-4-20250514	claude-opus-4-8
+5	Retirement date	Deprecated model	Recommended replacement
+5	April 20, 2026	claude-3-haiku-20240307	claude-haiku-4-5-20251001
+6	Retirement date	Deprecated model	Recommended replacement
+6	February 19, 2026	claude-3-5-haiku-20241022	claude-haiku-4-5-20251001
+7	Retirement date	Deprecated model	Recommended replacement
+7	February 19, 2026	claude-3-7-sonnet-20250219	claude-sonnet-5-5
+8	Retirement date	Deprecated model	Recommended replacement
+8	October 28, 2025	claude-3-5-sonnet-20240620	claude-sonnet-5-5
+8	October 28, 2025	claude-3-5-sonnet-20241022	claude-sonnet-5-5
+9	Retirement date	Deprecated model	Recommended replacement
+9	January 5, 2026	claude-3-opus-20240229	claude-opus-4-8
+10	Retirement date	Deprecated model	Recommended replacement
+10	July 21, 2025	claude-2.0	claude-opus-4-8
+10	July 21, 2025	claude-2.1	claude-opus-4-8
+10	July 21, 2025	claude-3-sonnet-20240229	claude-sonnet-5-5
+11	Retirement date	Deprecated model	Recommended replacement
+11	November 6, 2024	claude-1.0	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-1.1	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-1.2	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-1.3	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-instant-1.0	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-instant-1.1	claude-haiku-4-5-20251001
+11	November 6, 2024	claude-instant-1.2	claude-haiku-4-5-20251001
+12	Parameter	Status	Behavior	Recommended replacement
+12	temperature, top_p, top_k	Removed in API version 2026-10-21	Returns a 400 error. Earlier API versions return it when set to a non-default value on Claude 4.7 and later models and Claude Mythos Preview.	Omit and use prompting to guide model behavior.

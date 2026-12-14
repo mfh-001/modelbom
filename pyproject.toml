@@ -1,0 +1,20 @@
+[project]
+name = "modelbom"
+version = "0.1.0"
+description = "Shutdown dates for AI models, with a source for every date."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["modelbom"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

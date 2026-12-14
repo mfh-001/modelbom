@@ -1,0 +1,47 @@
+[
+  {
+    "key": "openai",
+    "platform": "OpenAI API",
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-14T17:55:00Z",
+    "snapshot": "openai.tsv",
+    "sha256_at_capture": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "method": "Read the page's markdown version in a browser; saved the page text to a file; scripts/md_tables_to_tsv.py kept only the tables. Full page text sha256: 32cbb3b8cd35c728b2d78205ff6eadace15180c95ef4001596f6ca2c5201ad50"
+  },
+  {
+    "key": "anthropic",
+    "platform": "Claude API and other Anthropic-operated platforms",
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "retrieved_at": "2026-12-14T17:56:00Z",
+    "snapshot": "anthropic.tsv",
+    "sha256_at_capture": "ad11244199cfd8badcc7725b5ffcaf80aea6e4bd8a666aba0cec5ddea9e88765",
+    "method": "An early version of scripts/extract_tables.js (no heading lines) run on the live page; sha256 computed in the browser and matched against this file."
+  },
+  {
+    "key": "google",
+    "platform": "Gemini API",
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-14T17:57:00Z",
+    "snapshot": "google.tsv",
+    "sha256_at_capture": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
+    "method": "An early version of scripts/extract_tables.js (heading lines left empty) run on the live page, which redirected to aistudio.google.com/docs/deprecations; sha256 computed in the browser and matched against this file."
+  },
+  {
+    "key": "aws-bedrock",
+    "platform": "Amazon Bedrock",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+    "retrieved_at": "2026-12-14T17:58:00Z",
+    "snapshot": "aws-bedrock.tsv",
+    "sha256_at_capture": "3fe699be59b739f890702500ca7d98d697e3e0417440c1f81765175c31d8d926",
+    "method": "An early version of scripts/extract_tables.js (no heading lines) run on the live page; sha256 computed in the browser and matched against this file. Covers models launched before Sep 7, 2026. Newer models list their dates on individual model cards, which are not collected yet."
+  },
+  {
+    "key": "azure",
+    "platform": "Microsoft Foundry",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "retrieved_at": "2026-12-14T17:58:30Z",
+    "snapshot": "azure.tsv",
+    "sha256_at_capture": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "method": "scripts/extract_tables.js run on the live page; sha256 computed in the browser and matched against this file. Fine-tuning schedules on the same page are not in the calendar yet."
+  }
+]
