@@ -4,7 +4,7 @@ Shutdown dates for the AI models in your code, with a source for every date.
 
 OpenAI, Anthropic, Google, AWS and Microsoft each publish retirement schedules on their own docs pages, in their own formats. When a model shuts down, calls to it fail, or in some cases quietly go to a different model. ModelBOM collects those schedules into one list you can search.
 
-Site: (link after first deploy)
+Site: https://modelbom.vercel.app
 
 ## What's in it
 
