@@ -1,11 +1,5 @@
 #0	Upcoming deprecations
 0	Shutdown date	Affected model	Status	Recommended replacement	Notice date
-0	**Dec 11, 2026**	`gpt-5`, `gpt-5-2025-08-07`	Deprecated	`gpt-6.2-sol`	Jun 11, 2026
-0	**Dec 11, 2026**	`gpt-5-mini`, `gpt-5-mini-2025-08-07`	Deprecated	`gpt-6.1-terra`	Jun 11, 2026
-0	**Dec 11, 2026**	`gpt-5-nano`, `gpt-5-nano-2025-08-07`	Deprecated	`gpt-6-luna`	Jun 11, 2026
-0	**Dec 11, 2026**	`gpt-5-pro`, `gpt-5-pro-2025-10-06`	Deprecated	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
-0	**Dec 11, 2026**	`o3`, `o3-2025-04-16`	Deprecated	`gpt-6.2-sol`	Jun 11, 2026
-0	**Dec 11, 2026**	`o3-pro`, `o3-pro-2025-06-10`	Deprecated	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
 0	**Jan 6, 2027**	`tts-1`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
 0	**Jan 6, 2027**	`tts-1-hd`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
 0	**Jan 6, 2027**	`gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`	Deprecated	`gpt-realtime-2.1-mini`	Oct 1, 2026
@@ -51,6 +45,12 @@
 3	Dec 15, 2026	The self-serve fine-tuning API and the **Fine-tuning** tab in the Platform dashboard are no longer available.
 #4	Past deprecations
 4	Shutdown date	Affected model or feature	Listed replacement	Notice date
+4	**Dec 11, 2026**	`gpt-5`, `gpt-5-2025-08-07`	`gpt-6.2-sol`	Jun 11, 2026
+4	**Dec 11, 2026**	`gpt-5-mini`, `gpt-5-mini-2025-08-07`	`gpt-6.1-terra`	Jun 11, 2026
+4	**Dec 11, 2026**	`gpt-5-nano`, `gpt-5-nano-2025-08-07`	`gpt-6-luna`	Jun 11, 2026
+4	**Dec 11, 2026**	`gpt-5-pro`, `gpt-5-pro-2025-10-06`	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
+4	**Dec 11, 2026**	`o3`, `o3-2025-04-16`	`gpt-6.2-sol`	Jun 11, 2026
+4	**Dec 11, 2026**	`o3-pro`, `o3-pro-2025-06-10`	`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API	Jun 11, 2026
 4	**Dec 1, 2026**	`gpt-image-1-mini`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
 4	**Dec 1, 2026**	`gpt-image-1.5`, `gpt-image-1.5-2025-12-16`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
 4	**Dec 1, 2026**	`chatgpt-image-latest`	`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`	Jun 2, 2026
@@ -149,4 +149,27 @@
 4	**Jan 4, 2024**	Fine-tuning on `babbage` Training price $0.60 / 1M tokens. Usage price $2.40 / 1M tokens	`babbage-002`	Jul 6, 2023
 4	**Jan 4, 2024**	Fine-tuning on `curie` Training price $3.00 / 1M tokens. Usage price $12.00 / 1M tokens	`davinci-002`	Jul 6, 2023
 4	**Jan 4, 2024**	Fine-tuning on `davinci` Training price $30.00 / 1M tokens. Usage price $120.00 / 1K tokens	`davinci-002`, `gpt-3.5-turbo`, `gpt-4o`	Jul 6, 2023
-4	**Jan 4, 2024**	<a id="first-generation-text-embedding-models
+4	**Jan 4, 2024**	`text-similarity-ada-001` Historical price $4.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-ada-doc-001` Historical price $4.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-ada-query-001` Historical price $4.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-search-ada-code-001` Historical price $4.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-search-ada-text-001` Historical price $4.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-similarity-babbage-001` Historical price $5.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-babbage-doc-001` Historical price $5.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-babbage-query-001` Historical price $5.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-search-babbage-code-001` Historical price $5.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`code-search-babbage-text-001` Historical price $5.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-similarity-curie-001` Historical price $20.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-curie-doc-001` Historical price $20.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-curie-query-001` Historical price $20.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-similarity-davinci-001` Historical price $200.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-davinci-doc-001` Historical price $200.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Jan 4, 2024**	`text-search-davinci-query-001` Historical price $200.00 / 1M tokens	`text-embedding-3-small`	Jul 6, 2023
+4	**Mar 23, 2023**	`code-davinci-002` (Codex models)	`gpt-4o`	Mar 20, 2023
+4	**Mar 23, 2023**	`code-davinci-001`	`gpt-4o`	Mar 20, 2023
+4	**Mar 23, 2023**	`code-cushman-002`	`gpt-4o`	Mar 20, 2023
+4	**Mar 23, 2023**	`code-cushman-001`	`gpt-4o`	Mar 20, 2023
+4	**Dec 3, 2022**	`/v1/engines`	[/v1/models](https://platform.openai.com/docs/api-reference/models/list)	Jun 3, 2022
+4	**Dec 3, 2022**	`/v1/search`	[View transition guide](https://help.openai.com/en/articles/6272952-search-transition-guide)	Jun 3, 2022
+4	**Dec 3, 2022**	`/v1/classifications`	[View transition guide](https://help.openai.com/en/articles/6272941-classifications-transition-guide)	Jun 3, 2022
+4	**Dec 3, 2022**	`/v1/answers`	[View transition guide](https://help.openai.com/en/articles/6233728-answers-transition-guide)	Jun 3, 2022
