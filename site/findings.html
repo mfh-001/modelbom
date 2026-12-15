@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Most AI projects on GitHub point at models that are going away | ModelBOM</title>
+<meta name="description" content="899 public repos using the OpenAI, Anthropic or Google SDKs, scanned for model IDs. 78% of those that name a model name at least one that is retired, rerouted, or shuts down by June 30, 2027.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da;
+    --red: #b42318; --amber: #a15c07; --green: #26734d; --blue: #1f5fa8; --chip: #f1efe9;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --chip: #23221f;
+            --red: #f0786c; --amber: #e0a54a; --green: #6cc396; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 40px 0 10px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  a { color: var(--blue); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+  .lead { font-size: 18px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 26px 0 8px; }
+  .stat { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .stat b { display: block; font-size: 34px; line-height: 1.1; margin-bottom: 6px; }
+  .stat span { font-size: 14px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+  th { text-align: left; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); padding: 8px 6px; }
+  td { border-bottom: 1px solid var(--line); padding: 9px 6px; vertical-align: top; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.id { font-family: ui-monospace, Menlo, monospace; font-size: 13px; overflow-wrap: anywhere; }
+  .bar { height: 8px; border-radius: 4px; background: var(--amber); opacity: 0.8; }
+  .s-retired { color: var(--red); } .s-rerouted { color: var(--blue); } .s-by_cutoff { color: var(--amber); }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+  .cta { border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-top: 36px; }
+  @media (max-width: 640px) { .hide-sm { display: none; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings" class="on">Findings</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+
+  <h1>Most AI projects on GitHub point at models that are going away</h1>
+  <p class="lead" id="lead"></p>
+  <p class="muted" id="when"></p>
+
+  <div class="stats" id="stats"></div>
+
+  <h2>Two samples, same answer</h2>
+  <p>Popular projects and small new ones were counted separately, because they behave differently. Small projects pick newer models more often, but most still name at least one that is on its way out.</p>
+  <table>
+    <thead><tr><th>Sample</th><th class="hide-sm">Where the repos came from</th><th>Name a model</th><th>At least one at risk</th><th>Only at-risk models</th></tr></thead>
+    <tbody id="samples"></tbody>
+  </table>
+
+  <h2>The models behind it</h2>
+  <p>The at-risk models named most often, how many repos name them, and what the provider says happens next.</p>
+  <table>
+    <thead><tr><th>Model ID</th><th class="num">Repos</th><th></th><th>What happens</th><th class="hide-sm">Provider's suggested replacement</th></tr></thead>
+    <tbody id="top"></tbody>
+  </table>
+
+  <h2>"Rerouted" is the quiet one</h2>
+  <p>Google doesn't switch <code>gemini-2.5-flash</code> off. Since December 1, 2026, calls to it are answered by <code>gemini-3.5-flash-lite</code> instead. Nothing errors. The code keeps running, but the answers come from a different model, so quality, cost and output format can change without anyone noticing.</p>
+
+  <h2>How this was counted</h2>
+  <ul>
+    <li><b>Popular repos:</b> 300 repos picked with a fixed random seed from 2,686 public repos that import an OpenAI, Anthropic or Google SDK, found through grep.app's code search. grep.app indexes popular repos and stopped answering after 9 of the 13 planned searches, so the pool comes from those 9.</li>
+    <li><b>Long tail:</b> 600 repos from GitHub's "Used by" lists of the six official SDKs (openai-python, openai-node, the Anthropic Python and TypeScript SDKs, Google's Python and JS GenAI SDKs), at most 2 per owner, picked with a fixed seed. Each was cloned and scanned. One failed to clone.</li>
+    <li><b>Matching:</b> both samples went through the same scanner that powers <a href="/scan">the scan page</a>. It reads quoted strings in code and values in config files. Short or common IDs like <code>o3</code> only count on lines about a model.</li>
+    <li><b>Which date counts:</b> each model is judged on its own provider's platform, for example <code>gpt-4o</code> by OpenAI's date, not by an Azure version that retires sooner. "At risk" means retired, rerouted, or a fixed shutdown date on or before June 30, 2027.</li>
+    <li><b>"Name a model", not "use":</b> a repo counts if a model ID appears in its code or config. Frameworks that support many providers list lots of models without depending on all of them, which is why the stricter "only at-risk models" number is shown next to the main one.</li>
+    <li><b>What's missed:</b> model names built at runtime aren't seen, and popular repos with more than 50 matching files were only partly read. Both push the numbers down, not up.</li>
+  </ul>
+  <p class="muted">The scripts, the per-repo results (model IDs and file locations, no code) and this page's numbers are in the <a href="https://github.com/mfh-001/modelbom/tree/main/data/evidence/2026-12-15">repo</a>. Shutdown dates come from the providers' own deprecation pages, re-read daily.</p>
+
+  <div class="cta">
+    <b>Check your own repo.</b> Paste it into the <a href="/scan">scanner</a>, or add the GitHub Action so every pull request gets a warning on lines that use a model shutting down soon.
+  </div>
+</main>
+<script>
+(async () => {
+  const f = await (await fetch("findings.json")).json();
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const pct = (a, b) => Math.round((100 * a) / b) + "%";
+  const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const t = f.total;
+
+  $("lead").textContent = `${t.scanned} public repos that use the OpenAI, Anthropic or Google SDKs were scanned for model IDs. Of the ${t.with_ids} that name a model in code or config, ${t.at_risk} (${pct(t.at_risk, t.with_ids)}) name at least one that is already retired, quietly rerouted to another model, or shuts down by ${fmt(f.cutoff)}.`;
+  $("when").textContent = `Scanned ${fmt(f.checked_on)}. Shutdown dates as published by the providers on ${fmt(f.calendar_generated_at.slice(0, 10))}.`;
+
+  const top = f.top_at_risk_models[0];
+  $("stats").innerHTML = `
+    <div class="stat"><b>${pct(t.at_risk, t.with_ids)}</b><span>of repos that mention a model mention at least one that is retired, rerouted or gone by mid 2027 (${t.at_risk} of ${t.with_ids})</span></div>
+    <div class="stat"><b>${pct(t.all_at_risk, t.with_ids)}</b><span>name only such models, so they are likely to break or change if nothing is done (${t.all_at_risk} of ${t.with_ids})</span></div>
+    <div class="stat"><b>${top.repos}</b><span>repos name <code>${esc(top.model_id)}</code>, which ${top.state === "by_cutoff" ? "shuts down on " + fmt(top.shutdown_date) : "is already " + top.state}</span></div>`;
+
+  $("samples").innerHTML = f.samples.map((s) => `<tr>
+      <td>${esc(s.name)}<br><span class="muted">${s.scanned} scanned</span></td>
+      <td class="hide-sm muted">${esc(s.source)}</td>
+      <td class="num">${s.with_ids}</td>
+      <td class="num">${s.at_risk} (${pct(s.at_risk, s.with_ids)})</td>
+      <td class="num">${s.all_at_risk} (${pct(s.all_at_risk, s.with_ids)})</td></tr>`).join("") +
+    `<tr><td><b>Both</b></td><td class="hide-sm"></td><td class="num"><b>${t.with_ids}</b></td><td class="num"><b>${t.at_risk} (${pct(t.at_risk, t.with_ids)})</b></td><td class="num"><b>${t.all_at_risk} (${pct(t.all_at_risk, t.with_ids)})</b></td></tr>`;
+
+  const max = f.top_at_risk_models[0].repos;
+  const what = (m) => m.state === "retired" ? `Retired ${fmt(m.shutdown_date)}`
+    : m.state === "rerouted" ? `Rerouted since ${fmt(m.shutdown_date)}`
+    : `Shuts down ${fmt(m.shutdown_date)}`;
+  $("top").innerHTML = f.top_at_risk_models.map((m) => `<tr>
+      <td class="id"><a href="/?q=${encodeURIComponent(m.model_id)}">${esc(m.model_id)}</a></td>
+      <td class="num">${m.repos}</td>
+      <td style="width:18%"><div class="bar" style="width:${Math.max(4, (100 * m.repos) / max)}%"></div></td>
+      <td class="s-${m.state}">${what(m)}<br><span class="muted">${esc(m.platform)}</span></td>
+      <td class="hide-sm id">${esc(m.replacement || "")}</td></tr>`).join("");
+})();
+</script>
+</body>
+</html>

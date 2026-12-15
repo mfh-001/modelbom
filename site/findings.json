@@ -1,0 +1,161 @@
+{
+ "checked_on": "2026-12-15",
+ "cutoff": "2027-06-30",
+ "calendar_generated_at": "2026-12-15T09:31:10Z",
+ "samples": [
+  {
+   "name": "Popular repos",
+   "source": "grep.app code search, repos importing the OpenAI, Anthropic or Google SDK",
+   "sampled": 300,
+   "scanned": 300,
+   "with_ids": 244,
+   "at_risk": 231,
+   "all_at_risk": 92
+  },
+  {
+   "name": "Long tail",
+   "source": "GitHub's \"Used by\" lists of the six official SDKs, newest first",
+   "sampled": 600,
+   "scanned": 599,
+   "with_ids": 515,
+   "at_risk": 363,
+   "all_at_risk": 81
+  }
+ ],
+ "total": {
+  "sampled": 900,
+  "scanned": 899,
+  "with_ids": 759,
+  "at_risk": 594,
+  "all_at_risk": 173
+ },
+ "worst_state_counts": {
+  "retired": 457,
+  "rerouted": 77,
+  "by_cutoff": 60,
+  "later": 121,
+  "no_date": 44
+ },
+ "top_at_risk_models": [
+  {
+   "model_id": "gpt-4o",
+   "repos": 256,
+   "state": "by_cutoff",
+   "platform": "OpenAI API",
+   "shutdown_date": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "model_id": "gpt-4o-mini",
+   "repos": 252,
+   "state": "by_cutoff",
+   "platform": "OpenAI API",
+   "shutdown_date": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "model_id": "gemini-2.5-flash",
+   "repos": 230,
+   "state": "rerouted",
+   "platform": "Gemini API",
+   "shutdown_date": "2026-12-01",
+   "replacement": "gemini-3.5-flash-lite"
+  },
+  {
+   "model_id": "gpt-5",
+   "repos": 186,
+   "state": "retired",
+   "platform": "OpenAI API",
+   "shutdown_date": "2026-12-11",
+   "replacement": "gpt-6.2-sol"
+  },
+  {
+   "model_id": "gpt-4",
+   "repos": 168,
+   "state": "retired",
+   "platform": "OpenAI API",
+   "shutdown_date": "2026-10-23",
+   "replacement": "gpt-5.6-sol"
+  },
+  {
+   "model_id": "gemini-2.5-pro",
+   "repos": 157,
+   "state": "rerouted",
+   "platform": "Gemini API",
+   "shutdown_date": "2026-12-01",
+   "replacement": "gemini-3.8-flash"
+  },
+  {
+   "model_id": "gpt-4.1",
+   "repos": 152,
+   "state": "by_cutoff",
+   "platform": "OpenAI API",
+   "shutdown_date": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "model_id": "claude-sonnet-4-5",
+   "repos": 144,
+   "state": "retired",
+   "platform": "Claude API and other Anthropic-operated platforms",
+   "shutdown_date": "2026-11-30",
+   "replacement": "claude-sonnet-5-5"
+  },
+  {
+   "model_id": "gemini-2.0-flash",
+   "repos": 137,
+   "state": "retired",
+   "platform": "Gemini API",
+   "shutdown_date": "2026-06-01",
+   "replacement": "gemini-3.6-flash"
+  },
+  {
+   "model_id": "claude-sonnet-4-20250514",
+   "repos": 129,
+   "state": "retired",
+   "platform": "Claude API and other Anthropic-operated platforms",
+   "shutdown_date": "2026-06-15",
+   "replacement": "claude-sonnet-5-5"
+  },
+  {
+   "model_id": "gpt-5-mini",
+   "repos": 128,
+   "state": "retired",
+   "platform": "OpenAI API",
+   "shutdown_date": "2026-12-11",
+   "replacement": "gpt-6.1-terra"
+  },
+  {
+   "model_id": "gpt-4.1-mini",
+   "repos": 123,
+   "state": "by_cutoff",
+   "platform": "OpenAI API",
+   "shutdown_date": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "model_id": "claude-3-5-sonnet-20241022",
+   "repos": 118,
+   "state": "retired",
+   "platform": "Claude API and other Anthropic-operated platforms",
+   "shutdown_date": "2025-10-28",
+   "replacement": "claude-sonnet-5-5"
+  },
+  {
+   "model_id": "gpt-3.5-turbo",
+   "repos": 117,
+   "state": "retired",
+   "platform": "OpenAI API",
+   "shutdown_date": "2026-10-23",
+   "replacement": "gpt-5.6-terra"
+  },
+  {
+   "model_id": "o3",
+   "repos": 107,
+   "state": "retired",
+   "platform": "OpenAI API",
+   "shutdown_date": "2026-12-11",
+   "replacement": "gpt-6.2-sol"
+  }
+ ]
+}

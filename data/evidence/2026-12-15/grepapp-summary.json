@@ -241,7 +241,7 @@
    "aws-samples",
    "awslabs"
   ],
-  "poolNote": "pool phase stopped by grep.app errors after 9 of 13 queries finished; sampled from the 2672 repos collected"
+  "poolNote": "pool phase stopped by grep.app errors after 9 of 13 queries; searches still running added a few more repos, final pool 2,686. Sorting that pool with the seed reproduces the 300-repo sample exactly."
  },
  "repos": {
   "Alvalens/generative-trivia": {

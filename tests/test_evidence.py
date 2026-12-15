@@ -83,3 +83,13 @@ def test_undated_claude_alias_uses_anthropic_dated_entry():
     out = analyze.analyze(raw({"a/x": {"app.py": [[1, 'model="claude-haiku-4-5"']]}}), CAL, TODAY, CUTOFF)
     dated = [e for e in CAL["entries"] if e["model_id"] == "claude-haiku-4-5-20251001"][0]
     assert out["repos"]["a/x"]["models"]["claude-haiku-4-5"]["state"] == analyze.state(dated, TODAY, CUTOFF)
+
+
+def test_findings_numbers_match_evidence_files():
+    import findings
+    f = findings.build(ROOT / "data" / "evidence" / "2026-12-15", CAL)
+    assert f["total"]["with_ids"] == sum(s["with_ids"] for s in f["samples"])
+    assert f["total"]["at_risk"] == sum(s["at_risk"] for s in f["samples"])
+    assert all(m["state"] in ("retired", "rerouted", "by_cutoff") for m in f["top_at_risk_models"])
+    committed = json.loads((ROOT / "site" / "findings.json").read_text())
+    assert committed["total"] == f["total"], "run: python scripts/evidence/findings.py data/evidence/2026-12-15"
