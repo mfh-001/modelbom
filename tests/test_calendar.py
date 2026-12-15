@@ -129,3 +129,7 @@ def test_rowspans_expand():
 def test_too_many_cells_fails():
     with pytest.raises(ValueError):
         read_tables("#0\tT\n0\tA\tB\n0\t1\t2\t3")
+
+
+def test_model_ids_have_no_spaces(cal):
+    assert not [e.id for e in cal.entries if " " in e.model_id]

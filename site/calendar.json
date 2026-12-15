@@ -9515,10 +9515,10 @@
    }
   },
   {
-   "id": "azure/claude-mythos-preview (gated research preview)",
+   "id": "azure/claude-mythos-preview",
    "provider": "Anthropic",
    "platform": "Microsoft Foundry",
-   "model_id": "claude-mythos-preview (gated research preview)",
+   "model_id": "claude-mythos-preview",
    "model_version": null,
    "status": "active",
    "shutdown_date": "2027-04-02",
@@ -9528,7 +9528,8 @@
    "after_shutdown": null,
    "scope": null,
    "notes": [
-    "Page lifecycle label: Preview."
+    "Page lifecycle label: Preview.",
+    "Listed on the page as: claude-mythos-preview (gated research preview)."
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",

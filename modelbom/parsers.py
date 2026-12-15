@@ -393,6 +393,10 @@ def parse_azure(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
                 notes.append("See footnote " + ", ".join(fn) + " on the source page.")
             v = None if empty(version) else version.strip()
             mid = model.strip()
+            m = re.match(r"^(\S+)\s+\((.+)\)$", mid)
+            if m:  # e.g. "claude-mythos-preview (gated research preview)"
+                mid = m.group(1)
+                notes.append(f"Listed on the page as: {model.strip()}.")
             key = f"azure/{mid}" + (f"@{v}" if v else "")
             seen[key] = seen.get(key, 0) + 1
             if seen[key] > 1:
