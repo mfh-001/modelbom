@@ -3,10 +3,10 @@
     "key": "openai",
     "platform": "OpenAI API",
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "sha256_at_capture": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "method": "Read the page's markdown version in a browser; saved the page text to a file; scripts/md_tables_to_tsv.py kept only the tables. Full page text sha256: 32cbb3b8cd35c728b2d78205ff6eadace15180c95ef4001596f6ca2c5201ad50"
+    "sha256_at_capture": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "method": "scripts/refresh.py in GitHub Actions (markdown page + scripts/md_tables_to_tsv.py)"
   },
   {
     "key": "anthropic",

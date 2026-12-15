@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T17:58:30Z",
+ "generated_at": "2026-12-15T09:31:10Z",
  "sources": [
   {
    "key": "openai",
    "platform": "OpenAI API",
    "url": "https://developers.openai.com/api/docs/deprecations.md",
-   "retrieved_at": "2026-12-14T17:55:00Z",
+   "retrieved_at": "2026-12-15T09:31:10Z",
    "snapshot": "openai.tsv",
-   "sha256_at_capture": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-   "method": "Read the page's markdown version in a browser; saved the page text to a file; scripts/md_tables_to_tsv.py kept only the tables. Full page text sha256: 32cbb3b8cd35c728b2d78205ff6eadace15180c95ef4001596f6ca2c5201ad50"
+   "sha256_at_capture": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+   "method": "scripts/refresh.py in GitHub Actions (markdown page + scripts/md_tables_to_tsv.py)"
   },
   {
    "key": "anthropic",
@@ -49,6 +49,78 @@
  ],
  "entries": [
   {
+   "id": "openai/code-cushman-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-cushman-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2023-03-23",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-03-20",
+   "replacement": "gpt-4o",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Mar 23, 2023**\t`code-cushman-001`\t`gpt-4o`\tMar 20, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-cushman-002",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-cushman-002",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2023-03-23",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-03-20",
+   "replacement": "gpt-4o",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Mar 23, 2023**\t`code-cushman-002`\t`gpt-4o`\tMar 20, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-davinci-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-davinci-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2023-03-23",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-03-20",
+   "replacement": "gpt-4o",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Mar 23, 2023**\t`code-davinci-001`\t`gpt-4o`\tMar 20, 2023",
+    "row_continues": null
+   }
+  },
+  {
    "id": "openai/ada",
    "provider": "OpenAI",
    "platform": "OpenAI API",
@@ -64,9 +136,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`ada` Historical price $0.40 / 1M tokens\t`babbage-002`\tJul 6, 2023",
     "row_continues": null
@@ -88,9 +160,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`babbage` Historical price $0.50 / 1M tokens\t`babbage-002`\tJul 6, 2023",
     "row_continues": null
@@ -109,12 +181,14 @@
    "replacement": "gpt-3.5-turbo-instruct",
    "after_shutdown": null,
    "scope": null,
-   "notes": [],
+   "notes": [
+    "The page also lists an earlier shutdown date of 2023-03-23 for this model in another row. We use the later date."
+   ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`code-davinci-002` (base GPT models)\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -136,11 +210,107 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`code-davinci-edit-001`\t`gpt-4o`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-search-ada-code-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-search-ada-code-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`code-search-ada-code-001` Historical price $4.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-search-ada-text-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-search-ada-text-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`code-search-ada-text-001` Historical price $4.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-search-babbage-code-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-search-babbage-code-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`code-search-babbage-code-001` Historical price $5.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/code-search-babbage-text-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "code-search-babbage-text-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`code-search-babbage-text-001` Historical price $5.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
     "row_continues": null
    }
   },
@@ -160,9 +330,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`curie` Historical price $2.00 / 1M tokens\t`davinci-002`\tJul 6, 2023",
     "row_continues": null
@@ -184,9 +354,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`davinci` Historical price $20.00 / 1M tokens\t`davinci-002`\tJul 6, 2023",
     "row_continues": null
@@ -208,9 +378,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-ada-001` Historical price $0.40 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -232,9 +402,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-babbage-001` Historical price $0.50 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -256,9 +426,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-curie-001` Historical price $2.00 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -280,9 +450,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-davinci-001` Historical price $20.00 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -304,9 +474,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-davinci-002` Historical price $20.00 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -328,9 +498,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-davinci-003` Historical price $20.00 / 1M tokens\t`gpt-3.5-turbo-instruct`\tJul 6, 2023",
     "row_continues": null
@@ -352,11 +522,299 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jan 4, 2024**\t`text-davinci-edit-001`\t`gpt-4o`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-ada-doc-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-ada-doc-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-ada-doc-001` Historical price $4.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-ada-query-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-ada-query-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-ada-query-001` Historical price $4.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-babbage-doc-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-babbage-doc-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-babbage-doc-001` Historical price $5.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-babbage-query-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-babbage-query-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-babbage-query-001` Historical price $5.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-curie-doc-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-curie-doc-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-curie-doc-001` Historical price $20.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-curie-query-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-curie-query-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-curie-query-001` Historical price $20.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-davinci-doc-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-davinci-doc-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-davinci-doc-001` Historical price $200.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-search-davinci-query-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-search-davinci-query-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-search-davinci-query-001` Historical price $200.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-similarity-ada-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-similarity-ada-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-similarity-ada-001` Historical price $4.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-similarity-babbage-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-similarity-babbage-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-similarity-babbage-001` Historical price $5.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-similarity-curie-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-similarity-curie-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-similarity-curie-001` Historical price $20.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "openai/text-similarity-davinci-001",
+   "provider": "OpenAI",
+   "platform": "OpenAI API",
+   "model_id": "text-similarity-davinci-001",
+   "model_version": null,
+   "status": "retired",
+   "shutdown_date": "2024-01-04",
+   "shutdown_date_kind": "exact",
+   "notice_date": "2023-07-06",
+   "replacement": "text-embedding-3-small",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://developers.openai.com/api/docs/deprecations.md",
+    "retrieved_at": "2026-12-15T09:31:10Z",
+    "snapshot": "openai.tsv",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Jan 4, 2024**\t`text-similarity-davinci-001` Historical price $200.00 / 1M tokens\t`text-embedding-3-small`\tJul 6, 2023",
     "row_continues": null
    }
   },
@@ -376,9 +834,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 13, 2024**\t`gpt-3.5-turbo-0301` Historical price $15.00 / 1M input tokens + $20.00 / 1M output tokens\t`gpt-3.5-turbo`\tJun 13, 2023",
     "row_continues": null
@@ -400,9 +858,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 13, 2024**\t`gpt-3.5-turbo-0613` Historical price $1.50 / 1M input tokens + $2.00 / 1M output tokens\t`gpt-3.5-turbo`\tNov 6, 2023",
     "row_continues": null
@@ -424,9 +882,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 13, 2024**\t`gpt-3.5-turbo-16k-0613` Historical price $3.00 / 1M input tokens + $4.00 / 1M output tokens\t`gpt-3.5-turbo`\tNov 6, 2023",
     "row_continues": null
@@ -630,9 +1088,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 6, 2024**\t`gpt-4-1106-vision-preview` Historical price $10.00 / 1M input tokens + $30 / 1M output tokens\t`gpt-4o`\tJun 6, 2024",
     "row_continues": null
@@ -654,9 +1112,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 6, 2024**\t`gpt-4-vision-preview` Historical price $10.00 / 1M input tokens + $30 / 1M output tokens\t`gpt-4o`\tJun 6, 2024",
     "row_continues": null
@@ -678,9 +1136,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jun 6, 2025**\t`gpt-4-32k` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens\t`gpt-4o`\tJun 6, 2024",
     "row_continues": null
@@ -702,9 +1160,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jun 6, 2025**\t`gpt-4-32k-0314` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens\t`gpt-4o`\tJun 13, 2023",
     "row_continues": null
@@ -726,9 +1184,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jun 6, 2025**\t`gpt-4-32k-0613` Historical price $60.00 / 1M input tokens + $120 / 1M output tokens\t`gpt-4o`\tJun 6, 2024",
     "row_continues": null
@@ -750,9 +1208,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 14, 2025**\t`gpt-4.5-preview`\t`gpt-4.1`\tApr 14, 2025",
     "row_continues": null
@@ -852,9 +1310,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 28, 2025**\t`o1-preview`\t`o3`\tApr 28, 2025",
     "row_continues": null
@@ -876,9 +1334,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 10, 2025**\t`gpt-4o-audio-preview-2024-10-01`\t`gpt-audio-1.5`\tJun 10, 2025",
     "row_continues": null
@@ -900,9 +1358,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 10, 2025**\t`gpt-4o-realtime-preview-2024-10-01`\t`gpt-realtime-1.5`\tJun 10, 2025",
     "row_continues": null
@@ -924,9 +1382,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 27, 2025**\t`o1-mini`\t`o4-mini`\tApr 28, 2025",
     "row_continues": null
@@ -948,9 +1406,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 27, 2025**\t`text-moderation-007`\t`omni-moderation`\tApr 28, 2025",
     "row_continues": null
@@ -972,9 +1430,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 27, 2025**\t`text-moderation-latest`\t`omni-moderation`\tApr 28, 2025",
     "row_continues": null
@@ -996,9 +1454,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 27, 2025**\t`text-moderation-stable`\t`omni-moderation`\tApr 28, 2025",
     "row_continues": null
@@ -1530,9 +1988,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Feb 12, 2026**\t`codex-mini-latest`\t`gpt-5-codex-mini`\tNov 17, 2025",
     "row_continues": null
@@ -1626,9 +2084,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Feb 17, 2026**\t`chatgpt-4o-latest`\t`gpt-5.1-chat-latest`\tNov 18, 2025",
     "row_continues": null
@@ -1722,9 +2180,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Mar 26, 2026**\t`gpt-4-0125-preview` (including `gpt-4-turbo-preview` and `gpt-4-turbo-preview-completions`, which point to this snapshot)\t`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning\tSep 26, 2025",
     "row_continues": null
@@ -1748,9 +2206,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Mar 26, 2026**\t`gpt-4-0314`\t`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning\tSep 26, 2025",
     "row_continues": null
@@ -1772,9 +2230,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Mar 26, 2026**\t`gpt-4-0125-preview` (including `gpt-4-turbo-preview` and `gpt-4-turbo-preview-completions`, which point to this snapshot)\t`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning\tSep 26, 2025",
     "row_continues": null
@@ -1796,9 +2254,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Mar 26, 2026**\t`gpt-4-0125-preview` (including `gpt-4-turbo-preview` and `gpt-4-turbo-preview-completions`, which point to this snapshot)\t`gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning\tSep 26, 2025",
     "row_continues": null
@@ -1892,9 +2350,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-audio-preview`\t`gpt-audio-1.5`\tSep 15, 2025",
     "row_continues": null
@@ -1916,9 +2374,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-mini-audio-preview`\t`gpt-audio-mini`\tSep 15, 2025",
     "row_continues": null
@@ -1940,9 +2398,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-mini-realtime-preview`\t`gpt-realtime-mini`\tSep 15, 2025",
     "row_continues": null
@@ -1964,9 +2422,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-realtime-preview`\t`gpt-realtime-1.5`\tSep 15, 2025",
     "row_continues": null
@@ -1988,9 +2446,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-realtime-preview-2024-12-17`\t`gpt-realtime-1.5`\tSep 15, 2025",
     "row_continues": null
@@ -2012,9 +2470,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 7, 2026**\t`gpt-4o-realtime-preview-2025-06-03`\t`gpt-realtime-1.5`\tSep 15, 2025",
     "row_continues": null
@@ -2036,9 +2494,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 12, 2026**\t`dall-e-2`\t[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)\tNov 14, 2025",
     "row_continues": null
@@ -2060,9 +2518,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**May 12, 2026**\t`dall-e-3`\t[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)\tNov 14, 2025",
     "row_continues": null
@@ -2507,9 +2965,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`computer-use-preview-2025-03-11`, `computer-use-preview`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -2531,9 +2989,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`computer-use-preview-2025-03-11`, `computer-use-preview`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -2555,9 +3013,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-4o-mini-search-preview-2025-03-11`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -2579,9 +3037,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-4o-search-preview-2025-03-11`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -2603,9 +3061,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5-chat-latest`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2627,9 +3085,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5-codex`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2651,9 +3109,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5.1-chat-latest`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2675,9 +3133,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5.1-codex`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2699,9 +3157,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5.1-codex-max`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2723,9 +3181,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5.1-codex-mini`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -2747,9 +3205,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-5.2-codex`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2771,9 +3229,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-audio-mini-2025-10-06`\t`gpt-audio-1.5`\tApr 22, 2026",
     "row_continues": null
@@ -2795,9 +3253,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`gpt-realtime-mini-2025-10-06`\t`gpt-realtime-2.1-mini`\tApr 22, 2026",
     "row_continues": null
@@ -2819,9 +3277,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`o3-deep-research-2025-06-26`, `o3-deep-research`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2843,9 +3301,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`o3-deep-research-2025-06-26`, `o3-deep-research`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2867,9 +3325,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`o4-mini-deep-research-2025-06-26`, `o4-mini-deep-research`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2891,9 +3349,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Jul 23, 2026**\t`o4-mini-deep-research-2025-06-26`, `o4-mini-deep-research`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -2963,9 +3421,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Aug 10, 2026**\t`gpt-5.2-chat-latest`\t`gpt-5.6-sol`\tMay 8, 2026",
     "row_continues": null
@@ -2987,9 +3445,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Aug 10, 2026**\t`gpt-5.3-chat-latest`\t`gpt-5.6-sol`\tMay 8, 2026",
     "row_continues": null
@@ -3348,9 +3806,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 24, 2026**\t`sora-2`\tNo one-to-one replacement\tMar 24, 2026",
     "row_continues": null
@@ -3372,9 +3830,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 24, 2026**\t`sora-2-2025-10-06`\tNo one-to-one replacement\tMar 24, 2026",
     "row_continues": null
@@ -3396,9 +3854,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 24, 2026**\t`sora-2-2025-12-08`\tNo one-to-one replacement\tMar 24, 2026",
     "row_continues": null
@@ -3420,9 +3878,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 24, 2026**\t`sora-2-pro`\tNo one-to-one replacement\tMar 24, 2026",
     "row_continues": null
@@ -3444,9 +3902,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 24, 2026**\t`sora-2-pro-2025-10-06`\tNo one-to-one replacement\tMar 24, 2026",
     "row_continues": null
@@ -3468,9 +3926,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 28, 2026**\t`babbage-002`\t`gpt-5.6-terra`\tSep 26, 2025",
     "row_continues": null
@@ -3492,9 +3950,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 28, 2026**\t`davinci-002`\t`gpt-5.6-terra`\tSep 26, 2025",
     "row_continues": null
@@ -3516,9 +3974,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 28, 2026**\t`gpt-3.5-turbo-1106`\t`gpt-5.6-terra`\tSep 26, 2025",
     "row_continues": null
@@ -3540,9 +3998,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Sep 28, 2026**\t`gpt-3.5-turbo-instruct`\t`gpt-5.6-terra`\tSep 26, 2025",
     "row_continues": null
@@ -3642,9 +4100,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 1, 2026**\t`gpt-5.4-cyber`\tThe most capable cyber model available to you.\tSep 11, 2026",
     "row_continues": null
@@ -3891,9 +4349,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`ft-o4-mini-2025-04-16`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -3915,9 +4373,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-3.5-turbo-0125`, `gpt-3.5-turbo`, `gpt-3.5-turbo-completions`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -3939,9 +4397,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-3.5-turbo-0125`, `gpt-3.5-turbo`, `gpt-3.5-turbo-completions`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -3963,9 +4421,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-3.5-turbo-0125`, `gpt-3.5-turbo`, `gpt-3.5-turbo-completions`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -3987,9 +4445,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-0613`, `gpt-4`, `gpt-4-0613-completions`, `gpt-4-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4011,9 +4469,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-0613`, `gpt-4`, `gpt-4-0613-completions`, `gpt-4-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4035,9 +4493,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-0613`, `gpt-4`, `gpt-4-0613-completions`, `gpt-4-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4059,9 +4517,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-1106-preview`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4083,9 +4541,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-0613`, `gpt-4`, `gpt-4-0613-completions`, `gpt-4-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4107,9 +4565,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4131,9 +4589,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4155,9 +4613,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4-turbo`, `gpt-4-turbo-2024-04-09`, `gpt-4-turbo-completions`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4179,9 +4637,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4.1-nano`, `gpt-4.1-nano-2025-04-14`\t`gpt-5.6-luna`\tApr 22, 2026",
     "row_continues": null
@@ -4203,9 +4661,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4.1-nano`, `gpt-4.1-nano-2025-04-14`\t`gpt-5.6-luna`\tApr 22, 2026",
     "row_continues": null
@@ -4227,9 +4685,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-4o-2024-05-13`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4251,9 +4709,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`gpt-image-1`\t`gpt-image-2.5-sunburst` or `gpt-image-2.5-flare`\tApr 22, 2026",
     "row_continues": null
@@ -4275,9 +4733,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o1-2024-12-17`, `o1`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4299,9 +4757,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o1-2024-12-17`, `o1`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4323,9 +4781,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o1-pro-2025-03-19`, `o1-pro`\t`gpt-5.6-sol` (`reasoning.mode: pro`)\tApr 22, 2026",
     "row_continues": null
@@ -4347,9 +4805,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o1-pro-2025-03-19`, `o1-pro`\t`gpt-5.6-sol` (`reasoning.mode: pro`)\tApr 22, 2026",
     "row_continues": null
@@ -4371,9 +4829,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o3-mini-2025-01-31`, `o3-mini`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4395,9 +4853,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o3-mini-2025-01-31`, `o3-mini`\t`gpt-5.6-sol`\tApr 22, 2026",
     "row_continues": null
@@ -4419,9 +4877,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o4-mini-2025-04-16`, `o4-mini`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -4443,9 +4901,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Oct 23, 2026**\t`o4-mini-2025-04-16`, `o4-mini`\t`gpt-5.6-terra`\tApr 22, 2026",
     "row_continues": null
@@ -5305,9 +5763,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 1, 2026**\t`chatgpt-image-latest`\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tJun 2, 2026",
     "row_continues": null
@@ -5329,9 +5787,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 1, 2026**\t`gpt-image-1-mini`\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tJun 2, 2026",
     "row_continues": null
@@ -5353,9 +5811,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 1, 2026**\t`gpt-image-1.5`, `gpt-image-1.5-2025-12-16`\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tJun 2, 2026",
     "row_continues": null
@@ -5377,9 +5835,9 @@
    "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Past deprecations",
     "row": "4\t**Dec 1, 2026**\t`gpt-image-1.5`, `gpt-image-1.5-2025-12-16`\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tJun 2, 2026",
     "row_continues": null
@@ -5525,23 +5983,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5`, `gpt-5-2025-08-07`\tDeprecated\t`gpt-6.2-sol`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5`, `gpt-5-2025-08-07`\t`gpt-6.2-sol`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5551,23 +6007,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-2025-08-07",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5`, `gpt-5-2025-08-07`\tDeprecated\t`gpt-6.2-sol`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5`, `gpt-5-2025-08-07`\t`gpt-6.2-sol`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5577,23 +6031,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-mini",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.1-terra",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-mini`, `gpt-5-mini-2025-08-07`\tDeprecated\t`gpt-6.1-terra`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-mini`, `gpt-5-mini-2025-08-07`\t`gpt-6.1-terra`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5603,23 +6055,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-mini-2025-08-07",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.1-terra",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-mini`, `gpt-5-mini-2025-08-07`\tDeprecated\t`gpt-6.1-terra`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-mini`, `gpt-5-mini-2025-08-07`\t`gpt-6.1-terra`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5629,23 +6079,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-nano",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6-luna",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-nano`, `gpt-5-nano-2025-08-07`\tDeprecated\t`gpt-6-luna`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-nano`, `gpt-5-nano-2025-08-07`\t`gpt-6-luna`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5655,23 +6103,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-nano-2025-08-07",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6-luna",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-nano`, `gpt-5-nano-2025-08-07`\tDeprecated\t`gpt-6-luna`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-nano`, `gpt-5-nano-2025-08-07`\t`gpt-6-luna`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5681,23 +6127,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-pro",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-pro`, `gpt-5-pro-2025-10-06`\tDeprecated\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-pro`, `gpt-5-pro-2025-10-06`\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5707,23 +6151,21 @@
    "platform": "OpenAI API",
    "model_id": "gpt-5-pro-2025-10-06",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`gpt-5-pro`, `gpt-5-pro-2025-10-06`\tDeprecated\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`gpt-5-pro`, `gpt-5-pro-2025-10-06`\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5733,23 +6175,21 @@
    "platform": "OpenAI API",
    "model_id": "o3",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`o3`, `o3-2025-04-16`\tDeprecated\t`gpt-6.2-sol`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`o3`, `o3-2025-04-16`\t`gpt-6.2-sol`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5759,23 +6199,21 @@
    "platform": "OpenAI API",
    "model_id": "o3-2025-04-16",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`o3`, `o3-2025-04-16`\tDeprecated\t`gpt-6.2-sol`\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`o3`, `o3-2025-04-16`\t`gpt-6.2-sol`\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5785,23 +6223,21 @@
    "platform": "OpenAI API",
    "model_id": "o3-pro",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`o3-pro`, `o3-pro-2025-06-10`\tDeprecated\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`o3-pro`, `o3-pro-2025-06-10`\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -5811,23 +6247,21 @@
    "platform": "OpenAI API",
    "model_id": "o3-pro-2025-06-10",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-11",
    "shutdown_date_kind": "exact",
    "notice_date": "2026-06-11",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "after_shutdown": null,
    "scope": null,
-   "notes": [
-    "OpenAI says fine-tuned versions follow the base model's shutdown date."
-   ],
+   "notes": [],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Upcoming deprecations",
-    "row": "0\t**Dec 11, 2026**\t`o3-pro`, `o3-pro-2025-06-10`\tDeprecated\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
+    "table": "Past deprecations",
+    "row": "4\t**Dec 11, 2026**\t`o3-pro`, `o3-pro-2025-06-10`\t`gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API\tJun 11, 2026",
     "row_continues": null
    }
   },
@@ -6051,9 +6485,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 6, 2027**\t`gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`\tDeprecated\t`gpt-realtime-2.1-mini`\tOct 1, 2026",
     "row_continues": null
@@ -6077,9 +6511,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 6, 2027**\t`gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`\tDeprecated\t`gpt-realtime-2.1-mini`\tOct 1, 2026",
     "row_continues": null
@@ -6103,9 +6537,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 6, 2027**\t`gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15`\tDeprecated\t`gpt-realtime-2.1-mini`\tOct 1, 2026",
     "row_continues": null
@@ -6129,9 +6563,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 6, 2027**\t`tts-1`\tDeprecated\t`gpt-realtime-2.1-mini`\tOct 1, 2026",
     "row_continues": null
@@ -6155,9 +6589,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 6, 2027**\t`tts-1-hd`\tDeprecated\t`gpt-realtime-2.1-mini`\tOct 1, 2026",
     "row_continues": null
@@ -6261,9 +6695,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4.1`, `gpt-4.1-2025-04-14`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6287,9 +6721,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4.1`, `gpt-4.1-2025-04-14`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6313,9 +6747,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6339,9 +6773,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6365,9 +6799,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6391,9 +6825,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6417,9 +6851,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6443,9 +6877,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4o-mini`, `gpt-4o-mini-2024-07-18`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6469,9 +6903,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 14, 2027**\t`gpt-4o-mini`, `gpt-4o-mini-2024-07-18`\tDeprecated\t`gpt-6-luna`\tOct 14, 2026",
     "row_continues": null
@@ -6863,9 +7297,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-4o-audio`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -6889,9 +7323,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-4o-mini-audio`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -6915,9 +7349,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-4o-mini-realtime`\tDeprecated\t`gpt-realtime-2.1-mini`\tJul 20, 2026",
     "row_continues": null
@@ -6941,9 +7375,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-4o-mini-transcribe-2025-03-20`\tDeprecated\t`gpt-4o-mini-transcribe-2025-12-15`\tJul 20, 2026",
     "row_continues": null
@@ -6967,9 +7401,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-4o-realtime`\tDeprecated\t`gpt-realtime-2.1`\tJul 20, 2026",
     "row_continues": null
@@ -6993,9 +7427,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-audio`, `gpt-audio-2025-08-28`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -7019,9 +7453,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-audio`, `gpt-audio-2025-08-28`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -7045,9 +7479,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-audio-mini`, `gpt-audio-mini-2025-12-15`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -7071,9 +7505,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-audio-mini`, `gpt-audio-mini-2025-12-15`\tDeprecated\t`gpt-audio-1.5`\tJul 20, 2026",
     "row_continues": null
@@ -7097,9 +7531,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-realtime`, `gpt-realtime-2025-08-28`\tDeprecated\t`gpt-realtime-2.1`\tJul 20, 2026",
     "row_continues": null
@@ -7123,9 +7557,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-realtime`, `gpt-realtime-2025-08-28`\tDeprecated\t`gpt-realtime-2.1`\tJul 20, 2026",
     "row_continues": null
@@ -7149,9 +7583,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`\tDeprecated\t`gpt-realtime-2.1-mini`\tJul 20, 2026",
     "row_continues": null
@@ -7175,9 +7609,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jan 20, 2027**\t`gpt-realtime-mini`, `gpt-realtime-mini-2025-12-15`\tDeprecated\t`gpt-realtime-2.1-mini`\tJul 20, 2026",
     "row_continues": null
@@ -7303,9 +7737,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 1, 2027**\t`gpt-5.5-cyber-preview`\tDeprecated\tThe most capable cyber model available to you.\tNov 5, 2026",
     "row_continues": null
@@ -7691,9 +8125,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 10, 2027**\t`gpt-image-2`, `gpt-image-2-2026-04-21`\tDeprecated\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tNov 10, 2026",
     "row_continues": null
@@ -7717,9 +8151,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 10, 2027**\t`gpt-image-2`, `gpt-image-2-2026-04-21`\tDeprecated\t`gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`\tNov 10, 2026",
     "row_continues": null
@@ -8056,9 +8490,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 26, 2027**\t`gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`\tDeprecated\t`gpt-live-transcribe` or `gpt-transcribe`\tAug 26, 2026",
     "row_continues": null
@@ -8082,9 +8516,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 26, 2027**\t`gpt-4o-mini-transcribe`, `gpt-4o-mini-transcribe-2025-12-15`\tDeprecated\t`gpt-live-transcribe` or `gpt-transcribe`\tAug 26, 2026",
     "row_continues": null
@@ -8108,9 +8542,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 26, 2027**\t`gpt-4o-transcribe`\tDeprecated\t`gpt-live-transcribe` or `gpt-transcribe`\tAug 26, 2026",
     "row_continues": null
@@ -8134,9 +8568,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 26, 2027**\t`gpt-4o-transcribe-diarize`\tDeprecated\t`gpt-live-transcribe` or `gpt-transcribe`\tAug 26, 2026",
     "row_continues": null
@@ -8160,9 +8594,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Feb 26, 2027**\t`whisper-1`\tDeprecated\t`gpt-live-transcribe` or `gpt-transcribe`\tAug 26, 2026",
     "row_continues": null
@@ -9330,9 +9764,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Apr 1, 2027**\t`gpt-5.1`, `gpt-5.1-2025-11-13`\tDeprecated\t`gpt-6.2-sol`\tOct 1, 2026",
     "row_continues": null
@@ -9356,9 +9790,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Apr 1, 2027**\t`gpt-5.1`, `gpt-5.1-2025-11-13`\tDeprecated\t`gpt-6.2-sol`\tOct 1, 2026",
     "row_continues": null
@@ -9382,9 +9816,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Apr 1, 2027**\t`gpt-5.3-codex`\tDeprecated\t`gpt-6.2-sol`\tOct 1, 2026",
     "row_continues": null
@@ -9408,9 +9842,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Apr 1, 2027**\t`gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`\tDeprecated\t`gpt-6-luna`\tOct 1, 2026",
     "row_continues": null
@@ -9434,9 +9868,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Apr 1, 2027**\t`gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17`\tDeprecated\t`gpt-6-luna`\tOct 1, 2026",
     "row_continues": null
@@ -10807,9 +11241,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jun 1, 2027**\t`gpt-live-1`\tDeprecated\t`gpt-live-1.1`\tDec 1, 2026",
     "row_continues": null
@@ -10833,9 +11267,9 @@
    ],
    "source": {
     "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
+    "retrieved_at": "2026-12-15T09:31:10Z",
     "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
+    "snapshot_sha256": "ee94d16ed5538fed1b4ba3f152f51ce6254ba8c402af1cced57fef657284a563",
     "table": "Upcoming deprecations",
     "row": "0\t**Jun 1, 2027**\t`gpt-realtime-2`\tDeprecated\t`gpt-realtime-2.1`\tDec 1, 2026",
     "row_continues": null
