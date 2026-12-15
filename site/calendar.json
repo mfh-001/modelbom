@@ -49,54 +49,6 @@
  ],
  "entries": [
   {
-   "id": "openai//v1/edits",
-   "provider": "OpenAI",
-   "platform": "OpenAI API",
-   "model_id": "/v1/edits",
-   "model_version": null,
-   "status": "retired",
-   "shutdown_date": "2024-01-04",
-   "shutdown_date_kind": "exact",
-   "notice_date": "2023-07-06",
-   "replacement": "/v1/chat/completions",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
-    "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Past deprecations",
-    "row": "4\t**Jan 4, 2024**\t`/v1/edits`\t`/v1/chat/completions`\tJul 6, 2023",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "openai//v1/fine-tunes",
-   "provider": "OpenAI",
-   "platform": "OpenAI API",
-   "model_id": "/v1/fine-tunes",
-   "model_version": null,
-   "status": "retired",
-   "shutdown_date": "2024-01-04",
-   "shutdown_date_kind": "exact",
-   "notice_date": "2023-08-22",
-   "replacement": "/v1/fine_tuning/jobs",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
-    "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Past deprecations",
-    "row": "4\t**Jan 4, 2024**\t`/v1/fine-tunes`\t`/v1/fine_tuning/jobs`\tAug 22, 2023",
-    "row_continues": null
-   }
-  },
-  {
    "id": "openai/ada",
    "provider": "OpenAI",
    "platform": "OpenAI API",
@@ -5255,30 +5207,6 @@
     "snapshot_sha256": "ad11244199cfd8badcc7725b5ffcaf80aea6e4bd8a666aba0cec5ddea9e88765",
     "table": "table 0",
     "row": "0\tclaude-sonnet-4-5-20250929\tRetired\tSeptember 30, 2026\tNovember 30, 2026",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "openai//v1/prompts",
-   "provider": "OpenAI",
-   "platform": "OpenAI API",
-   "model_id": "/v1/prompts",
-   "model_version": null,
-   "status": "retired",
-   "shutdown_date": "2026-11-30",
-   "shutdown_date_kind": "exact",
-   "notice_date": "2026-06-03",
-   "replacement": "[Move prompts into code](https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object.md)",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://developers.openai.com/api/docs/deprecations.md",
-    "retrieved_at": "2026-12-14T17:55:00Z",
-    "snapshot": "openai.tsv",
-    "snapshot_sha256": "08e7dc5ab667b1afa4748696abe98dd923816adc3aaf4828ec21f4e9e1cb9340",
-    "table": "Past deprecations",
-    "row": "4\t**Nov 30, 2026**\t`/v1/prompts` and reusable prompt objects\t[Move prompts into code](https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object.md)\tJun 3, 2026",
     "row_continues": null
    }
   },

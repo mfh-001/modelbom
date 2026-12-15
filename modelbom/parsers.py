@@ -141,6 +141,9 @@ def parse_openai(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
                 # feature/endpoint rows, or things like "Fine-tuning on `ada`"
                 continue
             ids = re.findall(r"`([^`]+)`", cell.split(" Historical price")[0])
+            ids = [i for i in ids if not i.startswith("/")]  # endpoints like /v1/edits
+            if not ids:
+                continue
             date_cell = row[i_date].replace("**", "").strip()
             extra_notes = []
             if date_cell.endswith("Earliest estimate"):

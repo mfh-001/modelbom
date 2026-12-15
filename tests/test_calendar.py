@@ -133,3 +133,7 @@ def test_too_many_cells_fails():
 
 def test_model_ids_have_no_spaces(cal):
     assert not [e.id for e in cal.entries if " " in e.model_id]
+
+
+def test_endpoints_are_not_models(cal):
+    assert not [e.id for e in cal.entries if e.model_id.startswith("/")]
