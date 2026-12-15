@@ -1,0 +1,39 @@
+name: refresh
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily, 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]" playwright && python -m playwright install --with-deps chromium
+      - id: run
+        continue-on-error: true
+        run: python scripts/refresh.py --report /tmp/report.md
+      - name: Open a pull request if the calendar changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data site; then echo "no changes"; exit 0; fi
+          day=$(date -u +%Y-%m-%d)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "refresh-$day"
+          git add data site
+          git commit -m "Update calendar from provider pages ($day)"
+          git push -f origin "refresh-$day"
+          gh pr create --title "Calendar changes $day" --body-file /tmp/report.md --head "refresh-$day" \
+            || gh pr edit "refresh-$day" --body-file /tmp/report.md
+      - if: steps.run.outcome == 'failure'
+        run: |
+          cat /tmp/report.md || true
+          echo "Some provider pages could not be read. See the report above."
+          exit 1

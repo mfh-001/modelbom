@@ -1,0 +1,39 @@
+name: evidence
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: "Used by pages per SDK (30 repos each)"
+        default: "20"
+      sample:
+        description: Repos to scan
+        default: "600"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  longtail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - env:
+          PAGES: ${{ inputs.pages }}
+          SAMPLE: ${{ inputs.sample }}
+        run: python scripts/evidence/longtail.py --out "data/evidence/$(date -u +%Y-%m-%d)" --pages "$PAGES" --sample "$SAMPLE"
+      - name: Open a pull request with the results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(date -u +%Y-%m-%d)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "evidence-$day"
+          git add data/evidence
+          git commit -m "Add long-tail repo sample ($day)"
+          git push -f origin "evidence-$day"
+          gh pr create --title "Long-tail repo sample $day" --body "Results from scripts/evidence/longtail.py. Summary at the top of data/evidence/$day/longtail.json." --head "evidence-$day"
