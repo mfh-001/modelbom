@@ -23,7 +23,8 @@ def page_from_tsv(text: str) -> str:
         tables.setdefault(n, []).append(rest.split("\t"))
     body = ""
     for n, rows in tables.items():
-        body += f"<h2>Table {n}</h2><table>" + "".join(
+        # docs sites put link icons in headings, which shows up as extra lines in innerText
+        body += f"<h2>Table {n}<a href='#t{n}'><span>\ue09a</span><br>link</a></h2><table>" + "".join(
             "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
     return f"<html><body><main>{body}</main></body></html>"
 

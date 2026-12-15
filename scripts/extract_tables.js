@@ -13,7 +13,7 @@
   const headingFor = (t) => {
     let h = "";
     for (const x of headings) {
-      if (x.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING) h = x.innerText.trim();
+      if (x.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING) h = x.innerText.replace(/\s+/g, " ").trim();
     }
     return h;
   };
