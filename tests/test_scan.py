@@ -100,3 +100,27 @@ def test_js_matches_python(result):
                 for m in r["models"]}
 
     assert norm(js) == norm(result)
+
+
+def test_register_csv(result):
+    rows = scan.register_rows(result, "demo app")
+    assert rows[0][0] == "demo app" and len(rows[0]) == len(scan.REGISTER_COLUMNS)
+    gpt45 = [r for r in rows if r[1] == "gpt-4.5-preview"][0]
+    assert gpt45[5] == "Retired: replace now" and gpt45[10] == "src/chat.py:6"
+    assert scan.csv_cell("=HYPERLINK(1)") == "'=HYPERLINK(1)"
+    assert scan.csv_cell('a,"b"') == '"a,""b"""'
+    import csv, io
+    parsed = list(csv.reader(io.StringIO(scan.to_csv(rows))))
+    assert parsed[0] == scan.REGISTER_COLUMNS and len(parsed) == len(rows) + 1
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")
+def test_register_csv_js_matches_python(result):
+    js = subprocess.run(
+        ["node", str(ROOT / "tests" / "run_scan_js.mjs"), str(FIXTURE), str(CAL), TODAY, "90", "csv"],
+        capture_output=True, check=True,
+    ).stdout.decode("utf-8")  # bytes, so the \r\n line endings survive
+    rows = scan.register_rows(result, "demo app")
+    # locations can come out in a different order (walk order vs sorted paths); compare as sets of rows
+    norm = lambda text: sorted(text.split("\r\n"))
+    assert norm(js) == norm(scan.to_csv(rows))

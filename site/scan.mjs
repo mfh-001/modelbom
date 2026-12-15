@@ -117,3 +117,37 @@ export function report(files, calendar, days, today) {
   const ordered = [...models.values()].sort((a, b) => RANK[a.worst] - RANK[b.worst] || (a.model_id < b.model_id ? -1 : 1));
   return { checked_on: today, days, calendar_generated_at: calendar.generated_at ?? null, models: ordered };
 }
+
+const REGISTER_COLUMNS = ["System", "Model ID", "Platform", "Version", "Scope", "Attention", "Lifecycle status",
+  "Shutdown date", "Date type", "Suggested replacement", "Used in", "Places used",
+  "Evidence (provider page)", "Dates checked on", "Register generated on"];
+const ATTENTION = { retired: "Retired: replace now", rerouted: "Rerouted: calls go to another model",
+  soon: "Shuts down within {days} days", scheduled: "Has a shutdown date", no_date: "No date announced" };
+const DATE_TYPE = { exact: "fixed", not_before: "not before", none: "none announced" };
+
+// one row per model id and platform entry, for an AI system register
+export function registerRows(result, system) {
+  const rows = [];
+  const checked = (result.calendar_generated_at || "").slice(0, 10);
+  for (const m of result.models) {
+    const locs = m.locations;
+    const used = locs.slice(0, 10).map((l) => `${l.file}:${l.line}`).join("; ") + (locs.length > 10 ? "; ..." : "");
+    for (const p of m.platforms) {
+      rows.push([system, m.model_id, p.platform, p.version || "", p.scope || "", ATTENTION[p.state].replace("{days}", result.days),
+        p.status, p.shutdown_date || "", DATE_TYPE[p.shutdown_date_kind], p.replacement || "", used, String(locs.length),
+        p.source, checked, result.checked_on]);
+    }
+  }
+  return rows;
+}
+
+function csvCell(v) {
+  // keep spreadsheets from treating a cell as a formula
+  if (["=", "+", "-", "@"].includes(v.slice(0, 1))) v = "'" + v;
+  if (/[,"\n\r]/.test(v)) v = '"' + v.replace(/"/g, '""') + '"';
+  return v;
+}
+
+export function toCsv(rows) {
+  return [REGISTER_COLUMNS, ...rows].map((r) => r.map(csvCell).join(",") + "\r\n").join("");
+}

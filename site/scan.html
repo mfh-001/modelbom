@@ -32,6 +32,7 @@
     border-radius: 8px; background: transparent; color: var(--fg); }
   button { padding: 10px 18px; font-size: 15px; border-radius: 8px; border: 1px solid var(--fg); background: var(--fg); color: var(--bg); cursor: pointer; }
   button:disabled { opacity: 0.5; cursor: default; }
+  #csv { padding: 7px 14px; font-size: 14px; background: transparent; color: var(--fg); }
   #status { font-size: 14px; color: var(--muted); min-height: 21px; }
   .err { color: var(--red); }
   .summary { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0; }
@@ -78,7 +79,7 @@ jobs:
         with:
           days: 90           # warn when a model shuts down within this many days
           fail-on: never     # or: retired, soon</pre>
-  <p>From the command line: <code>git clone https://github.com/mfh-001/modelbom &amp;&amp; python -m modelbom.scan /path/to/your/repo</code> (run it from inside the cloned folder).</p>
+  <p>From the command line: <code>git clone https://github.com/mfh-001/modelbom &amp;&amp; python -m modelbom.scan /path/to/your/repo</code> (run it from inside the cloned folder). Add <code>--format csv</code> to get the register as a CSV file.</p>
 
   <footer>
     <p>How matching works: the scanner reads code files and config files (YAML, TOML, JSON, .env) and looks at quoted strings and config values. Short or common IDs like <code>o3</code> or <code>whisper</code> only count when the whole string is the ID and the line mentions a model, engine or deployment (or the ID has a prefix like <code>openai/</code>). So an order ID <code>"o1"</code> or a user named <code>"ada"</code> isn't flagged. Prefixes like <code>models/</code>, <code>openai/</code> and Bedrock's <code>us.</code> are stripped before matching.</p>
@@ -87,7 +88,7 @@ jobs:
   </footer>
 </main>
 <script type="module">
-import { report, wantsFile, skipPath, MAX_BYTES } from "./scan.mjs";
+import { report, wantsFile, skipPath, MAX_BYTES, registerRows, toCsv } from "./scan.mjs";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -95,6 +96,7 @@ const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day:
 const MAX_FILES = 600;
 const label = { retired: "Retired", rerouted: "Rerouted", soon: "Shuts down soon", scheduled: "Has a date", no_date: "No date announced" };
 let calendar;
+let last = null;
 
 function parseRepo(s) {
   const m = s.trim().replace(/\.git$/, "").match(/(?:github\.com[/:])?([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)(?:\/tree\/([^/]+))?/);
@@ -136,6 +138,7 @@ function render(r, ctx) {
       <div class="stat"><b class="b-rerouted">${c.rerouted}</b>rerouted</div>
       <div class="stat"><b class="b-soon">${c.soon}</b>within ${r.days} days</div>
     </div>
+    ${r.models.length ? `<p><button id="csv" type="button">Download register (CSV)</button> <span class="muted">One row per model and platform: status, shutdown date, suggested replacement, where it's used, and the provider page as evidence.</span></p>` : ""}
     <p class="muted">${ctx.scanned} files scanned in ${esc(ctx.owner)}/${esc(ctx.repo)} at ${esc(ctx.ref)}${ctx.note ? ". " + ctx.note : ""}. Dates from the calendar captured ${fmt(r.calendar_generated_at.slice(0, 10))}.</p>
     ${r.models.length ? "" : "<p>No known model IDs found.</p>"}
     ${r.models.map((m) => `<div class="model">
@@ -167,6 +170,16 @@ async function run(input) {
     });
     const r = report(texts, calendar, 90, new Date().toISOString().slice(0, 10));
     render(r, { ...ctx, scanned: files.length, note: notes.join(", ") });
+    last = { r, system: `${ctx.owner}/${ctx.repo}` };
+    $("csv")?.addEventListener("click", () => {
+      // the BOM makes Excel read the file as UTF-8
+      const blob = new Blob(["\ufeff" + toCsv(registerRows(last.r, last.system))], { type: "text/csv;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `modelbom-register-${last.system.replace("/", "-")}-${last.r.checked_on}.csv`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
     $("status").textContent = "";
   } catch (e) {
     $("status").innerHTML = `<span class="err">${esc(e.message)}</span>`;

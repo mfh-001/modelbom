@@ -64,6 +64,14 @@ From the command line (Python 3.10+, no dependencies):
 python -m modelbom.scan /path/to/repo --days 90 --fail-on never
 ```
 
+For an AI system register (one row per model and platform, with status, shutdown date, suggested replacement, where it's used and the provider page as evidence):
+
+```
+python -m modelbom.scan /path/to/repo --format csv --system "Billing assistant" > register.csv
+```
+
+The scan page has the same export as a "Download register (CSV)" button.
+
 What the scanner looks at: quoted strings in code files, and values in YAML, TOML, JSON and .env files. Short or common IDs (`o3`, `whisper`) only match when the whole string is the ID and the line mentions a model, engine or deployment. It can't tell which platform your code calls, so each result lists every platform where that ID appears. IDs built at runtime aren't seen.
 
 ## Work on it

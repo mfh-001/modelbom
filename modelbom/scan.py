@@ -185,6 +185,42 @@ def report(root: str, calendar: dict, days: int, today: dt.date) -> dict:
             "calendar_generated_at": calendar.get("generated_at"), "models": ordered}
 
 
+REGISTER_COLUMNS = ["System", "Model ID", "Platform", "Version", "Scope", "Attention", "Lifecycle status",
+                    "Shutdown date", "Date type", "Suggested replacement", "Used in", "Places used",
+                    "Evidence (provider page)", "Dates checked on", "Register generated on"]
+ATTENTION = {"retired": "Retired: replace now", "rerouted": "Rerouted: calls go to another model",
+             "soon": "Shuts down within {days} days", "scheduled": "Has a shutdown date", "no_date": "No date announced"}
+DATE_TYPE = {"exact": "fixed", "not_before": "not before", "none": "none announced"}
+
+
+def register_rows(result: dict, system: str) -> list[list[str]]:
+    """One row per model id and platform entry, for an AI system register."""
+    rows = []
+    checked = (result.get("calendar_generated_at") or "")[:10]
+    for m in result["models"]:
+        locs = m["locations"]
+        used = "; ".join(f"{l['file']}:{l['line']}" for l in locs[:10]) + ("; ..." if len(locs) > 10 else "")
+        for p in m["platforms"]:
+            attention = ATTENTION[p["state"]].format(days=result["days"])
+            rows.append([system, m["model_id"], p["platform"], p["version"] or "", p["scope"] or "", attention, p["status"],
+                         p["shutdown_date"] or "", DATE_TYPE[p["shutdown_date_kind"]], p["replacement"] or "",
+                         used, str(len(locs)), p["source"], checked, result["checked_on"]])
+    return rows
+
+
+def csv_cell(v: str) -> str:
+    # keep spreadsheets from treating a cell as a formula
+    if v[:1] in ("=", "+", "-", "@"):
+        v = "'" + v
+    if any(c in v for c in ',"\n\r'):
+        v = '"' + v.replace('"', '""') + '"'
+    return v
+
+
+def to_csv(rows: list[list[str]]) -> str:
+    return "".join(",".join(csv_cell(c) for c in r) + "\r\n" for r in [REGISTER_COLUMNS] + rows)
+
+
 def describe(p: dict) -> str:
     if p["state"] == "retired":
         s = f"retired on {p['platform']}"
@@ -207,7 +243,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("path", nargs="?", default=".")
     ap.add_argument("--days", type=int, default=90, help="warn when a model shuts down within this many days")
     ap.add_argument("--fail-on", choices=["retired", "soon", "never"], default="never")
-    ap.add_argument("--format", choices=["text", "github", "json"], default="text")
+    ap.add_argument("--format", choices=["text", "github", "json", "csv"], default="text")
+    ap.add_argument("--system", help="system name for the register (csv); defaults to the folder name")
     ap.add_argument("--calendar", help="path or URL of calendar.json")
     ap.add_argument("--today", help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
@@ -217,6 +254,9 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.format == "json":
         print(json.dumps(result, indent=1))
+    elif args.format == "csv":
+        system = args.system or os.path.basename(os.path.abspath(args.path))
+        sys.stdout.write(to_csv(register_rows(result, system)))
     else:
         for m in result["models"]:
             worst = m["platforms"][0]
