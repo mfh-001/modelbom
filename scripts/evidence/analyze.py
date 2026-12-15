@@ -52,10 +52,35 @@ def model_state(entries: list[dict], today: dt.date, cutoff: dt.date) -> str:
     return min((state(e, today, cutoff) for e in home_entries(entries)), key=ORDER.index)
 
 
+def classify(found: dict[str, list[str]], index: dict, today: dt.date, cutoff: dt.date) -> dict:
+    """found: model id -> ["path:line", ...] for one repo"""
+    states = {m: model_state(index[m], today, cutoff) for m in found}
+    worst = min(states.values(), key=ORDER.index) if states else None
+    return {"models": {m: {"state": states[m], "where": found[m][:5]} for m in found}, "worst": worst}
+
+
+def summarize(repos: dict, today: dt.date, cutoff: dt.date) -> dict:
+    scanned = {k: r for k, r in repos.items() if not r.get("error")}
+    with_models = [r for r in scanned.values() if r["models"]]
+    at_risk = [r for r in with_models if r["worst"] in ("retired", "rerouted", "by_cutoff")]
+    model_counts = collections.Counter((m, v["state"]) for r in scanned.values() for m, v in r["models"].items())
+    return {
+        "today": today.isoformat(),
+        "cutoff": cutoff.isoformat(),
+        "sample_size": len(repos),
+        "repos_scanned": len(scanned),
+        "repos_with_model_ids": len(with_models),
+        "repos_at_risk": len(at_risk),
+        "share_at_risk_of_repos_with_ids": round(len(at_risk) / len(with_models), 4) if with_models else None,
+        "share_at_risk_of_scanned": round(len(at_risk) / len(scanned), 4) if scanned else None,
+        "worst_state_counts": dict(collections.Counter(r["worst"] for r in with_models)),
+        "top_models": [{"model_id": m, "state": s, "repos": c} for (m, s), c in model_counts.most_common(40)],
+    }
+
+
 def analyze(raw: dict, calendar: dict, today: dt.date, cutoff: dt.date) -> dict:
     index = scan.build_index(calendar)
     repos = {}
-    model_counts = collections.Counter()
     for repo, rec in raw["repos"].items():
         found = {}
         for path, lines in rec["files"].items():
@@ -65,33 +90,14 @@ def analyze(raw: dict, calendar: dict, today: dt.date, cutoff: dt.date) -> dict:
             for line_no, text in dict((n, t) for n, t in lines).items():
                 for _, model_id, _ in scan.find_in_text(text, kind, index):
                     found.setdefault(model_id, []).append(f"{path}:{line_no}")
-        states = {m: model_state(index[m], today, cutoff) for m in found}
-        worst = min(states.values(), key=ORDER.index) if states else None
-        truncated = any(p >= raw["maxPagesRepo"] for p in rec["pages"])
-        repos[repo] = {"sdks": rec["sdks"], "models": {m: {"state": states[m], "where": found[m][:5]} for m in found},
-                       "worst": worst, "truncated": truncated}
-        for m in found:
-            model_counts[(m, states[m])] += 1
-
-    n = len(repos)
-    with_models = [r for r in repos.values() if r["models"]]
-    at_risk = [r for r in with_models if r["worst"] in ("retired", "rerouted", "by_cutoff")]
-    by_worst = collections.Counter(r["worst"] for r in with_models)
-    return {
-        "today": today.isoformat(),
-        "cutoff": cutoff.isoformat(),
-        "sample_size": n,
-        "pool_size": len(raw["pool"]),
-        "repos_with_model_ids": len(with_models),
-        "repos_at_risk": len(at_risk),
-        "share_at_risk_of_repos_with_ids": round(len(at_risk) / len(with_models), 4) if with_models else None,
-        "share_at_risk_of_sample": round(len(at_risk) / n, 4) if n else None,
-        "worst_state_counts": dict(by_worst),
-        "repos_truncated": sum(r["truncated"] for r in repos.values()),
-        "top_models": [{"model_id": m, "state": s, "repos": c} for (m, s), c in model_counts.most_common(40)],
-        "collected": {k: raw[k] for k in ("started", "finished", "seed", "regexes", "excludeOwners") if k in raw},
-        "repos": repos,
-    }
+        repos[repo] = {"sdks": rec["sdks"], **classify(found, index, today, cutoff),
+                       "truncated": any(p >= raw["maxPagesRepo"] for p in rec["pages"])}
+    out = summarize(repos, today, cutoff)
+    out["pool_size"] = len(raw["pool"])
+    out["repos_truncated"] = sum(r["truncated"] for r in repos.values())
+    out["collected"] = {k: raw[k] for k in ("started", "finished", "seed", "regexes", "excludeOwners", "poolNote") if k in raw}
+    out["repos"] = repos
+    return out
 
 
 def main() -> None:

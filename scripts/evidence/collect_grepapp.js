@@ -32,13 +32,18 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function api(params) {
   const url = "/api/search?" + new URLSearchParams(params).toString();
-  for (let attempt = 0; attempt < 4; attempt++) {
+  for (let attempt = 0; attempt < 5; attempt++) {
     const r = await fetch(url);
     if (r.ok) return r.json();
     if (r.status === 400) return null; // past the last page
-    await sleep(2000 * (attempt + 1)); // 429 or 5xx
+    await sleep(3000 * (attempt + 1)); // 429 or 5xx
   }
   throw new Error("grep.app kept failing for " + url);
+}
+
+async function workers(items, n, fn) {
+  let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; await fn(items[k], k); } }));
 }
 
 function fnv(s) {
@@ -52,25 +57,25 @@ function snippetLines(html) {
   return [...doc.querySelectorAll("tr[data-line]")].map((tr) => [Number(tr.dataset.line), tr.querySelector("pre")?.textContent ?? ""]);
 }
 
-async function collect({ regexes, sampleSize = 600, seed = "modelbom-2026-12", maxPagesSdk = 100, maxPagesRepo = 5, delay = 250 }) {
-  const EV = (window.EV = { started: new Date().toISOString(), regexes, seed, sampleSize, maxPagesRepo,
-    sdkQueries: SDK_QUERIES, excludeOwners: [...EXCLUDE_OWNERS], pool: {}, sample: [], repos: {}, progress: "", done: false });
+async function collect({ regexes, sampleSize = 600, seed = "modelbom-2026-12", maxPagesSdk = 100, maxPagesRepo = 5, delay = 200, conc = 4 }) {
+  const EV = (window.EV = { started: new Date().toISOString(), regexes, seed, sampleSize, maxPagesRepo, concurrency: conc,
+    sdkQueries: SDK_QUERIES, excludeOwners: [...EXCLUDE_OWNERS], pool: {}, sample: [], repos: {}, progress: "", done: false, qdone: 0 });
 
   // 1. pool of repos that import an LLM SDK
-  for (const { sdk, q, lang } of SDK_QUERIES) {
+  await workers(SDK_QUERIES, conc, async ({ sdk, q, lang }) => {
     for (let page = 1; page <= maxPagesSdk; page++) {
-      EV.progress = `pool: "${q}" (${lang}) page ${page}, ${Object.keys(EV.pool).length} repos so far`;
       const j = await api({ q, page, "f.lang": lang });
       const hits = j?.hits?.hits ?? [];
       for (const h of hits) {
-        const repo = h.repo;
-        if (EXCLUDE_OWNERS.has(repo.split("/")[0])) continue;
-        (EV.pool[repo] ||= new Set()).add(sdk);
+        if (EXCLUDE_OWNERS.has(h.repo.split("/")[0])) continue;
+        (EV.pool[h.repo] ||= new Set()).add(sdk);
       }
+      EV.progress = `pool: ${EV.qdone}/${SDK_QUERIES.length} queries done, ${Object.keys(EV.pool).length} repos`;
       if (hits.length < 10) break;
       await sleep(delay);
     }
-  }
+    EV.qdone++;
+  });
   for (const k in EV.pool) EV.pool[k] = [...EV.pool[k]];
 
   // 2. fixed pseudo-random sample, so the run can be repeated
@@ -78,27 +83,22 @@ async function collect({ regexes, sampleSize = 600, seed = "modelbom-2026-12", m
 
   // 3. candidate lines per sampled repo
   let n = 0;
-  for (const repo of EV.sample) {
-    n++;
+  await workers(EV.sample, conc, async (repo) => {
     const rec = (EV.repos[repo] = { sdks: EV.pool[repo], files: {}, totals: [], pages: [] });
     for (const [k, regex] of regexes.entries()) {
       rec.totals[k] = 0; rec.pages[k] = 0;
       for (let page = 1; page <= maxPagesRepo; page++) {
-        EV.progress = `repos: ${n}/${EV.sample.length} ${repo} pattern ${k + 1} page ${page}`;
         const j = await api({ q: regex, regexp: "true", page, "f.repo": repo });
         if (!j) break;
         rec.totals[k] = j.hits.total;
         rec.pages[k] = page;
-        for (const h of j.hits.hits) {
-          const lines = snippetLines(h.content?.snippet ?? "");
-          (rec.files[h.path] ||= []).push(...lines);
-        }
+        for (const h of j.hits.hits) (rec.files[h.path] ||= []).push(...snippetLines(h.content?.snippet ?? ""));
         if (j.hits.hits.length < 10) break;
         await sleep(delay);
       }
     }
-    await sleep(delay);
-  }
+    EV.progress = `repos: ${++n}/${EV.sample.length}`;
+  });
   EV.finished = new Date().toISOString();
   EV.done = true;
   EV.progress = "done";

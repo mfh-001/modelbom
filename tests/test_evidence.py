@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "evidence"))
+sys.path.insert(0, str(ROOT))
 
 import analyze  # noqa: E402
 
@@ -39,3 +40,40 @@ def test_home_platform_beats_azure():
     openai = [e for e in CAL["entries"] if e["model_id"] == "gpt-4o" and e["source"]["snapshot"] == "openai.tsv"][0]
     expected = analyze.state(openai, TODAY, CUTOFF)
     assert out["repos"]["a/x"]["models"]["gpt-4o"]["state"] == expected
+
+
+def test_longtail_pick_caps_owners_and_is_stable():
+    import longtail
+    pool = [f"bob/r{i}" for i in range(20)] + [f"u{i}/x" for i in range(20)]
+    a = longtail.pick(pool, 10, "seed")
+    assert a == longtail.pick(list(reversed(pool)), 10, "seed")
+    assert sum(r.startswith("bob/") for r in a) <= 2
+    assert len(a) == 10
+
+
+def test_longtail_parses_dependents_html():
+    import longtail
+    page = ('<a class="text-bold" data-hovercard-type="repository" data-hovercard-url="/gcjordi/vision-demos/hovercard" '
+            'href="/gcjordi/vision-demos">vision-demos</a> 533,213\n Repositories '
+            '<a rel="nofollow" href="https://github.com/openai/openai-python/network/dependents?dependent_type=REPOSITORY&amp;dependents_after=NTM&amp;package_id=UGF">Next</a>')
+    assert longtail.REPO_ROW.findall(page) == ["gcjordi/vision-demos"]
+    assert longtail.COUNT.search(page).group(1) == "533,213"
+    assert "dependents_after=NTM" in longtail.NEXT.search(page).group(1)
+
+
+def test_longtail_scan_repo_on_local_clone(tmp_path):
+    import shutil
+    import subprocess
+    import longtail
+    from modelbom import scan
+    src = tmp_path / "src"
+    shutil.copytree(ROOT / "tests" / "fixtures" / "sample_repo", src)
+    git = ["git", "-C", str(src), "-c", "user.name=t", "-c", "user.email=t@t"]
+    subprocess.run(["git", "init", "-q", str(src)], check=True)
+    subprocess.run(git + ["add", "-A"], check=True)
+    subprocess.run(git + ["commit", "-qm", "x"], check=True)
+    out = longtail.scan_repo("t/sample", scan.build_index(CAL), TODAY, CUTOFF, url=f"file://{src}")
+    assert "error" not in out
+    assert out["models"]["gpt-4.5-preview"]["state"] == "retired"
+    assert out["worst"] == "retired"
+    assert longtail.scan_repo("t/missing", scan.build_index(CAL), TODAY, CUTOFF, url=f"file://{tmp_path}/nope")["error"]
