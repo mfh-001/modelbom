@@ -8,7 +8,7 @@ Site: https://modelbom.vercel.app
 
 ## What's in it
 
-545 entries from five provider pages, read on December 14, 2026:
+561 entries from five provider pages as of December 15, 2026. The pages are re-read every day:
 
 | Platform | Page |
 |---|---|
@@ -79,6 +79,8 @@ What the scanner looks at: quoted strings in code files, and values in YAML, TOM
 Beta, free during the beta. A GitHub App that scans every repo you install it on, public or private, with the same rules as the scanner above. It keeps one issue per repo, "ModelBOM: AI model register", up to date with each model ID, where it's used, its shutdown date, the suggested replacement and the provider page. It comments only when a model newly needs attention, and if you turn it on, opens draft pull requests that switch to the provider's named replacement. It never merges anything.
 
 There is no database: the register lives in an issue in your own repo. What it reads, what it logs, the permissions it asks for, the config file and how to self-host are in [docs/github-app.md](docs/github-app.md).
+
+Watch is free on public repos. On private repos it will be $15 per GitHub organization per month, or $150 per year, and it's free for everyone during the beta. See https://modelbom.vercel.app/pricing.
 
 ## Work on it
 

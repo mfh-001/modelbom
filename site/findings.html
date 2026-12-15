@@ -18,7 +18,7 @@
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
   main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
-  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 28px; }
   nav a { color: var(--muted); text-decoration: none; }
   nav a.on { color: var(--fg); font-weight: 600; }
   h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
@@ -46,7 +46,7 @@
 </head>
 <body>
 <main>
-  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings" class="on">Findings</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings" class="on">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
 
   <h1>Most AI projects on GitHub point at models that are going away</h1>
   <p class="lead" id="lead"></p>
@@ -85,6 +85,9 @@
   <div class="cta">
     <b>Check your own repo.</b> Paste it into the <a href="/scan">scanner</a>, or add the GitHub Action so every pull request gets a warning on lines that use a model shutting down soon.
   </div>
+  <footer class="muted" style="margin-top:56px;font-size:14px">
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
+  </footer>
 </main>
 <script>
 (async () => {

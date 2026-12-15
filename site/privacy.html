@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | ModelBOM</title>
+<meta name="description" content="What ModelBOM collects: very little, and no code is kept.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --blue: #1f5fa8;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--blue); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 24px 0; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .plan h2 { margin-top: 0; }
+  .price { font-size: 30px; font-weight: 600; line-height: 1.1; margin-bottom: 4px; }
+  .note { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <h1>Privacy</h1>
+  <p class="muted">Last updated December 15, 2026</p>
+  <p>ModelBOM is run by Muhammad Fahad Hassan in Islamabad, Pakistan. This page says what each part of it collects. The short version: very little, and no code is kept.</p>
+
+  <h2>The website</h2>
+  <p>The site has no cookies, no analytics and no tracking scripts. The hosting provider (Vercel) keeps standard request logs, such as IP address and the page requested, for a short time to run and protect the service.</p>
+  <p>The <a href="/scan">scan page</a> runs in your browser. It fetches the repo you enter directly from GitHub. The files are not sent to me.</p>
+
+  <h2>The GitHub Action and CLI</h2>
+  <p>They run on your own machine or GitHub runner and only download the public calendar. Nothing is sent back.</p>
+
+  <h2>ModelBOM Watch (the GitHub App)</h2>
+  <ul>
+    <li><b>What it reads:</b> the files in the repos you install it on, to find model IDs. Files are read during a scan and not kept.</li>
+    <li><b>What it writes:</b> one issue per repo (the register) and, if you turn them on, draft pull requests. The register, including a compressed record of past scans, lives in that issue in your repo. There is no database.</li>
+    <li><b>What is logged:</b> one line per scan in the hosting logs: repo name, installation ID, number of models found, whether the issue or a pull request changed. When something fails, the failing GitHub API path and GitHub's error message. Tokens and file contents are never logged. Logs are kept for as long as Vercel's plan keeps them, which is days, not months.</li>
+    <li><b>What GitHub keeps:</b> GitHub keeps its own record of which accounts installed the app.</li>
+  </ul>
+
+  <h2>Payments</h2>
+  <p>Payments go through Paddle, the merchant of record. Paddle collects your name, email, billing address and payment details under <a href="https://www.paddle.com/legal/privacy">its own privacy policy</a>. I never see your card details. I receive your email, the subscription status and the GitHub organization it is for, and use them only to run your subscription and contact you about it.</p>
+
+  <h2>No selling, no ads</h2>
+  <p>I don't sell data, and I don't use it for advertising.</p>
+
+  <h2>Your choices</h2>
+  <p>Uninstall the app from GitHub at any time; it then loses access straight away. To ask what I hold about you, or to have it deleted, email me at the address below.</p>
+  <footer>
+    <p>Built by <a href="https://github.com/mfh-001">Muhammad Fahad Hassan</a> in Islamabad, Pakistan. Contact: <a href="mailto:muhammadfahadhassan01@gmail.com">muhammadfahadhassan01@gmail.com</a></p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
+  </footer>
+</main>
+</body>
+</html>

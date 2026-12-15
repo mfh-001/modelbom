@@ -18,7 +18,7 @@
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.5; }
   main { max-width: 1000px; margin: 0 auto; padding: 32px 20px 80px; }
-  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 24px; }
   nav a { color: var(--muted); text-decoration: none; }
   nav a.on { color: var(--fg); font-weight: 600; }
   h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
@@ -54,7 +54,7 @@
 </head>
 <body>
 <main>
-  <nav><a href="/">Calendar</a><a href="/scan" class="on">Scan a repo</a><a href="/findings">Findings</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <nav><a href="/">Calendar</a><a href="/scan" class="on">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
   <h1>Scan a repo</h1>
   <p>Paste a public GitHub repo. You get every AI model ID found in its code and config, and when each one shuts down.</p>
   <p class="muted">The scan runs in your browser. Files are read straight from GitHub and nothing is sent to us.</p>
@@ -85,6 +85,7 @@ jobs:
     <p>How matching works: the scanner reads code files and config files (YAML, TOML, JSON, .env) and looks at quoted strings and config values. Short or common IDs like <code>o3</code> or <code>whisper</code> only count when the whole string is the ID and the line mentions a model, engine or deployment (or the ID has a prefix like <code>openai/</code>). So an order ID <code>"o1"</code> or a user named <code>"ada"</code> isn't flagged. Prefixes like <code>models/</code>, <code>openai/</code> and Bedrock's <code>us.</code> are stripped before matching.</p>
     <p>What it can't tell: which platform your code calls. <code>gpt-4o</code> could be the OpenAI API or Azure, and the dates differ. Each result lists every platform where the ID appears, so you can pick yours. IDs built at runtime (from variables or env lookups) aren't seen.</p>
     <p>Limits: public repos only, up to 600 files per scan. GitHub allows 60 unauthenticated API calls an hour per network, and each scan uses 2.</p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
   </footer>
 </main>
 <script type="module">

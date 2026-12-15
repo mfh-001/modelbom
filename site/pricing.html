@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing | ModelBOM</title>
+<meta name="description" content="The calendar, scanner and GitHub Action are free. ModelBOM Watch for private repos is $15 per GitHub organization per month.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --blue: #1f5fa8;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--blue); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 24px 0; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .plan h2 { margin-top: 0; }
+  .price { font-size: 30px; font-weight: 600; line-height: 1.1; margin-bottom: 4px; }
+  .note { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing" class="on">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <h1>Pricing</h1>
+  <p>The shutdown calendar, the scanner and the GitHub Action are free and will stay free. You only pay to run ModelBOM Watch on private repos.</p>
+
+  <div class="plans">
+    <div class="plan">
+      <h2>Free</h2>
+      <div class="price">$0</div>
+      <p class="muted">For anyone</p>
+      <ul>
+        <li>The shutdown calendar, with a provider link for every date, refreshed daily</li>
+        <li>The scanner: on the web, from the command line, or as a GitHub Action</li>
+        <li>AI system register export (CSV)</li>
+        <li>ModelBOM Watch on public repos, including draft fix pull requests if you turn them on</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <h2>Team</h2>
+      <div class="price">$15 <span class="muted" style="font-size:16px;font-weight:400">per GitHub organization per month</span></div>
+      <p class="muted">or $150 per year (two months free)</p>
+      <ul>
+        <li>Everything in Free</li>
+        <li>ModelBOM Watch on private repos, up to 100 per organization. Need more? Email me.</li>
+        <li>Flat price, not per seat</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note">
+    <p><b>Free beta.</b> Watch is free on every repo, public and private, while it's in beta. If you install it before January 31, 2027, it stays free for you until then. Nobody gets charged automatically when the beta ends: you'll get a note in your register issue first, and you choose whether to subscribe.</p>
+    <p style="margin:0"><a href="https://github.com/apps/modelbom-watch">Install ModelBOM Watch on GitHub</a> &middot; <a href="https://github.com/mfh-001/modelbom/blob/main/docs/github-app.md">What it does and what it can access</a></p>
+  </div>
+
+  <h2>What Watch does</h2>
+  <ul>
+    <li>Scans every repo you install it on for AI model IDs, using the same rules as the free scanner.</li>
+    <li>Keeps one issue per repo, "ModelBOM: AI model register", with each model, where it's used, its shutdown date, the provider's suggested replacement and the provider page. The issue's edit history is your audit trail.</li>
+    <li>Comments on that issue when a model you use becomes retired or gets a shutdown date inside your alert window, including when a provider changes a date. It checks every day, not only when you push.</li>
+    <li>If you turn it on in <code>.github/modelbom.yml</code>, opens draft pull requests that swap a model ID for the replacement its provider names. It never merges anything.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <h3>What does the app read?</h3>
+  <p>The files in the repos you give it access to, so it can find model IDs in code and config. It writes one issue per repo and, only if you turn it on, draft pull requests.</p>
+  <h3>Do you store my code?</h3>
+  <p>No. Files are read during a scan and not kept. There is no database: the register lives in the issue in your own repo. Outside GitHub, the app's hosting logs keep one line per scan (repo name, installation ID, how many models were found, and whether the issue or a pull request changed). Tokens and file contents are never logged. The <a href="/privacy">privacy page</a> has the details.</p>
+  <h3>Can I choose which repos it sees?</h3>
+  <p>Yes. GitHub lets you install it on all repos or only selected ones, and you can change that any time in your organization's settings.</p>
+  <h3>How do I pay and cancel?</h3>
+  <p>Payments are handled by Paddle, which is the merchant of record. Paddle sells the subscription to you, handles sales tax and VAT, and sends the invoice. You can cancel from the link in your Paddle receipt, or email me and I'll cancel it. You keep Team until the end of the period you paid for.</p>
+  <h3>Refunds?</h3>
+  <p>Ask within 14 days of a payment and you get a full refund. See <a href="/refunds">refunds</a>.</p>
+  <h3>Who's behind this?</h3>
+  <p>Me, Muhammad Fahad Hassan, in Islamabad. It's a one-person project. The code and data are open source at <a href="https://github.com/mfh-001/modelbom">github.com/mfh-001/modelbom</a>.</p>
+  <footer>
+    <p>Built by <a href="https://github.com/mfh-001">Muhammad Fahad Hassan</a> in Islamabad, Pakistan. Contact: <a href="mailto:muhammadfahadhassan01@gmail.com">muhammadfahadhassan01@gmail.com</a></p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
+  </footer>
+</main>
+</body>
+</html>

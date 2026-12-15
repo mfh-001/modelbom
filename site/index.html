@@ -48,7 +48,7 @@
   footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 14px; color: var(--muted); }
   footer p { max-width: 820px; }
   .empty { padding: 24px 0; color: var(--muted); }
-  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 24px; }
   nav a { color: var(--muted); text-decoration: none; }
   nav a.on { color: var(--fg); font-weight: 600; }
   @media (max-width: 720px) { .hide-sm { display: none; } }
@@ -56,7 +56,7 @@
 </head>
 <body>
 <main>
-  <nav><a href="/" class="on">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <nav><a href="/" class="on">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
   <h1>ModelBOM</h1>
   <p class="muted">Shutdown dates for the AI models in your code. Every row links to the provider page it came from.</p>
   <p>Providers retire models on a schedule, and the notices are spread across five different docs sites. This page puts them in one list. Paste a model name from your code to see when it stops working and what the provider suggests instead, or <a href="/scan">scan a whole repo</a>.</p>
@@ -101,6 +101,7 @@
     <p>Not covered yet: Google Vertex AI, Bedrock models launched after September 7, 2026 (their dates are on individual model cards), and fine-tuning schedules. The dates here are copied from public docs on the date shown above. Always confirm with the provider before you plan around one.</p>
     <p>Sources: <span id="srclist"></span></p>
     <p>Built by <a href="https://github.com/mfh-001">Muhammad Fahad Hassan</a>. Code and data: <a href="https://github.com/mfh-001/modelbom">github.com/mfh-001/modelbom</a>. Found a wrong date? <a href="https://github.com/mfh-001/modelbom/issues">Open an issue</a>.</p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
   </footer>
 </main>
 <script>

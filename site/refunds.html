@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refunds | ModelBOM</title>
+<meta name="description" content="Full refund within 14 days of any payment.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --blue: #1f5fa8;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--blue); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 24px 0; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .plan h2 { margin-top: 0; }
+  .price { font-size: 30px; font-weight: 600; line-height: 1.1; margin-bottom: 4px; }
+  .note { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <h1>Refunds</h1>
+  <p class="muted">Last updated December 15, 2026</p>
+  <p>If ModelBOM Watch isn't working for you, you can get your money back.</p>
+  <ul>
+    <li>Ask within 14 days of any payment, monthly or yearly, and you get a full refund of that payment. No questions asked.</li>
+    <li>After 14 days, cancel any time and you won't be charged again. You keep access until the end of the period you paid for.</li>
+    <li>If something on my side broke and you lost the service for a meaningful part of a period, email me and I'll refund that period whatever the date.</li>
+  </ul>
+  <p>Payments are processed by Paddle, the merchant of record, so refunds are paid back through Paddle to the card or account you paid with. You can request one by replying to your Paddle receipt, through <a href="https://paddle.net">paddle.net</a>, or by emailing me.</p>
+  <p>The free beta costs nothing, so there's nothing to refund during it.</p>
+  <footer>
+    <p>Built by <a href="https://github.com/mfh-001">Muhammad Fahad Hassan</a> in Islamabad, Pakistan. Contact: <a href="mailto:muhammadfahadhassan01@gmail.com">muhammadfahadhassan01@gmail.com</a></p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
+  </footer>
+</main>
+</body>
+</html>
