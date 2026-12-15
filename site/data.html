@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What ModelBOM sees and keeps | ModelBOM</title>
+<meta name="description" content="What each part of ModelBOM reads, sends and keeps, for a security review.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --blue: #1f5fa8;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; margin-bottom: 28px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 36px 0 10px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--blue); }
+  .muted { color: var(--muted); }
+  ul { padding-left: 20px; } li { margin: 6px 0; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 24px 0; }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .plan h2 { margin-top: 0; }
+  .price { font-size: 30px; font-weight: 600; line-height: 1.1; margin-bottom: 4px; }
+  .note { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  footer { margin-top: 56px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <h1>What ModelBOM sees and keeps</h1>
+  <p class="muted">Last updated December 15, 2026. One page, for your security review.</p>
+
+  <h2>Short version</h2>
+  <ul>
+    <li>No database. No cookies, analytics or tracking on the site.</li>
+    <li>Code is read to find model IDs and never stored or sent anywhere else.</li>
+    <li>In CI mode, nothing leaves your CI: the Action only downloads the public calendar and writes to your own repo's issues.</li>
+  </ul>
+
+  <h2>By product</h2>
+  <table style="width:100%;border-collapse:collapse;font-size:14px">
+    <tr><th style="text-align:left;border-bottom:1px solid var(--line);padding:8px 6px">Part</th><th style="text-align:left;border-bottom:1px solid var(--line);padding:8px 6px">Reads</th><th style="text-align:left;border-bottom:1px solid var(--line);padding:8px 6px">Sends or keeps</th></tr>
+    <tr><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Website and scan page</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">The public repo you type in, fetched by your browser straight from GitHub</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Nothing. Hosting logs keep standard request data (IP, page) for a short time.</td></tr>
+    <tr><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">CLI and GitHub Action</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Files in your checkout</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Nothing. Downloads the public calendar only.</td></tr>
+    <tr><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Action in CI mode (keeps the register issue)</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Files in your checkout</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Writes the register issue in your own repo with your workflow's token. Nothing is sent to ModelBOM. License keys are checked offline.</td></tr>
+    <tr><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">ModelBOM Watch (GitHub App)</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Files in the repos you install it on, during a scan</td><td style="border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top">Writes the register issue and, if you turn them on, draft pull requests. Hosting logs keep one line per scan: repo name, installation ID, number of models found, whether the issue or a PR changed. Tokens and file contents are never logged.</td></tr>
+  </table>
+
+  <h2>Permissions the app asks for</h2>
+  <ul>
+    <li>Contents: read and write. Read to find model IDs; write only to create a branch for a draft fix PR, and only if you set <code>fix_prs: true</code>.</li>
+    <li>Issues: read and write, for the register issue.</li>
+    <li>Pull requests: read and write, for draft fix PRs.</li>
+    <li>Metadata: read, required by GitHub.</li>
+  </ul>
+  <p>If you don't want to grant write access to code, use CI mode instead of the app.</p>
+
+  <h2>Services involved</h2>
+  <ul>
+    <li>Vercel: hosts the site and the app's functions (United States).</li>
+    <li>GitHub: where your code, the register issue and the app installation live.</li>
+    <li>Paddle: billing, as merchant of record, only if you pay.</li>
+  </ul>
+
+  <h2>Incidents, deletion, questions</h2>
+  <p>If I learn of a security problem that affects your data, I'll email the account owner within 72 hours with what happened and what to do. Uninstalling the app removes its access straight away; close or delete the register issue to remove its contents. For anything else, including a data processing agreement, email muhammadfahadhassan01@gmail.com.</p>
+  <p>The code for all of this is open source: <a href="https://github.com/mfh-001/modelbom">github.com/mfh-001/modelbom</a>.</p>
+  <footer>
+    <p>Built by <a href="https://github.com/mfh-001">Fahad</a>. Contact: <a href="mailto:muhammadfahadhassan01@gmail.com">muhammadfahadhassan01@gmail.com</a></p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a> &middot; <a href="/data">Data</a></p>
+  </footer>
+</main>
+</body>
+</html>

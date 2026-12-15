@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing | ModelBOM</title>
-<meta name="description" content="The calendar, scanner and GitHub Action are free. ModelBOM Watch for private repos is $15 per GitHub organization per month.">
+<meta name="description" content="Everything is free on public repos. ModelBOM Watch on private repos is $19 per GitHub organization per month.">
 <style>
   :root {
     --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --blue: #1f5fa8;
@@ -39,7 +39,7 @@
 <main>
   <nav><a href="/">Calendar</a><a href="/scan">Scan a repo</a><a href="/findings">Findings</a><a href="/pricing" class="on">Pricing</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
   <h1>Pricing</h1>
-  <p>The shutdown calendar, the scanner and the GitHub Action are free and will stay free. You only pay to run ModelBOM Watch on private repos.</p>
+  <p>Everything is free on public repos. You pay only to run ModelBOM Watch on private repos.</p>
 
   <div class="plans">
     <div class="plan">
@@ -47,53 +47,63 @@
       <div class="price">$0</div>
       <p class="muted">For anyone</p>
       <ul>
-        <li>The shutdown calendar, with a provider link for every date, refreshed daily</li>
-        <li>The scanner: on the web, from the command line, or as a GitHub Action</li>
-        <li>AI system register export (CSV)</li>
-        <li>ModelBOM Watch on public repos, including draft fix pull requests if you turn them on</li>
+        <li>The shutdown calendar: dates per platform, each linked to the provider page it came from, refreshed daily</li>
+        <li>The scanner on the web, the CLI and the GitHub Action</li>
+        <li>Every ModelBOM Watch feature on public repos: the register issue, alerts when a provider changes a date, notes on what changes with the replacement model, and draft fix pull requests if you turn them on</li>
+        <li>One private repo</li>
       </ul>
     </div>
     <div class="plan">
       <h2>Team</h2>
-      <div class="price">$15 <span class="muted" style="font-size:16px;font-weight:400">per GitHub organization per month</span></div>
-      <p class="muted">or $150 per year (two months free)</p>
+      <div class="price">$19 <span class="muted" style="font-size:16px;font-weight:400">per GitHub organization per month</span></div>
+      <p class="muted">or $190 per year (two months free)</p>
       <ul>
-        <li>Everything in Free</li>
-        <li>ModelBOM Watch on private repos, up to 100 per organization. Need more? Email me.</li>
+        <li>Everything in Free, on up to 25 private repos</li>
+        <li>Use the GitHub App, or keep everything in your own CI: the Action keeps the same register issue and nothing leaves your CI. See <a href="/data">what we see and keep</a>.</li>
         <li>Flat price, not per seat</li>
+      </ul>
+      <p style="margin:16px 0 0"><a href="mailto:muhammadfahadhassan01@gmail.com?subject=Reserve%20ModelBOM%20Team&body=GitHub%20organization%3A%20%0APlan%3A%20Team%2C%20%24190%20per%20year%2C%20first%20charge%20on%20February%201%2C%202027%0AI%20can%20cancel%20any%20time%20before%20then.">Reserve Team: $190/year, first charge Feb 1, 2027</a></p>
+    </div>
+    <div class="plan">
+      <h2>Business</h2>
+      <div class="price">$49 <span class="muted" style="font-size:16px;font-weight:400">per GitHub organization per month</span></div>
+      <p class="muted">Coming by March 2027</p>
+      <ul>
+        <li>Everything in Team, on up to 100 private repos</li>
+        <li>A dated AI model register for your whole organization, per platform and source-linked, ready to attach to a security questionnaire</li>
       </ul>
     </div>
   </div>
 
   <div class="note">
-    <p><b>Free beta.</b> Watch is free on every repo, public and private, while it's in beta. If you install it before January 31, 2027, it stays free for you until then. Nobody gets charged automatically when the beta ends: you'll get a note in your register issue first, and you choose whether to subscribe.</p>
-    <p style="margin:0"><a href="https://github.com/apps/modelbom-watch">Install ModelBOM Watch on GitHub</a> &middot; <a href="https://github.com/mfh-001/modelbom/blob/main/docs/github-app.md">What it does and what it can access</a></p>
+    <p><b>Need a register now?</b> A one-off AI model register report for your organization costs $299: every model ID your repos use, per platform, with shutdown dates, suggested replacements and the provider pages as evidence, dated, as PDF and CSV. Delivered within 3 business days. <a href="mailto:muhammadfahadhassan01@gmail.com?subject=ModelBOM%20register%20report&body=GitHub%20organization%3A%20%0AWhat%20it%20is%20for%20(questionnaire%2C%20audit%2C%20other)%3A%20">Order a report</a></p>
+    <p style="margin:0"><b>Free beta.</b> Watch is free on every repo, public and private, through January 31, 2027. Nobody is charged automatically when the beta ends: you'll get a note in your register issue first, and you choose whether to subscribe. <a href="https://github.com/apps/modelbom-watch">Install ModelBOM Watch</a></p>
   </div>
 
   <h2>What Watch does</h2>
   <ul>
     <li>Scans every repo you install it on for AI model IDs, using the same rules as the free scanner.</li>
-    <li>Keeps one issue per repo, "ModelBOM: AI model register", with each model, where it's used, its shutdown date, the provider's suggested replacement and the provider page. The issue's edit history is your audit trail.</li>
-    <li>Comments on that issue when a model you use becomes retired or gets a shutdown date inside your alert window, including when a provider changes a date. It checks every day, not only when you push.</li>
+    <li>Keeps one issue per repo, "ModelBOM: AI model register", with each model, where it's used, its shutdown date on each platform, the provider's suggested replacement and the provider page. The issue's edit history is your audit trail.</li>
+    <li>Comments on that issue when a model you use becomes retired or gets a shutdown date inside your alert window, including when a provider moves a date. It checks every day, not only when you push.</li>
     <li>If you turn it on in <code>.github/modelbom.yml</code>, opens draft pull requests that swap a model ID for the replacement its provider names. It never merges anything.</li>
   </ul>
 
   <h2>Questions</h2>
-  <h3>What does the app read?</h3>
-  <p>The files in the repos you give it access to, so it can find model IDs in code and config. It writes one issue per repo and, only if you turn it on, draft pull requests.</p>
-  <h3>Do you store my code?</h3>
-  <p>No. Files are read during a scan and not kept. There is no database: the register lives in the issue in your own repo. Outside GitHub, the app's hosting logs keep one line per scan (repo name, installation ID, how many models were found, and whether the issue or a pull request changed). Tokens and file contents are never logged. The <a href="/privacy">privacy page</a> has the details.</p>
+  <h3>What does it read and keep?</h3>
+  <p>The app reads the files in the repos you give it, to find model IDs, and keeps nothing outside your repo except one log line per scan. In CI mode nothing leaves your CI at all. Details on <a href="/data">what we see and keep</a>.</p>
+  <h3>How is this different from provider emails or my gateway's alerts?</h3>
+  <p>Provider emails often go to whoever made the account, and gateway alerts only cover models that carried traffic recently. ModelBOM checks every model ID written in your repos, including unused fallbacks, against each platform's own published date, and tells you when a provider changes that date.</p>
   <h3>Can I choose which repos it sees?</h3>
   <p>Yes. GitHub lets you install it on all repos or only selected ones, and you can change that any time in your organization's settings.</p>
   <h3>How do I pay and cancel?</h3>
-  <p>Payments are handled by Paddle, which is the merchant of record. Paddle sells the subscription to you, handles sales tax and VAT, and sends the invoice. You can cancel from the link in your Paddle receipt, or email me and I'll cancel it. You keep Team until the end of the period you paid for.</p>
+  <p>Payments are handled by Paddle, which is the merchant of record. Paddle sells the subscription to you, handles sales tax and VAT, and sends the invoice. You can cancel from the link in your Paddle receipt, or email me and I'll cancel it. You keep your plan until the end of the period you paid for.</p>
   <h3>Refunds?</h3>
   <p>Ask within 14 days of a payment and you get a full refund. See <a href="/refunds">refunds</a>.</p>
   <h3>Who's behind this?</h3>
   <p>Me, <a href="https://github.com/mfh-001">Fahad</a>. It's a one-person project. The code and data are open source at <a href="https://github.com/mfh-001/modelbom">github.com/mfh-001/modelbom</a>.</p>
   <footer>
     <p>Built by <a href="https://github.com/mfh-001">Fahad</a>. Contact: <a href="mailto:muhammadfahadhassan01@gmail.com">muhammadfahadhassan01@gmail.com</a></p>
-    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a></p>
+    <p><a href="/pricing">Pricing</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/refunds">Refunds</a> &middot; <a href="/data">Data</a></p>
   </footer>
 </main>
 </body>
