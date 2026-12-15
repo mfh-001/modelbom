@@ -55,11 +55,12 @@ def test_committed_calendar_is_up_to_date(cal):
     assert committed == json.loads(cal.model_dump_json()), "run: python -m modelbom.build"
 
 
-# values checked by hand against the live pages on 2026-12-14
+# values checked by hand against the live pages on 2026-12-14. when a refresh changes one of
+# these, recheck it on the provider page and update the line, don't just loosen the test
 
 @pytest.mark.parametrize("key,status,date,replacement", [
     ("openai/gpt-4o", "deprecated", "2027-01-14", "gpt-6-luna"),
-    ("openai/o3", "deprecated", "2026-12-11", "gpt-6.2-sol"),
+    ("openai/o3", "retired", "2026-12-11", "gpt-6.2-sol"),  # moved to past deprecations, rechecked 2026-12-15
     ("openai/gpt-image-2", "deprecated", "2027-02-10", "gpt-image-2.6-sunburst or gpt-image-2.6-flare"),
     ("openai/gpt-4-0314", "retired", "2026-03-26", None),
     ("anthropic/claude-opus-4-5-20251101", "deprecated", "2027-01-22", "claude-opus-5-5"),
