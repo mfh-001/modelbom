@@ -136,7 +136,8 @@ def summarize(model_id: str, index: dict, today: dt.date, days: int) -> dict:
             "state": entry_state(e, today, days),
             "source": e["source"]["url"],
         })
-    platforms.sort(key=lambda p: (RANK[p["state"]], p["shutdown_date"] or "9999"))
+    # ties go to the provider's own platform, so it's the one shown first
+    platforms.sort(key=lambda p: (RANK[p["state"]], p["shutdown_date"] or "9999", p["platform"] == "Microsoft Foundry"))
     return {"model_id": model_id, "worst": platforms[0]["state"], "platforms": platforms}
 
 

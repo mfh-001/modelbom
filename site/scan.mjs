@@ -97,7 +97,9 @@ export function summarize(modelId, index, today, days) {
     shutdown_date_kind: e.shutdown_date_kind, replacement: e.replacement ?? null, scope: e.scope ?? null,
     version: e.model_version ?? null, state: entryState(e, today, days), source: e.source.url,
   }));
-  platforms.sort((a, b) => RANK[a.state] - RANK[b.state] || (a.shutdown_date ?? "9999").localeCompare(b.shutdown_date ?? "9999"));
+  // ties go to the provider's own platform, so it's the one shown first
+  const foundry = (p) => (p.platform === "Microsoft Foundry" ? 1 : 0);
+  platforms.sort((a, b) => RANK[a.state] - RANK[b.state] || (a.shutdown_date ?? "9999").localeCompare(b.shutdown_date ?? "9999") || foundry(a) - foundry(b));
   return { model_id: modelId, worst: platforms[0].state, platforms };
 }
 

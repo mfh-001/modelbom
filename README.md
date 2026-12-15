@@ -49,7 +49,7 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: mfh-001/modelbom@v1
         with:
           days: 90         # warn when a model shuts down within this many days

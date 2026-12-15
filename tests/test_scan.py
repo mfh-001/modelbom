@@ -124,3 +124,10 @@ def test_register_csv_js_matches_python(result):
     # locations can come out in a different order (walk order vs sorted paths); compare as sets of rows
     norm = lambda text: sorted(text.split("\r\n"))
     assert norm(js) == norm(scan.to_csv(rows))
+
+
+def test_ties_show_the_providers_own_platform_first():
+    cal = json.loads(CAL.read_text())
+    index = scan.build_index(cal)
+    s = scan.summarize("gpt-4o", index, scan.dt.date(2026, 12, 15), 90)
+    assert s["platforms"][0]["platform"] == "OpenAI API"
