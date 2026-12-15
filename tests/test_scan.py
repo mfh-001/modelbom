@@ -26,7 +26,7 @@ def by_id(result):
 def test_finds_expected_models(result):
     assert set(by_id(result)) == {
         "gpt-4o", "gpt-4.5-preview", "anthropic.claude-3-haiku-20240307-v1:0", "gemini-2.5-flash",
-        "claude-opus-4-5-20251101", "claude-sonnet-4-6", "o3", "tts",
+        "claude-opus-4-5-20251101", "claude-sonnet-4-6", "o3",
     }
 
 
@@ -52,11 +52,16 @@ def test_skips_noise(result):
     assert not any(f.startswith("node_modules") or f.endswith(".md") for f in files)
 
 
-def test_ambiguous_ids_need_exact_value():
-    index = {"o3": [], "ada": [], "gpt-4o": []}
-    assert scan.find_in_text('x = "use o3 here"', "code", index) == []
-    assert scan.find_in_text('x = "o3"', "code", index) == [(1, "o3", "o3")]
+def test_ambiguous_ids_need_exact_value_and_context():
+    index = {"o1": [], "o3": [], "ada": [], "gpt-4o": []}
+    assert scan.find_in_text('model = "use o3 here"', "code", index) == []
+    assert scan.find_in_text('model = "o3"', "code", index) == [(1, "o3", "o3")]
     assert scan.find_in_text('x = "gpt-4o is fine"', "code", index) == [(1, "gpt-4o", "gpt-4o")]
+    # seen in anthropics/anthropic-quickstarts test files
+    assert scan.find_in_text('User("ada", "admin", "ada@example.com"),', "code", index) == []
+    assert scan.find_in_text('shop.book.new_order("o1", "alice")', "code", index) == []
+    assert scan.find_in_text('assert seen == ["o0", "o1", "o2", "o3", "o4"]', "code", index) == []
+    assert scan.find_in_text('route = "openai/o3"', "code", index) == [(1, "o3", "openai/o3")]
 
 
 def test_prefixes_are_stripped():

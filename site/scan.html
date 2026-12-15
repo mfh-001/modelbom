@@ -81,7 +81,7 @@ jobs:
   <p>From the command line: <code>git clone https://github.com/mfh-001/modelbom &amp;&amp; python -m modelbom.scan /path/to/your/repo</code> (run it from inside the cloned folder).</p>
 
   <footer>
-    <p>How matching works: the scanner reads code files and config files (YAML, TOML, JSON, .env) and looks at quoted strings and config values. Short or common IDs like <code>o3</code> or <code>whisper</code> only count when the whole string is the ID, so a variable named <code>o3</code> isn't flagged. Prefixes like <code>models/</code>, <code>openai/</code> and Bedrock's <code>us.</code> are stripped before matching.</p>
+    <p>How matching works: the scanner reads code files and config files (YAML, TOML, JSON, .env) and looks at quoted strings and config values. Short or common IDs like <code>o3</code> or <code>whisper</code> only count when the whole string is the ID and the line mentions a model, engine or deployment (or the ID has a prefix like <code>openai/</code>). So an order ID <code>"o1"</code> or a user named <code>"ada"</code> isn't flagged. Prefixes like <code>models/</code>, <code>openai/</code> and Bedrock's <code>us.</code> are stripped before matching.</p>
     <p>What it can't tell: which platform your code calls. <code>gpt-4o</code> could be the OpenAI API or Azure, and the dates differ. Each result lists every platform where the ID appears, so you can pick yours. IDs built at runtime (from variables or env lookups) aren't seen.</p>
     <p>Limits: public repos only, up to 600 files per scan. GitHub allows 60 unauthenticated API calls an hour per network, and each scan uses 2.</p>
   </footer>

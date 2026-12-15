@@ -14,6 +14,8 @@ const QUOTED = /"([^"\n]{1,200})"|'([^'\n]{1,200})'|`([^`\n]{1,200})`/g;
 const CONFIG_VALUE = /[:=]\s*([A-Za-z0-9][A-Za-z0-9._:/@-]{1,150})\s*(?:#.*)?$/;
 const TOKEN = /[A-Za-z0-9][A-Za-z0-9._:/@-]*[A-Za-z0-9]|[A-Za-z0-9]/g;
 const REGION_PREFIX = /^(us|eu|apac|jp|au|ca|us-gov|global)\.(?=[a-z]+\.)/;
+const MODEL_CONTEXT = /model|engine|deployment/i;
+const PROVIDER_PREFIX = /^(openai|anthropic|google|gemini|azure|bedrock|models)\//i;
 const RANK = { retired: 0, rerouted: 1, soon: 2, scheduled: 3, no_date: 4 };
 
 export function wantsFile(path) {
@@ -60,10 +62,14 @@ export function findInText(text, kind, index) {
       if (m) values.push(m[1]);
     }
     const seen = new Set();
+    const hasContext = MODEL_CONTEXT.test(line);
     for (const value of values) {
       const whole = value.trim();
       for (const c of candidates(whole)) {
-        if (index.has(c) && !seen.has(c)) { seen.add(c); hits.push([i + 1, c, whole]); }
+        if (index.has(c) && !seen.has(c)) {
+          if (isAmbiguous(c) && !(hasContext || PROVIDER_PREFIX.test(whole))) continue;
+          seen.add(c); hits.push([i + 1, c, whole]);
+        }
       }
       for (const tok of value.match(TOKEN) || []) {
         for (const c of candidates(tok)) {

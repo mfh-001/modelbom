@@ -36,6 +36,10 @@ CONFIG_VALUE = re.compile(r"[:=]\s*([A-Za-z0-9][A-Za-z0-9._:/@-]{1,150})\s*(?:#.
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9._:/@-]*[A-Za-z0-9]|[A-Za-z0-9]")
 REGION_PREFIX = re.compile(r"^(us|eu|apac|jp|au|ca|us-gov|global)\.(?=[a-z]+\.)")
 
+# short ids like o1/ada also show up as order ids or names, so they need one of these on the line
+MODEL_CONTEXT = re.compile(r"model|engine|deployment", re.I)
+PROVIDER_PREFIX = re.compile(r"^(openai|anthropic|google|gemini|azure|bedrock|models)/", re.I)
+
 RANK = {"retired": 0, "rerouted": 1, "soon": 2, "scheduled": 3, "no_date": 4}
 
 
@@ -54,8 +58,8 @@ def wants_file(path: str) -> str | None:
 
 
 def is_ambiguous(model_id: str) -> bool:
-    # ids like "ada", "o3", "whisper" show up in normal code, so only count them
-    # when a quoted string or config value is exactly the id
+    # ids like "ada", "o3", "whisper" show up in normal code, so they only count
+    # as a whole value, on a line that looks model related
     return len(model_id) <= 4 or not re.search(r"\d", model_id)
 
 
@@ -86,10 +90,13 @@ def find_in_text(text: str, kind: str, index: dict) -> list[tuple[int, str, str]
             if m:
                 values.append(m.group(1))
         seen = set()
+        has_context = bool(MODEL_CONTEXT.search(line))
         for value in values:
             whole = value.strip()
             for c in candidates(whole):
                 if c in index and c not in seen:
+                    if is_ambiguous(c) and not (has_context or PROVIDER_PREFIX.match(whole)):
+                        continue
                     seen.add(c)
                     hits.append((n, c, whole))
             for tok in TOKEN.findall(value):
