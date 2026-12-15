@@ -111,3 +111,14 @@ test("huge registers stay under GitHub's size limit", () => {
   assert.ok(u.body.length < 65_536, String(u.body.length));
   assert.match(u.body, /and 395 more/);
 });
+
+test("one model reads as one ID, and the provider's own row comes before Foundry", () => {
+  const { body } = updateRegister({ prevBody: null, result: scan({ "a.py": 'x = "multi-model-1"\n' }), repo, providers, today: TODAY });
+  assert.match(body, /1 model ID found\./);
+  assert.match(body, /first scan, 1 model ID found,/);
+  const rows = body.split("\n").filter((l) => l.startsWith("| `multi-model-1`"));
+  assert.equal(rows.length, 2);
+  assert.match(rows[0], /OpenAI API/);
+  assert.match(rows[0], /a\.py:1/);
+  assert.match(rows[1], /Microsoft Foundry/);
+});

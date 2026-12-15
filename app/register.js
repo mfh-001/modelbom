@@ -31,6 +31,8 @@ export function blobUrl(repo, file, line) {
 
 // Bedrock lists one model several times, once per group of regions, so the plain
 // platform name isn't unique.
+const idCount = (n) => `${n} model ${n === 1 ? "ID" : "IDs"}`;
+
 export function platformLabel(p) {
   return p.platform + (p.version ? ` version ${p.version}` : "") + (p.scope ? ` (${p.scope})` : "");
 }
@@ -103,7 +105,9 @@ function table(result, repo, providers, maxLocs, maxRows) {
     const locs = m.locations;
     const used = locs.slice(0, maxLocs).map((l) => `[${escapeMd(l.file)}:${l.line}](${blobUrl(repo, l.file, l.line)})`).join("<br>")
       + (locs.length > maxLocs ? `<br>and ${locs.length - maxLocs} more` : "");
-    m.platforms.forEach((p, i) => {
+    // provider's own platform first, same rule as fix PRs
+    const ordered = [...m.platforms.filter((p) => p.platform !== "Microsoft Foundry"), ...m.platforms.filter((p) => p.platform === "Microsoft Foundry")];
+    ordered.forEach((p, i) => {
       if (rows >= maxRows) { cut++; return; }
       rows++;
       const status = label(p.state, result.days) + (p.status && p.status.toLowerCase() !== p.state ? ` (${escapeMd(p.status)})` : "");
@@ -124,8 +128,8 @@ export function render({ result, repo, providers, notes = [], log }, limits = { 
     `ModelBOM Watch keeps this issue up to date. It lists the AI model IDs found on the \`${escapeMd(repo.branch)}\` branch and when each one shuts down, based on the providers' own deprecation pages.`,
     ""];
   if (!result.models.length) parts.push("No known model IDs were found in this repo.");
-  else if (!risky) parts.push(`${result.models.length} model IDs found. None are retired, rerouted, or shutting down within ${result.days} days.`);
-  else parts.push(`${result.models.length} model IDs found. **${risky} need attention:** ${counts.retired} retired, ${counts.rerouted} rerouted, ${counts.soon} shutting down within ${result.days} days.`);
+  else if (!risky) parts.push(`${idCount(result.models.length)} found. None are retired, rerouted, or shutting down within ${result.days} days.`);
+  else parts.push(`${idCount(result.models.length)} found. **${risky} need attention:** ${counts.retired} retired, ${counts.rerouted} rerouted, ${counts.soon} shutting down within ${result.days} days.`);
   if (result.models.length) {
     parts.push("", "Each row is one platform that lists the model. The scanner can't tell which platform your code calls, so check the rows for the one you use.",
       "", table(result, repo, providers, limits.maxLocs, limits.maxRows));
@@ -149,7 +153,7 @@ export function updateRegister({ prevBody, result, repo, providers, notes = [], 
   let newlyAtRisk = [];
   if (!prev) {
     const risky = result.models.filter((m) => AT_RISK.has(m.worst)).length;
-    log = [[today, `first scan, ${result.models.length} model IDs found, ${risky} need attention`]];
+    log = [[today, `first scan, ${idCount(result.models.length)} found, ${risky} need attention`]];
   } else {
     const d = diffSnapshots(prev.models, models, result.days);
     newlyAtRisk = d.newlyAtRisk;
