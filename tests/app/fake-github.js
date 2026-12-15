@@ -18,6 +18,8 @@ export const CALENDAR = {
     entry("soon-model-2", "Claude API", "active", null, "none", null, "Anthropic"),
     entry("multi-model-1", "OpenAI API", "retired", "2026-02-01", "exact", "new-model-2"),
     entry("multi-model-1", "Microsoft Foundry", "retired", "2026-02-01", "exact", "other-model-3", "Microsoft"),
+    entry("split-model-1", "OpenAI API", "retired", "2026-02-01", "exact", "new-model-2"),
+    entry("split-model-1", "Amazon Bedrock", "retired", "2026-02-01", "exact", "other-model-3", "Amazon"),
     entry("chain-model-1", "OpenAI API", "retired", "2025-01-01", "exact", "old-model-1"),
     entry("later-model-1", "OpenAI API", "deprecated", "2028-06-01", "exact", "new-model-2"),
     entry("vague-model-1", "OpenAI API", "retired", "2026-01-01", "exact", "see the migration guide"),

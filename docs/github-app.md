@@ -14,8 +14,8 @@ ModelBOM Watch is a GitHub App that checks every repo you install it on, public 
   - It finds the issue again by a hidden marker in its text, so you can rename it. Don't remove the hidden comments at the end of the text; they hold what the app needs to tell what changed. If they go missing the app starts a fresh change list.
   - Closing the issue stops the comments. The table keeps updating. The app never reopens it.
 - **Opens draft pull requests** if you turn them on (see the config file below). A draft PR is only opened when all of these are true:
-  - every calendar row for that model ID says it is retired, rerouted, or shutting down inside your alert window,
-  - the rows that name a replacement all name the same single model ID (not a sentence, not a choice of two),
+  - every calendar row for that model ID on its home platform says it is retired, rerouted, or shutting down inside your alert window. The home platform is the provider's own API (OpenAI API for gpt-4o, not Microsoft Foundry), the same rule the findings use. Other platforms are still listed in the PR so Foundry users can see their own date and replacement,
+  - the home rows that name a replacement all name the same single model ID (not a sentence, not a choice of two),
   - that replacement isn't retired or shutting down soon itself.
 
   Each PR is on its own branch, `modelbom/replace-<model id>`, one per model ID per repo. It only changes quoted strings that are exactly the model ID, such as `"gpt-4o"`, on the lines the scanner found. It does not touch unquoted config values, longer strings, comments, or files that aren't valid UTF-8; the PR lists those places so you can check them by hand. The PR body lists every changed line, the shutdown date, and the source link, and says plainly that the new model can behave, cost and answer differently and needs testing.

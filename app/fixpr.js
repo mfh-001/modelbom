@@ -9,15 +9,23 @@ export function isConcreteId(s) {
   return typeof s === "string" && /^[A-Za-z0-9][A-Za-z0-9._:/@-]{0,99}$/.test(s) && /\d/.test(s);
 }
 
-// A model gets a fix PR only when every calendar row for it is retired, rerouted or
-// inside the alert window, and the rows that name a replacement all name the same
-// single model ID. The replacement must not be at risk itself.
+// Same rule as scripts/evidence/analyze.py: a model is judged on its home platform,
+// so the provider's own rows win over Microsoft Foundry when both exist.
+export function homePlatforms(platforms) {
+  const native = platforms.filter((p) => p.platform !== "Microsoft Foundry");
+  return native.length ? native : platforms;
+}
+
+// A model gets a fix PR only when every home row for it is retired, rerouted or
+// inside the alert window, and the home rows that name a replacement all name the
+// same single model ID. The replacement must not be at risk itself.
 // Anything less clear is left to a person.
 export function fixCandidates(result, index) {
   const out = [];
   for (const m of result.models) {
-    if (!m.platforms.every((p) => AT_RISK.has(p.state))) continue;
-    const named = [...new Set(m.platforms.map((p) => p.replacement).filter(Boolean))];
+    const home = homePlatforms(m.platforms);
+    if (!home.every((p) => AT_RISK.has(p.state))) continue;
+    const named = [...new Set(home.map((p) => p.replacement).filter(Boolean))];
     if (named.length !== 1 || !isConcreteId(named[0]) || named[0] === m.model_id) continue;
     if (index.has(named[0]) && AT_RISK.has(summarize(named[0], index, result.checked_on, result.days).worst)) continue;
     out.push({ model_id: m.model_id, replacement: named[0], platforms: m.platforms, locations: m.locations });
@@ -86,7 +94,7 @@ export function prBody(c, edits, repo, untouched = []) {
     "",
     "**Test this before you merge it.** A different model can behave differently, cost a different amount, and give different output, including output format, length and tool calling. Prompts tuned for the old model may need changes. ModelBOM only changed the model name.",
     "",
-    "If your code calls this model on a platform not listed above, this change may not apply to you.",
+    "The replacement is the one the model's own provider names. If you call this model through another platform, such as a Microsoft Foundry deployment, check that platform's row above, since its date and replacement can differ. If your platform isn't listed, this change may not apply to you.",
     "",
     "### Changed lines",
     "",

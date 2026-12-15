@@ -45,7 +45,8 @@ test("fix candidates need a clear, safe replacement", () => {
     "a.py": [
       'a = "old-model-1"', // retired, names new-model-2: yes
       'b = "soon-model-1"', // inside 180 days, names soon-model-2: yes
-      'c = "multi-model-1"', // two platforms name different replacements: no
+      'c = "multi-model-1"', // Foundry disagrees, but the provider's own row wins: yes
+      'h = "split-model-1"', // two non-Foundry platforms disagree: no
       'd = "chain-model-1"', // replacement is retired itself: no
       'e = "later-model-1"', // outside the window: no
       'f = "vague-model-1"', // replacement isn't a model ID: no
@@ -53,7 +54,7 @@ test("fix candidates need a clear, safe replacement", () => {
     ].join("\n"),
   });
   assert.deepEqual(fixCandidates(r, index).map((c) => [c.model_id, c.replacement]),
-    [["old-model-1", "new-model-2"], ["soon-model-1", "soon-model-2"]]);
+    [["multi-model-1", "new-model-2"], ["old-model-1", "new-model-2"], ["soon-model-1", "soon-model-2"]]);
   // with a 30 day window soon-model-1 isn't due yet
   assert.deepEqual(fixCandidates(scan({ "a.py": 'b = "soon-model-1"' }, 30), index), []);
 });
