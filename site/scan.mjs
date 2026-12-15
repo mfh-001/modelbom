@@ -10,7 +10,7 @@ const CODE_EXT = new Set([".py", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".jsx", "
 const CONFIG_EXT = new Set([".yml", ".yaml", ".toml", ".json", ".ini", ".cfg", ".conf", ".env", ".properties", ".tf", ".hcl"]);
 export const MAX_BYTES = 1_000_000;
 
-const QUOTED = /"([^"\n]{1,200})"|'([^'\n]{1,200})'|`([^`\n]{1,200})`/g;
+export const QUOTED = /"([^"\n]{1,200})"|'([^'\n]{1,200})'|`([^`\n]{1,200})`/g;
 const CONFIG_VALUE = /[:=]\s*([A-Za-z0-9][A-Za-z0-9._:/@-]{1,150})\s*(?:#.*)?$/;
 const TOKEN = /[A-Za-z0-9][A-Za-z0-9._:/@-]*[A-Za-z0-9]|[A-Za-z0-9]/g;
 const REGION_PREFIX = /^(us|eu|apac|jp|au|ca|us-gov|global)\.(?=[a-z]+\.)/;
@@ -104,18 +104,26 @@ export function summarize(modelId, index, today, days) {
 // files: [{path, text}] -> same shape as report() in scan.py
 export function report(files, calendar, days, today) {
   const index = buildIndex(calendar);
-  const models = new Map();
+  const locations = new Map();
   for (const f of [...files].sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0))) {
     if (skipPath(f.path)) continue;
     const kind = wantsFile(f.path);
     if (!kind) continue;
     for (const [line, id] of findInText(f.text, kind, index)) {
-      if (!models.has(id)) models.set(id, { ...summarize(id, index, today, days), locations: [] });
-      models.get(id).locations.push({ file: f.path, line });
+      if (!locations.has(id)) locations.set(id, []);
+      locations.get(id).push({ file: f.path, line });
     }
   }
-  const ordered = [...models.values()].sort((a, b) => RANK[a.worst] - RANK[b.worst] || (a.model_id < b.model_id ? -1 : 1));
-  return { checked_on: today, days, calendar_generated_at: calendar.generated_at ?? null, models: ordered };
+  return resultFromLocations(locations, calendar, days, today, index);
+}
+
+// locations: Map of model id -> [{file, line}], as found by report(). Lets the
+// GitHub app re-date an earlier scan without reading the files again.
+export function resultFromLocations(locations, calendar, days, today, index = buildIndex(calendar)) {
+  const models = [];
+  for (const [id, locs] of locations) if (index.has(id)) models.push({ ...summarize(id, index, today, days), locations: locs });
+  models.sort((a, b) => RANK[a.worst] - RANK[b.worst] || (a.model_id < b.model_id ? -1 : 1));
+  return { checked_on: today, days, calendar_generated_at: calendar.generated_at ?? null, models };
 }
 
 const REGISTER_COLUMNS = ["System", "Model ID", "Platform", "Version", "Scope", "Attention", "Lifecycle status",
