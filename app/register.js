@@ -25,8 +25,9 @@ const code = (s) => "`" + String(s).replace(/`/g, "") + "`";
 const looksLikeId = (s) => /^[A-Za-z0-9][A-Za-z0-9._:/@-]{0,99}$/.test(s);
 const path = (p) => p.split("/").map(encodeURIComponent).join("/");
 
+// repo.server is only set on GitHub Enterprise Server
 export function blobUrl(repo, file, line) {
-  return `https://github.com/${repo.owner}/${repo.name}/blob/${path(repo.branch)}/${path(file)}#L${line}`;
+  return `${repo.server || "https://github.com"}/${repo.owner}/${repo.name}/blob/${path(repo.branch)}/${path(file)}#L${line}`;
 }
 
 // Bedrock lists one model several times, once per group of regions, so the plain

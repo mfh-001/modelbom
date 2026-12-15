@@ -33,8 +33,9 @@ function stripComment(line) {
   return line;
 }
 
-export function parseConfig(text) {
-  const config = { ...DEFAULTS, ignore: [] };
+// defaults lets the GitHub Action use its own days input when the file doesn't set days
+export function parseConfig(text, defaults = DEFAULTS) {
+  const config = { ...defaults, ignore: [] };
   const warnings = [];
   if (text == null) return { config, warnings };
   if (text.length > MAX_BYTES) return { config, warnings: ["file is over 10 KB, so the defaults were used"] };

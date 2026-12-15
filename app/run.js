@@ -45,9 +45,35 @@ export function calendarIdsHash(index) {
   return createHash("sha256").update([...index.keys()].sort().join("\n")).digest("hex").slice(0, 16);
 }
 
-async function findRegister(gh, full, slug) {
-  const issues = await gh.paginate(`/repos/${full}/issues?state=all&creator=${encodeURIComponent(slug + "[bot]")}`);
+// Only issues opened by one of these logins count, so nobody else can plant a fake register.
+export async function findRegister(gh, full, creators) {
+  const issues = [];
+  for (const login of creators) issues.push(...await gh.paginate(`/repos/${full}/issues?state=all&creator=${encodeURIComponent(login)}`));
   return issues.filter((i) => !i.pull_request && (i.body || "").includes(MARKER)).sort((a, b) => a.number - b.number)[0] || null;
+}
+
+// Creates or edits the register issue and posts the "needs attention" comment.
+// Shared by the app and the GitHub Action so both write the same issue.
+export async function syncRegister(gh, { full, issue, result, repo, providers, notes, today, cache = null }) {
+  const u = updateRegister({ prevBody: issue?.body ?? null, result, repo, providers, notes, today, cache });
+  const out = {};
+  if (!issue) {
+    const created = await gh.post(`/repos/${full}/issues`, { title: TITLE, body: u.body });
+    out.register = "created";
+    out.issue = created?.number;
+    return out;
+  }
+  out.issue = issue.number;
+  if (u.changed) {
+    await gh.patch(`/repos/${full}/issues/${issue.number}`, { body: u.body });
+    out.register = "updated";
+  } else out.register = "unchanged";
+  // a closed register means people don't want the pings, so only the table keeps updating
+  if (u.newlyAtRisk.length && issue.state === "open") {
+    await gh.post(`/repos/${full}/issues/${issue.number}/comments`, { body: riskComment(result, u.newlyAtRisk) });
+    out.commented = u.newlyAtRisk.length;
+  }
+  return out;
 }
 
 export async function scanRepo(gh, { installation, full, calendar, today, slug, log = () => {} }) {
@@ -67,7 +93,7 @@ export async function scanRepo(gh, { installation, full, calendar, today, slug, 
   const tree = await gh.get(`/repos/${full}/git/trees/${head}?recursive=1`);
   const index = buildIndex(calendar);
   const idsHash = calendarIdsHash(index);
-  const issue = repo.has_issues ? await findRegister(gh, full, slug) : null;
+  const issue = repo.has_issues ? await findRegister(gh, full, [slug + "[bot]"]) : null;
   const prev = issue ? parseState(issue.body) : null;
 
   let result, notes, config, cache;
@@ -113,21 +139,9 @@ export async function scanRepo(gh, { installation, full, calendar, today, slug, 
   const ctx = { owner, name, branch };
   if (!repo.has_issues) out.register = "issues are turned off";
   else if (issue || result.models.length) {
-    const u = updateRegister({ prevBody: issue?.body ?? null, result, repo: ctx, providers: providerLookup(index), notes: shownNotes, today, cache });
-    if (!issue) {
-      await gh.post(`/repos/${full}/issues`, { title: TITLE, body: u.body });
-      out.register = "created";
-    } else {
-      if (u.changed) {
-        await gh.patch(`/repos/${full}/issues/${issue.number}`, { body: u.body });
-        out.register = "updated";
-      } else out.register = "unchanged";
-      // a closed register means people don't want the pings, so only the table keeps updating
-      if (u.newlyAtRisk.length && issue.state === "open") {
-        await gh.post(`/repos/${full}/issues/${issue.number}/comments`, { body: riskComment(result, u.newlyAtRisk) });
-        out.commented = u.newlyAtRisk.length;
-      }
-    }
+    const s = await syncRegister(gh, { full, issue, result, repo: ctx, providers: providerLookup(index), notes: shownNotes, today, cache });
+    out.register = s.register;
+    if (s.commented) out.commented = s.commented;
   }
 
   if (wantFixes) {

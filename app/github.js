@@ -37,8 +37,11 @@ const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export class GitHub {
   // auth is "Bearer <jwt>" or "token <installation token>"
-  constructor({ auth, fetch = globalThis.fetch, sleep = sleepMs, maxWaitMs = 60_000, now = Date.now }) {
+  // api is GITHUB_API_URL when running in Actions, which differs on GitHub Enterprise Server
+  constructor({ auth, fetch = globalThis.fetch, sleep = sleepMs, maxWaitMs = 60_000, now = Date.now, api = API, userAgent = "modelbom-watch" }) {
     this.auth = auth;
+    this.api = api.replace(/\/+$/, "");
+    this.userAgent = userAgent;
     this.fetch = fetch;
     this.sleep = sleep;
     this.maxWaitMs = maxWaitMs;
@@ -46,15 +49,15 @@ export class GitHub {
   }
 
   async raw(method, path, { body, accept = "application/vnd.github+json" } = {}) {
-    const url = path.startsWith("https://") ? path : API + path;
-    if (!url.startsWith(API + "/")) throw new Error("refusing to send credentials outside api.github.com");
+    const url = path.startsWith("https://") ? path : this.api + path;
+    if (!url.startsWith(this.api + "/")) throw new Error(`refusing to send credentials outside ${this.api.replace(/^https:\/\//, "")}`);
     for (let attempt = 0; ; attempt++) {
       const res = await this.fetch(url, {
         method,
         headers: {
           Accept: accept,
           Authorization: this.auth,
-          "User-Agent": "modelbom-watch",
+          "User-Agent": this.userAgent,
           "X-GitHub-Api-Version": "2022-11-28",
           ...(body !== undefined ? { "Content-Type": "application/json" } : {}),
         },
@@ -93,7 +96,7 @@ export class GitHub {
     const res = await this.raw(method, path, { body });
     if (res.status === 204) return null;
     const data = await res.json().catch(() => null);
-    if (!res.ok) throw new GitHubError(res.status, method, path.replace(API, ""), data?.message);
+    if (!res.ok) throw new GitHubError(res.status, method, path.replace(this.api, ""), data?.message);
     return data;
   }
 
