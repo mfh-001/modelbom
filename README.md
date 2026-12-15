@@ -74,12 +74,19 @@ The scan page has the same export as a "Download register (CSV)" button.
 
 What the scanner looks at: quoted strings in code files, and values in YAML, TOML, JSON and .env files. Short or common IDs (`o3`, `whisper`) only match when the whole string is the ID and the line mentions a model, engine or deployment. It can't tell which platform your code calls, so each result lists every platform where that ID appears. IDs built at runtime aren't seen.
 
+## ModelBOM Watch (GitHub App)
+
+Beta, free during the beta. A GitHub App that scans every repo you install it on, public or private, with the same rules as the scanner above. It keeps one issue per repo, "ModelBOM: AI model register", up to date with each model ID, where it's used, its shutdown date, the suggested replacement and the provider page. It comments only when a model newly needs attention, and if you turn it on, opens draft pull requests that switch to the provider's named replacement. It never merges anything.
+
+There is no database: the register lives in an issue in your own repo. What it reads, what it logs, the permissions it asks for, the config file and how to self-host are in [docs/github-app.md](docs/github-app.md).
+
 ## Work on it
 
 ```
 pip install -e ".[dev]"
 python -m modelbom.build
 python -m pytest -q
+node --test tests/app/
 python -m http.server -d site
 ```
 
