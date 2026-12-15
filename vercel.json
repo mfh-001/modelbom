@@ -1,5 +1,14 @@
 {
   "buildCommand": "",
   "outputDirectory": "site",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 300,
+      "includeFiles": "data/calendar.json"
+    }
+  },
+  "crons": [
+    { "path": "/api/cron", "schedule": "41 6 * * *" }
+  ]
 }

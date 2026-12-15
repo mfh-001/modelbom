@@ -1,0 +1,20 @@
+{
+  "name": "ModelBOM Watch",
+  "url": "https://modelbom.vercel.app",
+  "description": "Keeps a register of the AI model IDs in your repos and warns when one is retired or shutting down. Can open draft pull requests that switch to the provider's named replacement.",
+  "hook_attributes": {
+    "url": "https://modelbom.vercel.app/api/webhook",
+    "active": true
+  },
+  "public": true,
+  "default_permissions": {
+    "contents": "write",
+    "issues": "write",
+    "pull_requests": "write",
+    "metadata": "read"
+  },
+  "default_events": [
+    "push",
+    "installation_repositories"
+  ]
+}
