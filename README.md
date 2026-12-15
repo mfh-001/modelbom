@@ -27,7 +27,7 @@ Each entry in `data/calendar.json` has the model ID, platform, status, shutdown 
 3. That text is saved to `data/sources/` without edits, and the hash goes into `data/sources/sources.json`.
 4. `python -m modelbom.build` checks each hash, parses the tables, and writes `data/calendar.json`. Rows that don't fit the expected format stop the build.
 
-Nothing is typed in by hand. If a provider page changes, it gets captured again.
+Nothing is typed in by hand. A GitHub Action re-reads every page daily with the same script (`scripts/refresh.py`). When a model ID, date, status or replacement changes, it opens a pull request listing exactly what changed.
 
 ## Not covered yet
 
