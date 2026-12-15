@@ -77,3 +77,9 @@ def test_longtail_scan_repo_on_local_clone(tmp_path):
     assert out["models"]["gpt-4.5-preview"]["state"] == "retired"
     assert out["worst"] == "retired"
     assert longtail.scan_repo("t/missing", scan.build_index(CAL), TODAY, CUTOFF, url=f"file://{tmp_path}/nope")["error"]
+
+
+def test_undated_claude_alias_uses_anthropic_dated_entry():
+    out = analyze.analyze(raw({"a/x": {"app.py": [[1, 'model="claude-haiku-4-5"']]}}), CAL, TODAY, CUTOFF)
+    dated = [e for e in CAL["entries"] if e["model_id"] == "claude-haiku-4-5-20251001"][0]
+    assert out["repos"]["a/x"]["models"]["claude-haiku-4-5"]["state"] == analyze.state(dated, TODAY, CUTOFF)

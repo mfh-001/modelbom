@@ -14,6 +14,7 @@ import argparse
 import collections
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -23,9 +24,19 @@ sys.path.insert(0, str(ROOT))
 from modelbom import scan  # noqa: E402
 
 
-def home_entries(entries: list[dict]) -> list[dict]:
+def home_entries(entries: list[dict], index: dict | None = None) -> list[dict]:
     native = [e for e in entries if e["source"]["snapshot"] != "azure.tsv"]
-    return native or entries
+    if native or index is None:
+        return native or entries
+    # undated anthropic ids like claude-haiku-4-5 follow their dated version
+    # (Anthropic's page: "This retirement includes claude-opus-4-5, the same model's ID without a date")
+    model_id = entries[0]["model_id"]
+    if model_id.startswith("claude-"):
+        dated = [e for k, v in index.items() if re.fullmatch(re.escape(model_id) + r"-\d{8}", k)
+                 for e in v if e["source"]["snapshot"] == "anthropic.tsv"]
+        if dated:
+            return dated
+    return entries
 
 
 def state(e: dict, today: dt.date, cutoff: dt.date) -> str:
@@ -47,14 +58,14 @@ def state(e: dict, today: dt.date, cutoff: dt.date) -> str:
 ORDER = ["retired", "rerouted", "by_cutoff", "later", "no_date"]
 
 
-def model_state(entries: list[dict], today: dt.date, cutoff: dt.date) -> str:
+def model_state(entries: list[dict], today: dt.date, cutoff: dt.date, index: dict | None = None) -> str:
     # bedrock lists one entry per region group; take the earliest bad news
-    return min((state(e, today, cutoff) for e in home_entries(entries)), key=ORDER.index)
+    return min((state(e, today, cutoff) for e in home_entries(entries, index)), key=ORDER.index)
 
 
 def classify(found: dict[str, list[str]], index: dict, today: dt.date, cutoff: dt.date) -> dict:
     """found: model id -> ["path:line", ...] for one repo"""
-    states = {m: model_state(index[m], today, cutoff) for m in found}
+    states = {m: model_state(index[m], today, cutoff, index) for m in found}
     worst = min(states.values(), key=ORDER.index) if states else None
     return {"models": {m: {"state": states[m], "where": found[m][:5]} for m in found}, "worst": worst}
 
@@ -63,6 +74,7 @@ def summarize(repos: dict, today: dt.date, cutoff: dt.date) -> dict:
     scanned = {k: r for k, r in repos.items() if not r.get("error")}
     with_models = [r for r in scanned.values() if r["models"]]
     at_risk = [r for r in with_models if r["worst"] in ("retired", "rerouted", "by_cutoff")]
+    all_risk = [r for r in with_models if all(v["state"] in ("retired", "rerouted", "by_cutoff") for v in r["models"].values())]
     model_counts = collections.Counter((m, v["state"]) for r in scanned.values() for m, v in r["models"].items())
     return {
         "today": today.isoformat(),
@@ -73,6 +85,9 @@ def summarize(repos: dict, today: dt.date, cutoff: dt.date) -> dict:
         "repos_at_risk": len(at_risk),
         "share_at_risk_of_repos_with_ids": round(len(at_risk) / len(with_models), 4) if with_models else None,
         "share_at_risk_of_scanned": round(len(at_risk) / len(scanned), 4) if scanned else None,
+        # stricter: every model id the repo mentions is retired, rerouted or gone by the cutoff
+        "repos_all_ids_at_risk": len(all_risk),
+        "share_all_ids_at_risk_of_repos_with_ids": round(len(all_risk) / len(with_models), 4) if with_models else None,
         "worst_state_counts": dict(collections.Counter(r["worst"] for r in with_models)),
         "top_models": [{"model_id": m, "state": s, "repos": c} for (m, s), c in model_counts.most_common(40)],
     }
