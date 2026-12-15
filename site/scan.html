@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ModelBOM scanner: which AI models does this repo use, and when do they shut down?</title>
+<meta name="description" content="Paste a public GitHub repo. ModelBOM lists the AI model IDs in its code and config, and when each one is retired by OpenAI, Anthropic, Google, AWS Bedrock or Microsoft Foundry.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --line: #e4e1da;
+    --red: #b42318; --amber: #a15c07; --green: #26734d; --blue: #1f5fa8; --chip: #f1efe9;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #ecebe6; --muted: #a09e97; --line: #2e2d2a; --chip: #23221f;
+            --red: #f0786c; --amber: #e0a54a; --green: #6cc396; --blue: #7fb0ea; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.5; }
+  main { max-width: 1000px; margin: 0 auto; padding: 32px 20px 80px; }
+  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 { font-size: 18px; margin: 36px 0 10px; }
+  p { margin: 0 0 12px; max-width: 720px; }
+  .muted { color: var(--muted); }
+  a { color: var(--blue); }
+  code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; }
+  form { display: flex; gap: 8px; margin: 22px 0 8px; flex-wrap: wrap; }
+  input[type=text] { flex: 1 1 380px; padding: 11px 12px; font-size: 16px; border: 1px solid var(--line);
+    border-radius: 8px; background: transparent; color: var(--fg); }
+  button { padding: 10px 18px; font-size: 15px; border-radius: 8px; border: 1px solid var(--fg); background: var(--fg); color: var(--bg); cursor: pointer; }
+  button:disabled { opacity: 0.5; cursor: default; }
+  #status { font-size: 14px; color: var(--muted); min-height: 21px; }
+  .err { color: var(--red); }
+  .summary { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 130px; }
+  .stat b { display: block; font-size: 22px; }
+  .model { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+  .model .id { font-family: ui-monospace, Menlo, monospace; font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--chip); font-size: 12px; margin-left: 8px; vertical-align: 2px; }
+  .b-retired { color: var(--red); } .b-rerouted { color: var(--blue); } .b-soon { color: var(--amber); }
+  .b-scheduled, .b-no_date { color: var(--green); }
+  ul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; }
+  li { margin: 2px 0; }
+  .locs { font-size: 13px; margin-top: 8px; }
+  .locs a { font-family: ui-monospace, Menlo, monospace; margin-right: 10px; overflow-wrap: anywhere; }
+  pre { background: var(--chip); padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+  footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; color: var(--muted); }
+  footer p { max-width: 820px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="/">Calendar</a><a href="/scan" class="on">Scan a repo</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
+  <h1>Scan a repo</h1>
+  <p>Paste a public GitHub repo. You get every AI model ID found in its code and config, and when each one shuts down.</p>
+  <p class="muted">The scan runs in your browser. Files are read straight from GitHub and nothing is sent to us.</p>
+
+  <form id="f">
+    <input type="text" id="repo" placeholder="github.com/owner/repo" autocomplete="off" spellcheck="false" aria-label="GitHub repository">
+    <button id="go">Scan</button>
+  </form>
+  <div id="status"></div>
+  <div id="out"></div>
+
+  <h2>Run it on every pull request</h2>
+  <p>Add this file to your repo as <code>.github/workflows/modelbom.yml</code>. It adds a warning next to each line that uses a model shutting down within 90 days. It doesn't fail your build unless you set <code>fail-on</code>.</p>
+  <pre>name: modelbom
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mfh-001/modelbom@v1
+        with:
+          days: 90           # warn when a model shuts down within this many days
+          fail-on: never     # or: retired, soon</pre>
+  <p>From the command line: <code>git clone https://github.com/mfh-001/modelbom &amp;&amp; python -m modelbom.scan /path/to/your/repo</code> (run it from inside the cloned folder).</p>
+
+  <footer>
+    <p>How matching works: the scanner reads code files and config files (YAML, TOML, JSON, .env) and looks at quoted strings and config values. Short or common IDs like <code>o3</code> or <code>whisper</code> only count when the whole string is the ID, so a variable named <code>o3</code> isn't flagged. Prefixes like <code>models/</code>, <code>openai/</code> and Bedrock's <code>us.</code> are stripped before matching.</p>
+    <p>What it can't tell: which platform your code calls. <code>gpt-4o</code> could be the OpenAI API or Azure, and the dates differ. Each result lists every platform where the ID appears, so you can pick yours. IDs built at runtime (from variables or env lookups) aren't seen.</p>
+    <p>Limits: public repos only, up to 600 files per scan. GitHub allows 60 unauthenticated API calls an hour per network, and each scan uses 2.</p>
+  </footer>
+</main>
+<script type="module">
+import { report, wantsFile, skipPath, MAX_BYTES } from "./scan.mjs";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+const MAX_FILES = 600;
+const label = { retired: "Retired", rerouted: "Rerouted", soon: "Shuts down soon", scheduled: "Has a date", no_date: "No date announced" };
+let calendar;
+
+function parseRepo(s) {
+  const m = s.trim().replace(/\.git$/, "").match(/(?:github\.com[/:])?([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)(?:\/tree\/([^/]+))?/);
+  return m ? { owner: m[1], repo: m[2], ref: m[3] } : null;
+}
+
+async function gh(path) {
+  const r = await fetch("https://api.github.com" + path, { headers: { Accept: "application/vnd.github+json" } });
+  if (r.status === 404) throw new Error("Repo not found. It may be private, or the name is wrong.");
+  if (r.status === 403 || r.status === 429) throw new Error("GitHub's hourly limit for unauthenticated requests was reached. Try again later, or use the GitHub Action.");
+  if (!r.ok) throw new Error(`GitHub returned ${r.status}.`);
+  return r.json();
+}
+
+async function pool(items, n, fn) {
+  const out = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } }));
+  return out;
+}
+
+function describe(p) {
+  const where = esc(p.platform) + (p.version ? ` (version ${esc(p.version)})` : "") + (p.scope ? ` <span class="muted">${esc(p.scope)}</span>` : "");
+  let what;
+  if (p.state === "rerouted") what = `rerouted, calls go to <code>${esc(p.replacement || "another model")}</code>`;
+  else if (p.shutdown_date) what = (p.state === "retired" ? "retired " : p.shutdown_date_kind === "not_before" ? "not before " : "shuts down ") + fmt(p.shutdown_date);
+  else what = "no date announced";
+  const repl = p.replacement && p.state !== "rerouted" ? `, suggested replacement <code>${esc(p.replacement)}</code>` : "";
+  return `<li>${where}: ${what}${repl}. <a href="${esc(p.source)}">source</a></li>`;
+}
+
+function render(r, ctx) {
+  const c = { retired: 0, rerouted: 0, soon: 0 };
+  r.models.forEach((m) => { if (m.worst in c) c[m.worst]++; });
+  const blob = (f, l) => `https://github.com/${ctx.owner}/${ctx.repo}/blob/${ctx.ref}/${f.split("/").map(encodeURIComponent).join("/")}#L${l}`;
+  $("out").innerHTML = `
+    <div class="summary">
+      <div class="stat"><b>${r.models.length}</b>model IDs found</div>
+      <div class="stat"><b class="b-retired">${c.retired}</b>retired</div>
+      <div class="stat"><b class="b-rerouted">${c.rerouted}</b>rerouted</div>
+      <div class="stat"><b class="b-soon">${c.soon}</b>within ${r.days} days</div>
+    </div>
+    <p class="muted">${ctx.scanned} files scanned in ${esc(ctx.owner)}/${esc(ctx.repo)} at ${esc(ctx.ref)}${ctx.note ? ". " + ctx.note : ""}. Dates from the calendar captured ${fmt(r.calendar_generated_at.slice(0, 10))}.</p>
+    ${r.models.length ? "" : "<p>No known model IDs found.</p>"}
+    ${r.models.map((m) => `<div class="model">
+      <span class="id">${esc(m.model_id)}</span><span class="badge b-${m.worst}">${label[m.worst]}</span>
+      <ul>${m.platforms.map(describe).join("")}</ul>
+      <div class="locs">${m.locations.slice(0, 20).map((l) => `<a href="${blob(l.file, l.line)}">${esc(l.file)}:${l.line}</a>`).join("")}${m.locations.length > 20 ? ` and ${m.locations.length - 20} more` : ""}</div>
+    </div>`).join("")}`;
+}
+
+async function run(input) {
+  const ctx = parseRepo(input);
+  if (!ctx) { $("status").innerHTML = '<span class="err">That doesn\'t look like a GitHub repo. Try owner/repo.</span>'; return; }
+  $("go").disabled = true; $("out").innerHTML = "";
+  history.replaceState(null, "", `?repo=${ctx.owner}/${ctx.repo}${ctx.ref ? "&ref=" + ctx.ref : ""}`);
+  try {
+    calendar ||= await (await fetch("calendar.json")).json();
+    $("status").textContent = "Reading the file list from GitHub...";
+    if (!ctx.ref) ctx.ref = (await gh(`/repos/${ctx.owner}/${ctx.repo}`)).default_branch;
+    const tree = await gh(`/repos/${ctx.owner}/${ctx.repo}/git/trees/${encodeURIComponent(ctx.ref)}?recursive=1`);
+    let files = tree.tree.filter((t) => t.type === "blob" && t.size <= MAX_BYTES && !skipPath(t.path) && wantsFile(t.path));
+    const notes = [];
+    if (tree.truncated) notes.push("GitHub returned a partial file list because the repo is very large");
+    if (files.length > MAX_FILES) { notes.push(`only the first ${MAX_FILES} of ${files.length} matching files were read`); files = files.slice(0, MAX_FILES); }
+    let done = 0;
+    const texts = await pool(files, 10, async (t) => {
+      const r = await fetch(`https://raw.githubusercontent.com/${ctx.owner}/${ctx.repo}/${encodeURIComponent(ctx.ref)}/${t.path.split("/").map(encodeURIComponent).join("/")}`);
+      $("status").textContent = `Reading files ${++done} of ${files.length}...`;
+      return { path: t.path, text: r.ok ? await r.text() : "" };
+    });
+    const r = report(texts, calendar, 90, new Date().toISOString().slice(0, 10));
+    render(r, { ...ctx, scanned: files.length, note: notes.join(", ") });
+    $("status").textContent = "";
+  } catch (e) {
+    $("status").innerHTML = `<span class="err">${esc(e.message)}</span>`;
+  } finally {
+    $("go").disabled = false;
+  }
+}
+
+$("f").addEventListener("submit", (e) => { e.preventDefault(); run($("repo").value); });
+const qs = new URLSearchParams(location.search);
+if (qs.get("repo")) { $("repo").value = qs.get("repo") + (qs.get("ref") ? "/tree/" + qs.get("ref") : ""); run($("repo").value); }
+</script>
+</body>
+</html>

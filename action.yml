@@ -1,0 +1,31 @@
+name: ModelBOM
+description: Warn when your code uses AI models that are retired or shutting down soon.
+author: mfh-001
+branding:
+  icon: clock
+  color: orange
+inputs:
+  path:
+    description: Folder to scan, relative to the repo root.
+    default: "."
+  days:
+    description: Warn when a model shuts down within this many days.
+    default: "90"
+  fail-on:
+    description: "Fail the job on: never, retired, or soon (retired, rerouted or within the window)."
+    default: "never"
+  calendar:
+    description: URL or path of calendar.json. Falls back to the copy in this action if the URL can't be reached.
+    default: "https://modelbom.vercel.app/calendar.json"
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        MB_PATH: ${{ inputs.path }}
+        MB_DAYS: ${{ inputs.days }}
+        MB_FAIL_ON: ${{ inputs.fail-on }}
+        MB_CALENDAR: ${{ inputs.calendar }}
+      run: |
+        PYTHONPATH="$GITHUB_ACTION_PATH" python3 -m modelbom.scan "$MB_PATH" \
+          --days "$MB_DAYS" --fail-on "$MB_FAIL_ON" --calendar "$MB_CALENDAR" --format github

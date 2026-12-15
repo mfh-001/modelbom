@@ -36,7 +36,37 @@ Nothing is typed in by hand. If a provider page changes, it gets captured again.
 - Fine-tuning schedules
 - Feature and endpoint shutdowns that aren't tied to a model ID
 
-## Use it
+## Scan a repo
+
+On the site: https://modelbom.vercel.app/scan. Paste a public GitHub repo. It runs in your browser.
+
+As a GitHub Action, in `.github/workflows/modelbom.yml`:
+
+```yaml
+name: modelbom
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mfh-001/modelbom@v1
+        with:
+          days: 90         # warn when a model shuts down within this many days
+          fail-on: never   # or: retired, soon
+```
+
+It adds a warning to each line that uses a retired, rerouted or soon-to-retire model. It reads the latest calendar from the site and falls back to the copy in the action if the site can't be reached.
+
+From the command line (Python 3.10+, no dependencies):
+
+```
+python -m modelbom.scan /path/to/repo --days 90 --fail-on never
+```
+
+What the scanner looks at: quoted strings in code files, and values in YAML, TOML, JSON and .env files. Short or common IDs (`o3`, `whisper`) only match when the whole string is the ID. It can't tell which platform your code calls, so each result lists every platform where that ID appears. IDs built at runtime aren't seen.
+
+## Work on it
 
 ```
 pip install -e ".[dev]"

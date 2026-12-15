@@ -1,0 +1,4 @@
+llm:
+  model: claude-opus-4-5-20251101  # main model
+  router: openai/o3
+  name: davinci-resolve

@@ -48,14 +48,18 @@
   footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 14px; color: var(--muted); }
   footer p { max-width: 820px; }
   .empty { padding: 24px 0; color: var(--muted); }
+  nav { display: flex; gap: 16px; font-size: 14px; margin-bottom: 24px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a.on { color: var(--fg); font-weight: 600; }
   @media (max-width: 720px) { .hide-sm { display: none; } }
 </style>
 </head>
 <body>
 <main>
+  <nav><a href="/" class="on">Calendar</a><a href="/scan">Scan a repo</a><a href="https://github.com/mfh-001/modelbom">GitHub</a></nav>
   <h1>ModelBOM</h1>
   <p class="muted">Shutdown dates for the AI models in your code. Every row links to the provider page it came from.</p>
-  <p>Providers retire models on a schedule, and the notices are spread across five different docs sites. This page puts them in one list. Paste a model name from your code to see when it stops working and what the provider suggests instead.</p>
+  <p>Providers retire models on a schedule, and the notices are spread across five different docs sites. This page puts them in one list. Paste a model name from your code to see when it stops working and what the provider suggests instead, or <a href="/scan">scan a whole repo</a>.</p>
   <p class="muted" id="checked"></p>
 
   <div class="lookup">
