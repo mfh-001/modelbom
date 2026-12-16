@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:31:10Z",
+ "generated_at": "2026-12-16T14:30:09Z",
  "sources": [
   {
    "key": "openai",
@@ -23,10 +23,10 @@
    "key": "google",
    "platform": "Gemini API",
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "retrieved_at": "2026-12-14T17:57:00Z",
+   "retrieved_at": "2026-12-16T14:30:09Z",
    "snapshot": "google.tsv",
-   "sha256_at_capture": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-   "method": "An early version of scripts/extract_tables.js (heading lines left empty) run on the live page, which redirected to aistudio.google.com/docs/deprecations; sha256 computed in the browser and matched against this file."
+   "sha256_at_capture": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+   "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   },
   {
    "key": "aws-bedrock",
@@ -1530,11 +1530,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tembedding-001\tApril 9, 2024\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\tembedding-001\tApril 9, 2024\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1554,11 +1554,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tembedding-gecko-001\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\tembedding-gecko-001\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1578,11 +1578,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-exp\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-exp\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1602,11 +1602,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-exp-03-07\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-exp-03-07\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1626,11 +1626,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-3.0-generate-002\tFebruary 6, 2025\tNovember 10, 2025\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-3.0-generate-002\tFebruary 6, 2025\tNovember 10, 2025\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -1650,11 +1650,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-fast-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-fast-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -1674,11 +1674,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -1698,11 +1698,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-2.0-flash-preview-image-generation\tMay 7, 2025\tNovember 14, 2025\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-2.0-flash-preview-image-generation\tMay 7, 2025\tNovember 14, 2025\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -1722,11 +1722,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-preview-05-20\tMay 20, 2025\tNovember 18, 2025\tgemini-3.6-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-preview-05-20\tMay 20, 2025\tNovember 18, 2025\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -1746,11 +1746,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-03-25\tMarch 3, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-03-25\tMarch 3, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1770,11 +1770,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-05-06\tMay 6, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-05-06\tMay 6, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1794,11 +1794,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-06-05\tJune 5, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-06-05\tJune 5, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1818,11 +1818,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-preview\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-preview\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -1842,11 +1842,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-preview-02-05\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-preview-02-05\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -1866,11 +1866,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 10",
-    "row": "10\tgemini-2.0-flash-live-001\tApril 9, 2025\tDecember 9, 2025\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "11\tgemini-2.0-flash-live-001\tApril 9, 2025\tDecember 9, 2025\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -1890,11 +1890,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 10",
-    "row": "10\tgemini-live-2.5-flash-preview\tJune 17, 2025\tDecember 9, 2025\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "11\tgemini-live-2.5-flash-preview\tJune 17, 2025\tDecember 9, 2025\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -1940,11 +1940,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\ttext-embedding-004\tApril 9, 2024\tJanuary 14, 2026\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\ttext-embedding-004\tApril 9, 2024\tJanuary 14, 2026\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1964,11 +1964,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-2.5-flash-image-preview\tMay 7, 2025\tJanuary 15, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-2.5-flash-image-preview\tMay 7, 2025\tJanuary 15, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2012,11 +2012,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-preview-09-2025\tSeptember 25, 2025\tFebruary 17, 2026\tgemini-3.5-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-preview-09-2025\tSeptember 25, 2025\tFebruary 17, 2026\tgemini-3.5-flash-lite",
     "row_continues": null
    }
   },
@@ -2036,11 +2036,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2060,11 +2060,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-ultra-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-ultra-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2156,11 +2156,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 3",
-    "row": "3\tgemini-3-pro-preview\tNovember 18, 2025\tMarch 9, 2026\tgemini-3.1-pro-preview",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "4\tgemini-3-pro-preview\tNovember 18, 2025\tMarch 9, 2026\tgemini-3.1-pro-preview",
     "row_continues": null
    }
   },
@@ -2278,11 +2278,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-lite-preview-09-2025\tSeptember 25, 2025\tMarch 31, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-lite-preview-09-2025\tSeptember 25, 2025\tMarch 31, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2326,11 +2326,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 25",
-    "row": "25\tgemini-robotics-er-1.5-preview\tSeptember 25, 2025\tApril 30, 2026\tgemini-robotics-er-2-preview",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "27\tgemini-robotics-er-1.5-preview\tSeptember 25, 2025\tApril 30, 2026\tgemini-robotics-er-2-preview",
     "row_continues": null
    }
   },
@@ -2542,11 +2542,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 3",
-    "row": "3\tgemini-3.1-flash-lite-preview\tMarch 3, 2026\tMay 25, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "4\tgemini-3.1-flash-lite-preview\tMarch 3, 2026\tMay 25, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2566,11 +2566,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -2590,11 +2590,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-001\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-001\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -2614,11 +2614,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2638,11 +2638,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-001\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-001\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2710,11 +2710,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-3-pro-image-preview\tNovember 20, 2025\tJune 25, 2026\tgemini-3-pro-image",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-3-pro-image-preview\tNovember 20, 2025\tJune 25, 2026\tgemini-3-pro-image",
     "row_continues": null
    }
   },
@@ -2734,11 +2734,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-3.1-flash-image-preview\tFebruary 26, 2026\tJune 25, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-3.1-flash-image-preview\tFebruary 26, 2026\tJune 25, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2758,11 +2758,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-2.0-generate-001\tApril 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-2.0-generate-001\tApril 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -2782,11 +2782,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-fast-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-fast-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -2806,11 +2806,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -3373,11 +3373,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-computer-use-preview-10-2025\tOctober 7, 2025\tJuly 28, 2026\tgemini-3.8-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-computer-use-preview-10-2025\tOctober 7, 2025\tJuly 28, 2026\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -3469,11 +3469,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-fast-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-fast-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3493,11 +3493,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3517,11 +3517,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-ultra-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-ultra-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3621,11 +3621,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 25",
-    "row": "25\tgemini-robotics-er-1.6-preview\tApril 14, 2026\tAugust 31, 2026\tgemini-robotics-er-2-preview",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "27\tgemini-robotics-er-1.6-preview\tApril 14, 2026\tAugust 31, 2026\tgemini-robotics-er-2-preview",
     "row_continues": null
    }
   },
@@ -4124,11 +4124,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 28",
-    "row": "28\tantigravity-preview-05-2026\tMay 19, 2026\tOctober 5, 2026\tantigravity-preview-09-2026",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated agents link",
+    "row": "30\tantigravity-preview-05-2026\tMay 19, 2026\tOctober 5, 2026\tantigravity-preview-09-2026",
     "row_continues": null
    }
   },
@@ -4229,11 +4229,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 20",
-    "row": "20\tgemini-omni-flash-preview\tJune 30, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "21\tgemini-omni-flash-preview\tJune 30, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4253,11 +4253,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-fast-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-fast-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4277,11 +4277,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4301,11 +4301,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-lite-generate-preview\tMarch 31, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-lite-generate-preview\tMarch 31, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4325,11 +4325,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 28",
-    "row": "28\tdeep-research-pro-preview-12-2025\tDecember 11, 2025\tOctober 23, 2026\tdeep-research-preview-04-2026",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated agents link",
+    "row": "30\tdeep-research-pro-preview-12-2025\tDecember 11, 2025\tOctober 23, 2026\tdeep-research-preview-04-2026",
     "row_continues": null
    }
   },
@@ -4954,11 +4954,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-2-preview\tMarch 10, 2026\tNovember 6, 2026\tgemini-embedding-2 (effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-2-preview\tMarch 10, 2026\tNovember 6, 2026\tgemini-embedding-2 (effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2)",
     "row_continues": null
    }
   },
@@ -5713,11 +5713,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash\tJune 17, 2025\tDecember 1, 2026\tgemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash\tJune 17, 2025\tDecember 1, 2026\tgemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
     "row_continues": null
    }
   },
@@ -5739,11 +5739,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro\tJune 17, 2025\tDecember 1, 2026\tgemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro\tJune 17, 2025\tDecember 1, 2026\tgemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
     "row_continues": null
    }
   },
@@ -5969,11 +5969,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 20",
-    "row": "20\tgemini-omni-1.1-flash\tAugust 27, 2026\tDecember 10, 2026\tgemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "21\tgemini-omni-1.1-flash\tAugust 27, 2026\tDecember 10, 2026\tgemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
     "row_continues": null
    }
   },
@@ -6297,7 +6297,7 @@
    "platform": "Gemini API",
    "model_id": "gemini-4-argon",
    "model_version": null,
-   "status": "deprecated",
+   "status": "rerouted",
    "shutdown_date": "2026-12-15",
    "shutdown_date_kind": "exact",
    "notice_date": null,
@@ -6305,15 +6305,15 @@
    "after_shutdown": "Calls are routed to gemini-4-carbon instead of failing.",
    "scope": null,
    "notes": [
-    "gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses."
+    "gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses."
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
-    "row": "0\tgemini-4-argon\tOctober 13, 2026\tDecember 15, 2026\tgemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "1\tgemini-4-argon\tOctober 13, 2026\tDecember 15, 2026\tgemini-4-carbon (gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses.)",
     "row_continues": null
    }
   },
@@ -6323,7 +6323,7 @@
    "platform": "Gemini API",
    "model_id": "lyria-realtime-exp",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-15",
    "shutdown_date_kind": "exact",
    "notice_date": null,
@@ -6331,15 +6331,15 @@
    "after_shutdown": null,
    "scope": null,
    "notes": [
-    "lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview."
+    "lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview."
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-realtime-exp\tMay 20, 2025\tDecember 15, 2026\tNone (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Deprecated models link",
+    "row": "25\tlyria-realtime-exp\tMay 20, 2025\tDecember 15, 2026\tNone (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview.)",
     "row_continues": null
    }
   },
@@ -6359,11 +6359,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 12",
-    "row": "12\tgemini-2.5-flash-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "13\tgemini-2.5-flash-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
     "row_continues": null
    }
   },
@@ -6383,11 +6383,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 12",
-    "row": "12\tgemini-2.5-pro-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "13\tgemini-2.5-pro-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
     "row_continues": null
    }
   },
@@ -6407,11 +6407,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3.1-flash-tts-preview\tFebruary 26, 2026\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "3\tgemini-3.1-flash-tts-preview\tFebruary 26, 2026\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
     "row_continues": null
    }
   },
@@ -8800,11 +8800,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-2.5-flash-image\tOctober 2, 2025\tMarch 15, 2027\tgemini-3.1-flash-lite-image",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-2.5-flash-image\tOctober 2, 2025\tMarch 15, 2027\tgemini-3.1-flash-lite-image",
     "row_continues": null
    }
   },
@@ -9738,11 +9738,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-2.5-flash-native-audio-preview-12-2025\tDecember 12, 2025\tMarch 31, 2027\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "10\tgemini-2.5-flash-native-audio-preview-12-2025\tDecember 12, 2025\tMarch 31, 2027\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -10470,11 +10470,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.1-flash-lite\tMay 7, 2026\tMay 7, 2027\tgemini-3.5-flash-lite",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.1-flash-lite\tMay 7, 2026\tMay 7, 2027\tgemini-3.5-flash-lite",
     "row_continues": null
    }
   },
@@ -13221,11 +13221,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 13",
-    "row": "13\tgemini-embedding-001\tJuly 14, 2025\tMay 14, 2028\tgemini-embedding-2",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Embedding models link",
+    "row": "14\tgemini-embedding-001\tJuly 14, 2025\tMay 14, 2028\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -13269,11 +13269,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tantigravity-preview-09-2026\tSeptember 17, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview agents link",
+    "row": "29\tantigravity-preview-09-2026\tSeptember 17, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13293,11 +13293,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tdeep-research-max-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview agents link",
+    "row": "29\tdeep-research-max-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13317,11 +13317,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tdeep-research-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview agents link",
+    "row": "29\tdeep-research-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13341,11 +13341,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 5",
-    "row": "5\tgemini-2.5-flash-lite\tJuly 22, 2025\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 2.5 Flash models link",
+    "row": "6\tgemini-2.5-flash-lite\tJuly 22, 2025\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13365,11 +13365,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3-flash-preview\tDecember 17, 2025\tNo shutdown date announced\tgemini-3.6-flash",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "3\tgemini-3-flash-preview\tDecember 17, 2025\tNo shutdown date announced\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -13389,11 +13389,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3-pro-image\tMay 28, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3-pro-image\tMay 28, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13413,11 +13413,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3.1-flash-image\tMay 28, 2026\tNo shutdown date announced\tgemini-nano-banana-3",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3.1-flash-image\tMay 28, 2026\tNo shutdown date announced\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -13437,11 +13437,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3.1-flash-lite-image\tJune 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3.1-flash-lite-image\tJune 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13461,11 +13461,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-3.1-flash-live-preview\tMarch 11, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "10\tgemini-3.1-flash-live-preview\tMarch 11, 2026\tNo shutdown date announced\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -13485,11 +13485,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3.1-pro-preview\tFebruary 19, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "3\tgemini-3.1-pro-preview\tFebruary 19, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13511,11 +13511,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.5-flash\tMay 19, 2026\tN/A\tgemini-3.6-flash (gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.5-flash\tMay 19, 2026\tN/A\tgemini-3.6-flash (gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash)",
     "row_continues": null
    }
   },
@@ -13535,11 +13535,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.5-flash-lite\tJuly 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.5-flash-lite\tJuly 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13559,11 +13559,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-3.5-live-translate-preview\tJune 2026\tNo shutdown date announced\tgemini-4-live-translate",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "10\tgemini-3.5-live-translate-preview\tJune 2026\tNo shutdown date announced\tgemini-4-live-translate",
     "row_continues": null
    }
   },
@@ -13583,11 +13583,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 11",
-    "row": "11\tgemini-3.5-transcribe\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-1",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Audio models link",
+    "row": "12\tgemini-3.5-transcribe\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-1",
     "row_continues": null
    }
   },
@@ -13607,11 +13607,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 8",
-    "row": "8\tgemini-3.5-transcribe-live\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-live-1",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Live API models link",
+    "row": "9\tgemini-3.5-transcribe-live\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-live-1",
     "row_continues": null
    }
   },
@@ -13631,11 +13631,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.6-flash\tJuly 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.6-flash\tJuly 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13657,11 +13657,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.7-flash\tAugust 13, 2026\tN/A\tgemini-3.8-flash (gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash)",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.7-flash\tAugust 13, 2026\tN/A\tgemini-3.8-flash (gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash)",
     "row_continues": null
    }
   },
@@ -13681,11 +13681,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash\tSeptember 2, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash\tSeptember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13705,11 +13705,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash-lite-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash-lite-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13729,11 +13729,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13753,11 +13753,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-live\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-live\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -13777,11 +13777,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-live-extended-thinking\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-live-extended-thinking\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -13801,10 +13801,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-carbon\tNovember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13825,10 +13825,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-hydrogen\tNovember 12, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13849,10 +13849,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-live\tDecember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13873,10 +13873,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-live-translate\tDecember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13897,10 +13897,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-neon\tNovember 18, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13921,11 +13921,35 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 26",
-    "row": "26\tgemini-decision-1\tNovember 11, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini Decision models link",
+    "row": "28\tgemini-decision-1\tNovember 11, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-decision-2",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-decision-2",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-16T14:30:09Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini Decision models link",
+    "row": "28\tgemini-decision-2\tDecember 15, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13945,11 +13969,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 13",
-    "row": "13\tgemini-embedding-2\tApril 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Embedding models link",
+    "row": "14\tgemini-embedding-2\tApril 22, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13969,11 +13993,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-nano-banana-2.1\tOctober 6, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-nano-banana-2.1\tOctober 6, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13993,11 +14017,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-nano-banana-3\tDecember 8, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-nano-banana-3\tDecember 8, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14017,11 +14041,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 19",
-    "row": "19\tgemini-omni-1.2-flash\tNovember 5, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Gemini Omni Flash models link",
+    "row": "20\tgemini-omni-1.2-flash\tNovember 5, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14041,11 +14065,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 24",
-    "row": "24\tgemini-robotics-er-2-preview\tJuly 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "26\tgemini-robotics-er-2-preview\tJuly 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14065,11 +14089,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 24",
-    "row": "24\tgemini-robotics-er-2-streaming-preview\tJuly 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "26\tgemini-robotics-er-2-streaming-preview\tJuly 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14089,11 +14113,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 11",
-    "row": "11\tgemini-transcribe-1\tDecember 10, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Audio models link",
+    "row": "12\tgemini-transcribe-1\tDecember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14113,11 +14137,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 8",
-    "row": "8\tgemini-transcribe-live-1\tDecember 10, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Live API models link",
+    "row": "9\tgemini-transcribe-live-1\tDecember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14137,11 +14161,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 21",
-    "row": "21\tgenie-4\tNovember 19, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Genie models link",
+    "row": "22\tgenie-4\tNovember 19, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14161,11 +14185,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-3-clip-preview\tMarch 25, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "24\tlyria-3-clip-preview\tMarch 25, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14185,11 +14209,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-3-pro-preview\tMarch 25, 2026\tNo shutdown date announced\tlyria-3.5",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Preview models link",
+    "row": "24\tlyria-3-pro-preview\tMarch 25, 2026\tNo shutdown date announced\tlyria-3.5",
     "row_continues": null
    }
   },
@@ -14209,11 +14233,35 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 22",
-    "row": "22\tlyria-3.5\tSeptember 3, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Lyria models link",
+    "row": "23\tlyria-3.5\tSeptember 3, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/lyria-4",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "lyria-4",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-16T14:30:09Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "table": "Lyria models link",
+    "row": "23\tlyria-4\tDecember 15, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },

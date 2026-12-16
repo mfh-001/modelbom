@@ -21,10 +21,10 @@
     "key": "google",
     "platform": "Gemini API",
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-16T14:30:09Z",
     "snapshot": "google.tsv",
-    "sha256_at_capture": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "method": "An early version of scripts/extract_tables.js (heading lines left empty) run on the live page, which redirected to aistudio.google.com/docs/deprecations; sha256 computed in the browser and matched against this file."
+    "sha256_at_capture": "23d9024d7b4773c256588b832101c4aca9155ae46ab322508558e59e48310318",
+    "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   },
   {
     "key": "aws-bedrock",
