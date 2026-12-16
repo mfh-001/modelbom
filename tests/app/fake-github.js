@@ -37,6 +37,7 @@ export class FakeGitHub {
     this.isPrivate = isPrivate;
     this.permissions = permissions;
     this.hasIssues = true;
+    this.issueAuthor = "modelbom-watch[bot]"; // github-actions[bot] when the Action opens it
     this.blobs = new Map();
     this.commits = new Map();
     this.refs = new Map();
@@ -128,7 +129,7 @@ export class FakeGitHub {
       return ok(this.issues.filter((i) => u.searchParams.get("creator") === i.user.login));
     }
     if (p === `${repo}/issues` && method === "POST") {
-      const issue = { number: this.issues.length + 1, title: body.title, body: body.body, state: "open", user: { login: "modelbom-watch[bot]" } };
+      const issue = { number: this.issues.length + 1, title: body.title, body: body.body, state: "open", user: { login: this.issueAuthor } };
       this.issues.push(issue);
       return ok(issue, 201);
     }

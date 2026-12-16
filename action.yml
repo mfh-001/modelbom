@@ -17,6 +17,15 @@ inputs:
   calendar:
     description: URL or path of calendar.json. Falls back to the copy in this action if the URL can't be reached.
     default: "https://modelbom.vercel.app/calendar.json"
+  register:
+    description: "Keep the \"ModelBOM: AI model register\" issue in this repo up to date. Needs `permissions: issues: write` in the workflow."
+    default: "false"
+  license-key:
+    description: Needed for register on private repos after the free beta ends on 2027-01-31. Public repos never need one.
+    default: ""
+  token:
+    description: Token used to read the repo details and write the register issue.
+    default: ${{ github.token }}
 runs:
   using: composite
   steps:
@@ -29,3 +38,14 @@ runs:
       run: |
         PYTHONPATH="$GITHUB_ACTION_PATH" python3 -m modelbom.scan "$MB_PATH" \
           --days "$MB_DAYS" --fail-on "$MB_FAIL_ON" --calendar "$MB_CALENDAR" --format github
+    - if: ${{ !cancelled() && inputs.register == 'true' }}
+      shell: bash
+      env:
+        MB_PATH: ${{ inputs.path }}
+        MB_DAYS: ${{ inputs.days }}
+        MB_CALENDAR: ${{ inputs.calendar }}
+        MB_TOKEN: ${{ inputs.token }}
+        MB_LICENSE_KEY: ${{ inputs.license-key }}
+      run: |
+        if ! command -v node >/dev/null; then echo "ModelBOM: register issue not updated because Node.js was not found on this runner."; exit 0; fi
+        node "$GITHUB_ACTION_PATH/app/ci.js"
