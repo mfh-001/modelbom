@@ -58,6 +58,35 @@ jobs:
 
 It adds a warning to each line that uses a retired, rerouted or soon-to-retire model. It reads the latest calendar from the site and falls back to the copy in the action if the site can't be reached.
 
+To also keep the "ModelBOM: AI model register" issue in your repo, without installing the GitHub App, turn on `register` and give the workflow permission to write issues:
+
+```yaml
+name: modelbom
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * *"   # daily, so calendar changes reach you without a push
+permissions:
+  contents: read
+  issues: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: mfh-001/modelbom@v1
+        with:
+          register: true
+          # license-key: ${{ secrets.MODELBOM_LICENSE_KEY }}   # private repos, after the beta
+```
+
+The issue is the same one the app keeps: same table, same change list, and a comment only when a model newly needs attention. It is only updated on runs for the default branch, so pull requests don't change it. `ignore` and `days` in `.github/modelbom.yml` apply to it (if the file has no `days`, the action's `days` input is used).
+
+Your code stays in your CI. The action reads files on the runner and sends nothing except requests to your own repo's GitHub API (with the workflow's `GITHUB_TOKEN`) to read the repo details and write the issue. The only other request is a download of the public calendar.
+
+`register` is free on public repos. On private repos it is free during the beta, through January 31, 2027. After that it needs a `license-key` (see https://modelbom.vercel.app/pricing). The key is checked offline. Without a valid key the scan and the warnings still run, the issue is not updated, and the log says why. A missing or wrong key never fails the build.
+
 From the command line (Python 3.10+, no dependencies):
 
 ```

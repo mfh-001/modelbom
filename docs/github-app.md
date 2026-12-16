@@ -77,6 +77,16 @@ In globs, `*` matches anything except `/`, `**` matches any number of folders, `
 
 Anything the parser doesn't understand is ignored, bad values fall back to the default, and the problem is listed under "Notes" in the register issue. Files over 10 KB are ignored.
 
+## Without installing the app
+
+If you'd rather not give a third-party app access to your code, the GitHub Action can keep the same register issue from inside your own workflow. Set `register: true` and add `permissions: issues: write` to the workflow. The full example is in the README under "Scan a repo".
+
+- It writes the same issue as the app, with the same marker, change list and comments, so you can switch between the two without getting a second issue.
+- Files are read on the runner. The only requests are to your own repo's GitHub API, with the workflow's `GITHUB_TOKEN`, and a download of the public calendar. No file contents or register data are sent anywhere else, and nothing reaches the ModelBOM servers except that calendar download.
+- `.github/modelbom.yml` works the same (`ignore`, `days`). `fix_prs` does not: only the app opens pull requests.
+- The issue is only updated on runs for the default branch. Add a daily `schedule` trigger so calendar changes reach you without a push.
+- Free on public repos. Private repos are free during the beta (through January 31, 2027) and then need a `license-key` input, checked offline. Without one the scan still runs and prints its warnings, but the issue is not updated. It never fails the build.
+
 ## Self-hosting
 
 You need a Vercel project (or anything that runs Vercel-style Node 22 functions) and a GitHub account or org to own the app.
