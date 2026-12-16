@@ -127,7 +127,7 @@ export function render({ result, repo, providers, notes = [], log }, limits = { 
   for (const m of result.models) if (m.worst in counts) counts[m.worst]++;
   const risky = counts.retired + counts.rerouted + counts.soon;
   const parts = [MARKER,
-    `ModelBOM Watch keeps this issue up to date. It lists the AI model IDs found on the \`${escapeMd(repo.branch)}\` branch and when each one shuts down, based on the providers' own deprecation pages.`,
+    `ModelBOM keeps this issue up to date. It lists the AI model IDs found on the \`${escapeMd(repo.branch)}\` branch and when each one shuts down, based on the providers' own deprecation pages.`,
     ""];
   if (!result.models.length) parts.push("No known model IDs were found in this repo.");
   else if (!risky) parts.push(`${idCount(result.models.length)} found. None are retired, rerouted, or shutting down within ${result.days} days.`);
