@@ -120,3 +120,7 @@ Known limits: if a push and the daily run scan the same repo at the same moment,
 ```
 node --test tests/app/
 ```
+
+## What changes with the replacement
+
+For models with a known replacement, the register issue and draft fix PRs include a short list of what changes when you switch, such as parameters the new model rejects or features it drops. Every note links the provider page it came from. The notes live in `app/changes.js` and carry the date they were last checked.

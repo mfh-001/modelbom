@@ -1,5 +1,6 @@
 // Draft pull requests that swap a model ID for the provider's named replacement.
 // No network here; app/run.js does the GitHub calls.
+import { changesFor, changesMarkdown } from "./changes.js";
 import { findInText, summarize, QUOTED } from "../site/scan.mjs";
 import { AT_RISK, escapeMd, blobUrl, platformLabel } from "./register.js";
 
@@ -96,9 +97,10 @@ export function prBody(c, edits, repo, untouched = []) {
     "",
     "The replacement is the one the model's own provider names. If you call this model through another platform, such as a Microsoft Foundry deployment, check that platform's row above, since its date and replacement can differ. If your platform isn't listed, this change may not apply to you.",
     "",
-    "### Changed lines",
-    "",
   ];
+  const sets = changesFor(c.model_id, c.platforms);
+  if (sets.length) parts.push("### What changes with the replacement", "", changesMarkdown(sets, escapeMd), "");
+  parts.push("### Changed lines", "");
   let size = parts.join("\n").length;
   let skipped = 0;
   for (const e of edits) {

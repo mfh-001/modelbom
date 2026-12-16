@@ -1,3 +1,4 @@
+import { changesFor, changesMarkdown } from "./changes.js";
 import { deflateRawSync, inflateRawSync } from "node:zlib";
 
 // Builds the body of the register issue. No network here.
@@ -134,6 +135,12 @@ export function render({ result, repo, providers, notes = [], log }, limits = { 
   if (result.models.length) {
     parts.push("", "Each row is one platform that lists the model. The scanner can't tell which platform your code calls, so check the rows for the one you use.",
       "", table(result, repo, providers, limits.maxLocs, limits.maxRows));
+  }
+  const seen = new Set();
+  const sets = result.models.filter((m) => m.worst in counts).flatMap((m) => changesFor(m.model_id, m.platforms))
+    .filter((c) => !seen.has(c) && seen.add(c));
+  if (sets.length) {
+    parts.push("", "<details><summary>What changes with the replacement</summary>", "", changesMarkdown(sets, escapeMd), "", "</details>");
   }
   if (notes.length) parts.push("", "Notes:", ...notes.map((n) => `- ${escapeMd(n)}`));
   parts.push("", "### Changes", "", ...log.map(([date, text]) => `- ${date}: ${text}`));
