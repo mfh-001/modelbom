@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:31:10Z",
+ "generated_at": "2026-12-18T09:43:45Z",
  "sources": [
   {
    "key": "openai",
@@ -23,10 +23,10 @@
    "key": "google",
    "platform": "Gemini API",
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "retrieved_at": "2026-12-14T17:57:00Z",
+   "retrieved_at": "2026-12-18T09:43:45Z",
    "snapshot": "google.tsv",
-   "sha256_at_capture": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-   "method": "An early version of scripts/extract_tables.js (heading lines left empty) run on the live page, which redirected to aistudio.google.com/docs/deprecations; sha256 computed in the browser and matched against this file."
+   "sha256_at_capture": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+   "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   },
   {
    "key": "aws-bedrock",
@@ -41,10 +41,10 @@
    "key": "azure",
    "platform": "Microsoft Foundry",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "retrieved_at": "2026-12-14T17:58:30Z",
+   "retrieved_at": "2026-12-18T09:43:45Z",
    "snapshot": "azure.tsv",
-   "sha256_at_capture": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-   "method": "scripts/extract_tables.js run on the live page; sha256 computed in the browser and matched against this file. Fine-tuning schedules on the same page are not in the calendar yet."
+   "sha256_at_capture": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
+   "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   }
  ],
  "entries": [
@@ -1530,11 +1530,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tembedding-001\tApril 9, 2024\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\tembedding-001\tApril 9, 2024\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1554,11 +1554,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tembedding-gecko-001\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\tembedding-gecko-001\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1578,11 +1578,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-exp\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-exp\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1602,11 +1602,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-exp-03-07\t\tOctober 30, 2025\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-exp-03-07\t\tOctober 30, 2025\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1626,11 +1626,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-3.0-generate-002\tFebruary 6, 2025\tNovember 10, 2025\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-3.0-generate-002\tFebruary 6, 2025\tNovember 10, 2025\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -1650,11 +1650,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-fast-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-fast-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -1674,11 +1674,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-generate-preview\tJuly 31, 2025\tNovember 12, 2025\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -1698,11 +1698,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-2.0-flash-preview-image-generation\tMay 7, 2025\tNovember 14, 2025\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-2.0-flash-preview-image-generation\tMay 7, 2025\tNovember 14, 2025\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -1722,11 +1722,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-preview-05-20\tMay 20, 2025\tNovember 18, 2025\tgemini-3.6-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-preview-05-20\tMay 20, 2025\tNovember 18, 2025\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -1746,11 +1746,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-03-25\tMarch 3, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-03-25\tMarch 3, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1770,11 +1770,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-05-06\tMay 6, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-05-06\tMay 6, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1794,11 +1794,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro-preview-06-05\tJune 5, 2025\tDecember 2, 2025\tgemini-3.8-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro-preview-06-05\tJune 5, 2025\tDecember 2, 2025\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -1818,11 +1818,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-preview\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-preview\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -1842,11 +1842,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-preview-02-05\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-preview-02-05\tFebruary 5, 2025\tDecember 9, 2025\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -1866,11 +1866,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 10",
-    "row": "10\tgemini-2.0-flash-live-001\tApril 9, 2025\tDecember 9, 2025\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "11\tgemini-2.0-flash-live-001\tApril 9, 2025\tDecember 9, 2025\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -1890,11 +1890,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 10",
-    "row": "10\tgemini-live-2.5-flash-preview\tJune 17, 2025\tDecember 9, 2025\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "11\tgemini-live-2.5-flash-preview\tJune 17, 2025\tDecember 9, 2025\tgemini-4-live",
     "row_continues": null
    }
   },
@@ -1940,11 +1940,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\ttext-embedding-004\tApril 9, 2024\tJanuary 14, 2026\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\ttext-embedding-004\tApril 9, 2024\tJanuary 14, 2026\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -1964,11 +1964,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-2.5-flash-image-preview\tMay 7, 2025\tJanuary 15, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-2.5-flash-image-preview\tMay 7, 2025\tJanuary 15, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2012,11 +2012,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-preview-09-2025\tSeptember 25, 2025\tFebruary 17, 2026\tgemini-3.5-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-preview-09-2025\tSeptember 25, 2025\tFebruary 17, 2026\tgemini-3.5-flash-lite",
     "row_continues": null
    }
   },
@@ -2036,11 +2036,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2060,11 +2060,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-ultra-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-ultra-generate-preview-06-06\tJune 24, 2025\tFebruary 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2156,11 +2156,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 3",
-    "row": "3\tgemini-3-pro-preview\tNovember 18, 2025\tMarch 9, 2026\tgemini-3.1-pro-preview",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "4\tgemini-3-pro-preview\tNovember 18, 2025\tMarch 9, 2026\tgemini-3.1-pro-preview",
     "row_continues": null
    }
   },
@@ -2278,11 +2278,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash-lite-preview-09-2025\tSeptember 25, 2025\tMarch 31, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash-lite-preview-09-2025\tSeptember 25, 2025\tMarch 31, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2326,11 +2326,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 25",
-    "row": "25\tgemini-robotics-er-1.5-preview\tSeptember 25, 2025\tApril 30, 2026\tgemini-robotics-er-2-preview",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "27\tgemini-robotics-er-1.5-preview\tSeptember 25, 2025\tApril 30, 2026\tgemini-robotics-er-2-preview",
     "row_continues": null
    }
   },
@@ -2542,11 +2542,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 3",
-    "row": "3\tgemini-3.1-flash-lite-preview\tMarch 3, 2026\tMay 25, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "4\tgemini-3.1-flash-lite-preview\tMarch 3, 2026\tMay 25, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2566,11 +2566,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -2590,11 +2590,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-001\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-001\tFebruary 5, 2025\tJune 1, 2026\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -2614,11 +2614,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2638,11 +2638,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 7",
-    "row": "7\tgemini-2.0-flash-lite-001\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "8\tgemini-2.0-flash-lite-001\tFebruary 25, 2025\tJune 1, 2026\tgemini-3.1-flash-lite",
     "row_continues": null
    }
   },
@@ -2710,11 +2710,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-3-pro-image-preview\tNovember 20, 2025\tJune 25, 2026\tgemini-3-pro-image",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-3-pro-image-preview\tNovember 20, 2025\tJune 25, 2026\tgemini-3-pro-image",
     "row_continues": null
    }
   },
@@ -2734,11 +2734,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 16",
-    "row": "16\tgemini-3.1-flash-image-preview\tFebruary 26, 2026\tJune 25, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "17\tgemini-3.1-flash-image-preview\tFebruary 26, 2026\tJune 25, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -2758,11 +2758,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-2.0-generate-001\tApril 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-2.0-generate-001\tApril 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -2782,11 +2782,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-fast-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-fast-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -2806,11 +2806,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.0-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.0-generate-001\tSeptember 9, 2025\tJune 30, 2026\tgemini-omni-1.2-flash or the GA models on the Gemini Enterprise Agent Platform",
     "row_continues": null
    }
   },
@@ -3373,11 +3373,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-computer-use-preview-10-2025\tOctober 7, 2025\tJuly 28, 2026\tgemini-3.8-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-computer-use-preview-10-2025\tOctober 7, 2025\tJuly 28, 2026\tgemini-3.8-flash",
     "row_continues": null
    }
   },
@@ -3469,11 +3469,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-fast-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-fast-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3493,11 +3493,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3517,11 +3517,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 17",
-    "row": "17\timagen-4.0-ultra-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "18\timagen-4.0-ultra-generate-001\tJune 24, 2025\tAugust 17, 2026\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -3597,9 +3597,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2e\t2026-04-09\tRetired\t2026-08-28\tMAI-Image-2.5-Flash",
     "row_continues": null
@@ -3621,11 +3621,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 25",
-    "row": "25\tgemini-robotics-er-1.6-preview\tApril 14, 2026\tAugust 31, 2026\tgemini-robotics-er-2-preview",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "27\tgemini-robotics-er-1.6-preview\tApril 14, 2026\tAugust 31, 2026\tgemini-robotics-er-2-preview",
     "row_continues": null
    }
   },
@@ -3648,9 +3648,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "NTT Data",
     "row": "17\ttsuzumi-7b\t2\tLegacy\t2026-08-31\ttsuzumi2",
     "row_continues": null
@@ -3675,9 +3675,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Nixtla",
     "row": "16\tTimeGEN-1\t1\tDeprecated\t2026-08-31\tTimeGPT-1, TimegGPT-2.1",
     "row_continues": null
@@ -3782,9 +3782,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Transcribe-1\t2026-01-23\tPreview\t2026-09-15\tMAI-Transcribe-1.5",
     "row_continues": null
@@ -4124,11 +4124,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 28",
-    "row": "28\tantigravity-preview-05-2026\tMay 19, 2026\tOctober 5, 2026\tantigravity-preview-09-2026",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated agents link",
+    "row": "30\tantigravity-preview-05-2026\tMay 19, 2026\tOctober 5, 2026\tantigravity-preview-09-2026",
     "row_continues": null
    }
   },
@@ -4205,9 +4205,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-command-a-plus-05-2026\t1\tPreview\t2026-10-16\tcoherelabs-command-a-plus-05-2026-fp8[^1], coherelabs-command-a-plus-05-2026-bf16[^1], coherelabs-command-a-plus-05-2026-w4a4[^1]",
     "row_continues": null
@@ -4229,11 +4229,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 20",
-    "row": "20\tgemini-omni-flash-preview\tJune 30, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "21\tgemini-omni-flash-preview\tJune 30, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4253,11 +4253,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-fast-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-fast-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4277,11 +4277,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-generate-preview\tOctober 15, 2025\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4301,11 +4301,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 18",
-    "row": "18\tveo-3.1-lite-generate-preview\tMarch 31, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "19\tveo-3.1-lite-generate-preview\tMarch 31, 2026\tOctober 22, 2026\tgemini-omni-1.2-flash",
     "row_continues": null
    }
   },
@@ -4325,11 +4325,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 28",
-    "row": "28\tdeep-research-pro-preview-12-2025\tDecember 11, 2025\tOctober 23, 2026\tdeep-research-preview-04-2026",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated agents link",
+    "row": "30\tdeep-research-pro-preview-12-2025\tDecember 11, 2025\tOctober 23, 2026\tdeep-research-preview-04-2026",
     "row_continues": null
    }
   },
@@ -4928,9 +4928,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-image-1\t2025-04-15\tPreview\t2026-10-28\t—",
     "row_continues": null
@@ -4954,11 +4954,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 14",
-    "row": "14\tgemini-embedding-2-preview\tMarch 10, 2026\tNovember 6, 2026\tgemini-embedding-2 (effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "15\tgemini-embedding-2-preview\tMarch 10, 2026\tNovember 6, 2026\tgemini-embedding-2 (effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2)",
     "row_continues": null
    }
   },
@@ -5170,9 +5170,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tcodex-mini\t2025-05-16\tDeprecated\t2026-11-17\t—",
     "row_continues": null
@@ -5197,9 +5197,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-chat-latest\t2026-05-05\tPreview\t2026-11-17\t—",
     "row_continues": null
@@ -5224,9 +5224,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-chat-latest\t2026-06-24\tPreview\t2026-11-17\t—",
     "row_continues": null
@@ -5252,9 +5252,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to1\t2024-12-17\tDeprecated\t2026-11-19\tgpt-5.6-sol[^4]",
     "row_continues": null
@@ -5280,9 +5280,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to1-pro\t2025-03-19\tDeprecated\t2026-11-19\tgpt-5.6-sol[^4]",
     "row_continues": null
@@ -5308,9 +5308,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to3\t2025-04-16\tDeprecated\t2026-11-19\tgpt-5.6-sol[^4]",
     "row_continues": null
@@ -5336,9 +5336,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to3-deep-research\t2025-06-26\tDeprecated\t2026-11-19\tgpt-5.6-sol[^4]",
     "row_continues": null
@@ -5364,9 +5364,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to3-mini\t2025-01-31\tDeprecated\t2026-11-19\tgpt-5.6-terra[^4]",
     "row_continues": null
@@ -5392,9 +5392,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to3-pro\t2025-06-10\tDeprecated\t2026-11-19\tgpt-5.6-sol[^4]",
     "row_continues": null
@@ -5420,9 +5420,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\to4-mini\t2025-04-16\tDeprecated\t2026-11-19\tgpt-5.6-terra[^4]",
     "row_continues": null
@@ -5447,9 +5447,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2.5\t2026-06-02\tPreview\t2026-11-24\t—",
     "row_continues": null
@@ -5474,9 +5474,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2.5-Flash\t2026-06-02\tPreview\t2026-11-24\t—",
     "row_continues": null
@@ -5501,9 +5501,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2.5-Pro\t2026-06-19\tPreview\t2026-11-24\t—",
     "row_continues": null
@@ -5636,9 +5636,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-sonnet-4-5\t1\tGA\t2026-11-30\tclaude-sonnet-5-5",
     "row_continues": null
@@ -5713,11 +5713,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 6",
-    "row": "6\tgemini-2.5-flash\tJune 17, 2025\tDecember 1, 2026\tgemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "7\tgemini-2.5-flash\tJune 17, 2025\tDecember 1, 2026\tgemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
     "row_continues": null
    }
   },
@@ -5739,11 +5739,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 4",
-    "row": "4\tgemini-2.5-pro\tJune 17, 2025\tDecember 1, 2026\tgemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "5\tgemini-2.5-pro\tJune 17, 2025\tDecember 1, 2026\tgemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
     "row_continues": null
    }
   },
@@ -5862,9 +5862,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Transcribe-2-Streaming\t2026-08-06\tPreview\t2026-12-04\t—",
     "row_continues": null
@@ -5889,9 +5889,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-chat-latest\t2026-05-28\tPreview\t2026-12-08\t—",
     "row_continues": null
@@ -5916,9 +5916,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "15\tMinistral-3B\t1\tGA\t2026-12-09\tministral-ministral-4b-instruct",
     "row_continues": null
@@ -5943,9 +5943,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "15\tmistral-medium-2505\t1\tGA\t2026-12-09\tmistral-medium-3-5",
     "row_continues": null
@@ -5969,11 +5969,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 20",
-    "row": "20\tgemini-omni-1.1-flash\tAugust 27, 2026\tDecember 10, 2026\tgemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "21\tgemini-omni-1.1-flash\tAugust 27, 2026\tDecember 10, 2026\tgemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
     "row_continues": null
    }
   },
@@ -6279,13 +6279,14 @@
    "after_shutdown": null,
    "scope": null,
    "notes": [
-    "Page lifecycle label: Preview."
+    "Page lifecycle label: Preview.",
+    "The retirement date has passed but the page has not changed the label."
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4-Pro-0813\t2026-08-13\tPreview\t2026-12-15\t—",
     "row_continues": null
@@ -6297,7 +6298,7 @@
    "platform": "Gemini API",
    "model_id": "gemini-4-argon",
    "model_version": null,
-   "status": "deprecated",
+   "status": "rerouted",
    "shutdown_date": "2026-12-15",
    "shutdown_date_kind": "exact",
    "notice_date": null,
@@ -6305,15 +6306,15 @@
    "after_shutdown": "Calls are routed to gemini-4-carbon instead of failing.",
    "scope": null,
    "notes": [
-    "gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses."
+    "gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses."
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
-    "row": "0\tgemini-4-argon\tOctober 13, 2026\tDecember 15, 2026\tgemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "1\tgemini-4-argon\tOctober 13, 2026\tDecember 15, 2026\tgemini-4-carbon (gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses.)",
     "row_continues": null
    }
   },
@@ -6323,7 +6324,7 @@
    "platform": "Gemini API",
    "model_id": "lyria-realtime-exp",
    "model_version": null,
-   "status": "deprecated",
+   "status": "retired",
    "shutdown_date": "2026-12-15",
    "shutdown_date_kind": "exact",
    "notice_date": null,
@@ -6331,87 +6332,15 @@
    "after_shutdown": null,
    "scope": null,
    "notes": [
-    "lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview."
+    "lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview."
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-realtime-exp\tMay 20, 2025\tDecember 15, 2026\tNone (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "google/gemini-2.5-flash-preview-tts",
-   "provider": "Google",
-   "platform": "Gemini API",
-   "model_id": "gemini-2.5-flash-preview-tts",
-   "model_version": null,
-   "status": "deprecated",
-   "shutdown_date": "2026-12-18",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
-    "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 12",
-    "row": "12\tgemini-2.5-flash-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "google/gemini-2.5-pro-preview-tts",
-   "provider": "Google",
-   "platform": "Gemini API",
-   "model_id": "gemini-2.5-pro-preview-tts",
-   "model_version": null,
-   "status": "deprecated",
-   "shutdown_date": "2026-12-18",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
-    "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 12",
-    "row": "12\tgemini-2.5-pro-preview-tts\tMay 20, 2025\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "google/gemini-3.1-flash-tts-preview",
-   "provider": "Google",
-   "platform": "Gemini API",
-   "model_id": "gemini-3.1-flash-tts-preview",
-   "model_version": null,
-   "status": "deprecated",
-   "shutdown_date": "2026-12-18",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [],
-   "source": {
-    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
-    "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3.1-flash-tts-preview\tFebruary 26, 2026\tDecember 18, 2026\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Deprecated models link",
+    "row": "25\tlyria-realtime-exp\tMay 20, 2025\tDecember 15, 2026\tNone (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview.)",
     "row_continues": null
    }
   },
@@ -6433,9 +6362,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Black Forest Labs",
     "row": "2\tFLUX-1.1-pro\t1\tGA\t2027-01-05\t—",
     "row_continues": null
@@ -6459,9 +6388,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Black Forest Labs",
     "row": "2\tFLUX.1-Kontext-pro\t1\tGA\t2027-01-05\t—",
     "row_continues": null
@@ -6642,9 +6571,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-chat-latest\t2026-08-06\tPreview\t2027-01-12\t—",
     "row_continues": null
@@ -6669,9 +6598,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o\t2024-05-13\tDeprecated\t2027-01-14[^2]\tgpt-5.1 (2025-11-13)",
     "row_continues": null
@@ -6929,9 +6858,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-5-5-fast\t2\tGA\t2027-01-15\t—",
     "row_continues": null
@@ -6955,9 +6884,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-parse-v5\t1\tPreview\t2027-01-15\t—",
     "row_continues": null
@@ -6981,9 +6910,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "14\tPhi-4\t—\tGA\t2027-01-17\tmicrosoft--phi-4 (Foundry Managed Compute)",
     "row_continues": null
@@ -7007,9 +6936,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "14\tPhi-4-mini-instruct\t—\tGA\t2027-01-17\tmicrosoft--phi-4 (Foundry Managed Compute)",
     "row_continues": null
@@ -7033,9 +6962,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "14\tPhi-4-mini-reasoning\t—\tGA\t2027-01-17\tmicrosoft--phi-4 (Foundry Managed Compute)",
     "row_continues": null
@@ -7059,9 +6988,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "14\tPhi-4-multimodal-instruct\t—\tGA\t2027-01-17\tmicrosoft--phi-4 (Foundry Managed Compute)",
     "row_continues": null
@@ -7085,9 +7014,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "14\tPhi-4-reasoning\t—\tGA\t2027-01-17\tmicrosoft--phi-4 (Foundry Managed Compute)",
     "row_continues": null
@@ -7112,9 +7041,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-mini-transcribe\t2025-03-20\tGA\t2027-01-20\tgpt-live-transcribe, gpt-transcribe, Azure Transcribe[^5], Azure LLM Speech[^5], MAI-Transcribe-2.5[^5]",
     "row_continues": null
@@ -7139,9 +7068,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-mini-tts\t2025-03-20\tPreview\t2027-01-20\tAzure Text to speech[^6], Azure Speech DragonHD[^7], Azure Speech DragonHDOmni[^7], MAI-Voice-2.1[^8], MAI-Voice-2.1-Flash[^8]",
     "row_continues": null
@@ -7165,9 +7094,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime-2\t2026-05-06\tPreview\t2027-01-20\tgpt-realtime-2.1",
     "row_continues": null
@@ -7192,9 +7121,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttts\t001\tPreview\t2027-01-20\tAzure Text to speech[^6], Azure Speech DragonHD[^7], Azure Speech DragonHDOmni[^7], MAI-Voice-2.1[^8], MAI-Voice-2.1-Flash[^8]",
     "row_continues": null
@@ -7219,9 +7148,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttts-hd\t001\tGA\t2027-01-20\tAzure Text to speech[^6], Azure Speech DragonHD[^7], Azure Speech DragonHDOmni[^7], MAI-Voice-2.1[^8], MAI-Voice-2.1-Flash[^8]",
     "row_continues": null
@@ -7245,9 +7174,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Black Forest Labs",
     "row": "2\tFLUX.2-flex\t1\tGA\t2027-01-20\t—",
     "row_continues": null
@@ -7271,9 +7200,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Black Forest Labs",
     "row": "2\tFLUX.2-pro\t1\tGA\t2027-01-20\t—",
     "row_continues": null
@@ -7659,9 +7588,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "MoonshotAI",
     "row": "8\tKimi-K2.5\t1\tPreview\t2027-01-26\t—",
     "row_continues": null
@@ -7685,9 +7614,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tmodel-router\t2025-05-19\tPreview\t2027-01-27\t—",
     "row_continues": null
@@ -7711,11 +7640,83 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tmodel-router\t2025-08-07\tPreview\t2027-01-27\t—",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-2.5-flash-preview-tts",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-2.5-flash-preview-tts",
+   "model_version": null,
+   "status": "deprecated",
+   "shutdown_date": "2027-01-30",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "13\tgemini-2.5-flash-preview-tts\tMay 20, 2025\tJanuary 30, 2027\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-2.5-pro-preview-tts",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-2.5-pro-preview-tts",
+   "model_version": null,
+   "status": "deprecated",
+   "shutdown_date": "2027-01-30",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "13\tgemini-2.5-pro-preview-tts\tMay 20, 2025\tJanuary 30, 2027\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-3.1-flash-tts-preview",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-3.1-flash-tts-preview",
+   "model_version": null,
+   "status": "deprecated",
+   "shutdown_date": "2027-01-30",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "3\tgemini-3.1-flash-tts-preview\tFebruary 26, 2026\tJanuary 30, 2027\tgemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
     "row_continues": null
    }
   },
@@ -7763,9 +7764,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-4-6\t1\tGA\t2027-02-02\t—",
     "row_continues": null
@@ -7789,9 +7790,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-chat-latest\t2026-10-07\tPreview\t2027-02-02\t—",
     "row_continues": null
@@ -7815,9 +7816,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Meta",
     "row": "5\tLlama-3.3-70B-Instruct\t—\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7841,9 +7842,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Meta",
     "row": "13\tLlama-3.3-70B-Instruct\t—\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7867,9 +7868,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Meta",
     "row": "5\tLlama-4-Maverick-17B-128E-Instruct-FP8\t—\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7893,9 +7894,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Meta",
     "row": "13\tLlama-4-Maverick-17B-128E-Instruct-FP8\t—\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7919,9 +7920,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Meta",
     "row": "13\tLlama-4-Scout-17B-16E-Instruct\t—\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7945,9 +7946,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4\t1\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7971,9 +7972,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-code-fast-1\t1\tGA\t2027-02-03\t—",
     "row_continues": null
@@ -7997,9 +7998,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMicrosoft-Decision-1\t1\tPreview\t2027-02-04\t—",
     "row_continues": null
@@ -8047,9 +8048,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5\t2025-08-07\tGA\t2027-02-09\t—",
     "row_continues": null
@@ -8073,9 +8074,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5-nano\t2025-08-07\tGA\t2027-02-09\t—",
     "row_continues": null
@@ -8099,9 +8100,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-sonnet-4-6\t1\tGA\t2027-02-10\t—",
     "row_continues": null
@@ -8177,9 +8178,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "12\tCohere-embed-v3-english\t1\tGA\t2027-02-15\tCohere-embed-v5-fast, Cohere-embed-v5-pro",
     "row_continues": null
@@ -8203,9 +8204,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "12\tCohere-embed-v3-multilingual\t1\tGA\t2027-02-15\tCohere-embed-v5-fast, Cohere-embed-v5-pro",
     "row_continues": null
@@ -8230,9 +8231,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tcohere-command-a\t1\tGA\t2027-02-15\tcoherelabs-command-a-plus-05-2026-fp8[^1], coherelabs-command-a-plus-05-2026-bf16[^1], coherelabs-command-a-plus-05-2026-w4a4[^1]",
     "row_continues": null
@@ -8256,9 +8257,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "15\tCodestral-2501\t2\tGA\t2027-02-15\tmistral-large-4-latest",
     "row_continues": null
@@ -8282,9 +8283,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "7\tmistral-document-ai-2512\t1\tGA\t2027-02-15\tmistral-ocr-4-0",
     "row_continues": null
@@ -8308,9 +8309,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "15\tmistral-small-2503\t1\tDeprecated\t2027-02-15\tmistralai-mistral-small-4-119b-2603",
     "row_continues": null
@@ -8358,9 +8359,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-haiku-4-5\t1\tGA\t2027-02-22\tclaude-haiku-5-5",
     "row_continues": null
@@ -8384,9 +8385,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-haiku-4-5\t2\tGA\t2027-02-22\tclaude-haiku-5-5",
     "row_continues": null
@@ -8410,9 +8411,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-4-5\t1\tGA\t2027-02-22\tclaude-opus-5-5",
     "row_continues": null
@@ -8437,9 +8438,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-transcribe\t2025-03-20\tGA\t2027-02-26\tgpt-transcribe, gpt-live-transcribe, Azure LLM Speech[^5], MAI-Transcribe-2.5[^5]",
     "row_continues": null
@@ -8464,9 +8465,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\twhisper\t001\tGA\t2027-02-26\tTranscription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe[^5], Azure LLM Speech[^5], MAI-Transcribe-2.5[^5] Translation: gpt-realtime-translate or Azure LLM Speech[^5]",
     "row_continues": null
@@ -8603,6 +8604,84 @@
    }
   },
   {
+   "id": "azure/gpt-image-1-mini@2025-10-06",
+   "provider": "Azure OpenAI",
+   "platform": "Microsoft Foundry",
+   "model_id": "gpt-image-1-mini",
+   "model_version": "2025-10-06",
+   "status": "active",
+   "shutdown_date": "2027-03-01",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [
+    "Page lifecycle label: GA."
+   ],
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "azure.tsv",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
+    "table": "Azure OpenAI",
+    "row": "0\tgpt-image-1-mini\t2025-10-06\tGA\t2027-03-01\t—",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "azure/gpt-image-1.5@2025-12-16",
+   "provider": "Azure OpenAI",
+   "platform": "Microsoft Foundry",
+   "model_id": "gpt-image-1.5",
+   "model_version": "2025-12-16",
+   "status": "active",
+   "shutdown_date": "2027-03-01",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [
+    "Page lifecycle label: GA."
+   ],
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "azure.tsv",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
+    "table": "Azure OpenAI",
+    "row": "0\tgpt-image-1.5\t2025-12-16\tGA\t2027-03-01\t—",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "azure/gpt-image-2@2026-04-21",
+   "provider": "Azure OpenAI",
+   "platform": "Microsoft Foundry",
+   "model_id": "gpt-image-2",
+   "model_version": "2026-04-21",
+   "status": "active",
+   "shutdown_date": "2027-03-01",
+   "shutdown_date_kind": "exact",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [
+    "Page lifecycle label: GA."
+   ],
+   "source": {
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "azure.tsv",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
+    "table": "Azure OpenAI",
+    "row": "0\tgpt-image-2\t2026-04-21\tGA\t2027-03-01\t—",
+    "row_continues": null
+   }
+  },
+  {
    "id": "azure/gpt-audio@2025-08-28",
    "provider": "Azure OpenAI",
    "platform": "Microsoft Foundry",
@@ -8620,9 +8699,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-audio\t2025-08-28\tGA\t2027-03-02\tgpt-audio-1.5",
     "row_continues": null
@@ -8646,9 +8725,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime\t2025-08-28\tGA\t2027-03-02\tgpt-realtime-2.1",
     "row_continues": null
@@ -8672,9 +8751,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Thinking-1\t2026-06-01\tPreview\t2027-03-02\t—",
     "row_continues": null
@@ -8698,9 +8777,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4-Flash-0731\t2026-07-31\tPreview\t2027-03-06\t—",
     "row_continues": null
@@ -8724,9 +8803,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4.1-Flash\t2026-09-10\tPreview\t2027-03-06\t—",
     "row_continues": null
@@ -8750,9 +8829,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4.1-Flash-1017\t2026-10-17\tPreview\t2027-03-06\t—",
     "row_continues": null
@@ -8800,11 +8879,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-2.5-flash-image\tOctober 2, 2025\tMarch 15, 2027\tgemini-3.1-flash-lite-image",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-2.5-flash-image\tOctober 2, 2025\tMarch 15, 2027\tgemini-3.1-flash-lite-image",
     "row_continues": null
    }
   },
@@ -8826,9 +8905,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5-codex\t2025-09-15\tGA\t2027-03-17\t—",
     "row_continues": null
@@ -9732,17 +9811,17 @@
    "shutdown_date": "2027-03-31",
    "shutdown_date_kind": "exact",
    "notice_date": null,
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "after_shutdown": null,
    "scope": null,
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-2.5-flash-native-audio-preview-12-2025\tDecember 12, 2025\tMarch 31, 2027\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview and experimental models link",
+    "row": "10\tgemini-2.5-flash-native-audio-preview-12-2025\tDecember 12, 2025\tMarch 31, 2027\tgemini-live-1",
     "row_continues": null
    }
   },
@@ -9895,9 +9974,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-mythos-preview (gated research preview)\t—\tPreview\t2027-04-02\t—",
     "row_continues": null
@@ -9921,9 +10000,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-4-7\t1\tGA\t2027-04-06\t—",
     "row_continues": null
@@ -9947,9 +10026,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-audio-mini\t2025-10-06\tGA\t2027-04-06\tgpt-audio-1.5",
     "row_continues": null
@@ -9973,9 +10052,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime-mini\t2025-10-06\tGA\t2027-04-06\tgpt-realtime-2.1-mini",
     "row_continues": null
@@ -9999,9 +10078,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4-20-non-reasoning\t1\tPreview\t2027-04-06\t—",
     "row_continues": null
@@ -10025,9 +10104,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4-20-reasoning\t1\tPreview\t2027-04-06\t—",
     "row_continues": null
@@ -10051,37 +10130,11 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5-pro\t2025-10-06\tGA\t2027-04-07\t—",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "azure/gpt-image-1-mini@2025-10-06",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-image-1-mini",
-   "model_version": "2025-10-06",
-   "status": "active",
-   "shutdown_date": "2027-04-07",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": null,
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-image-1-mini\t2025-10-06\tGA\t2027-04-07\t—",
     "row_continues": null
    }
   },
@@ -10130,9 +10183,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4.1\t2025-04-14\tDeprecated\t2027-04-14\t—",
     "row_continues": null
@@ -10157,9 +10210,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4.1-mini\t2025-04-14\tDeprecated\t2027-04-14[^3]\t—",
     "row_continues": null
@@ -10183,9 +10236,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4.1-nano\t2025-04-14\tDeprecated\t2027-04-14\t—",
     "row_continues": null
@@ -10210,9 +10263,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o\t2024-08-06\tDeprecated\t2027-04-14[^3]\tgpt-5.1",
     "row_continues": null
@@ -10237,9 +10290,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o\t2024-11-20\tLegacy\t2027-04-14[^3]\tgpt-5.1",
     "row_continues": null
@@ -10264,9 +10317,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-mini\t2024-07-18\tDeprecated\t2027-04-14[^3]\t—",
     "row_continues": null
@@ -10291,9 +10344,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-transcribe-diarize\t2025-10-15\tGA\t2027-04-15\tAzure Transcribe[^5], Azure LLM Speech[^5], MAI-Transcribe-2.5[^5] (with diarization enabled)",
     "row_continues": null
@@ -10341,9 +10394,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "MoonshotAI",
     "row": "8\tKimi-K2.6\t2026-04-20\tPreview\t2027-04-16\t—",
     "row_continues": null
@@ -10367,9 +10420,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "MoonshotAI",
     "row": "8\tKimi-K2.7-Code\t2026-06-12\tPreview\t2027-04-16\t—",
     "row_continues": null
@@ -10420,9 +10473,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2.6\t2026-07-31\tGA\t2027-05-01\t—",
     "row_continues": null
@@ -10446,9 +10499,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tMAI-Image-2.6-Flash\t2026-07-31\tGA\t2027-05-01\t—",
     "row_continues": null
@@ -10470,11 +10523,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.1-flash-lite\tMay 7, 2026\tMay 7, 2027\tgemini-3.5-flash-lite",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.1-flash-lite\tMay 7, 2026\tMay 7, 2027\tgemini-3.5-flash-lite",
     "row_continues": null
    }
   },
@@ -10982,9 +11035,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4.3\t1\tPreview\t2027-05-12\t—",
     "row_continues": null
@@ -11008,9 +11061,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.1-codex\t2025-11-13\tGA\t2027-05-15\t—",
     "row_continues": null
@@ -11034,9 +11087,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.1-codex-mini\t2025-11-13\tGA\t2027-05-15\t—",
     "row_continues": null
@@ -11060,9 +11113,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.1-codex-max\t2025-12-04\tGA\t2027-05-18\t—",
     "row_continues": null
@@ -11086,9 +11139,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4-1-fast-non-reasoning\t1\tGA\t2027-05-19\t—",
     "row_continues": null
@@ -11112,9 +11165,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4-1-fast-reasoning\t1\tGA\t2027-05-19\t—",
     "row_continues": null
@@ -11138,9 +11191,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Microsoft",
     "row": "6\tmodel-router\t2025-11-18\tGA\t2027-05-20\t—",
     "row_continues": null
@@ -11215,9 +11268,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tembed-v-4-0\t1\tGA\t2027-06-01\tCoher-embed-v5-fast, Cohere-embed-v5-pro",
     "row_continues": null
@@ -11293,9 +11346,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.2\t2025-12-11\tGA\t2027-06-08\t—",
     "row_continues": null
@@ -11368,9 +11421,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-mini-transcribe\t2025-12-15\tGA\t2027-06-15\tgpt-transcribe, gpt-live-transcribe, Azure Transcribe[^5], Azure LLM Speech[^5], MAI-Transcribe-2.5[^5]",
     "row_continues": null
@@ -11395,9 +11448,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-4o-mini-tts\t2025-12-15\tGA\t2027-06-15\tAzure Text to speech[^6], Azure Speech DragonHD[^7], Azure Speech DragonHDOmni[^7], MAI-Voice-2.1[^8], MAI-Voice-2.1-Flash[^8]",
     "row_continues": null
@@ -11421,9 +11474,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-audio-mini\t2025-12-15\tGA\t2027-06-15\tgpt-audio-1.5",
     "row_continues": null
@@ -11447,37 +11500,11 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime-mini\t2025-12-15\tGA\t2027-06-15\tgpt-realtime-2.1-mini",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "azure/gpt-image-1.5@2025-12-16",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-image-1.5",
-   "model_version": "2025-12-16",
-   "status": "active",
-   "shutdown_date": "2027-06-16",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": null,
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-image-1.5\t2025-12-16\tGA\t2027-06-16\t—",
     "row_continues": null
    }
   },
@@ -11523,9 +11550,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-sonnet-5\t2\tGA\t2027-06-30\t—",
     "row_continues": null
@@ -11549,9 +11576,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-sonnet-5\t1\tGA\t2027-06-30\t—",
     "row_continues": null
@@ -11575,9 +11602,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-5\t2\tGA\t2027-07-08\t—",
     "row_continues": null
@@ -11601,9 +11628,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-5\t1\tGA\t2027-07-08\t—",
     "row_continues": null
@@ -11627,9 +11654,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5-mini\t2025-08-07\tGA\t2027-07-13\t—",
     "row_continues": null
@@ -11653,9 +11680,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.1\t2025-11-13\tGA\t2027-07-13\t—",
     "row_continues": null
@@ -11679,9 +11706,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.2-codex\t2026-01-14\tGA\t2027-07-13\t—",
     "row_continues": null
@@ -11712,58 +11739,6 @@
    }
   },
   {
-   "id": "azure/gpt-realtime-2.1@2026-07-07",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-realtime-2.1",
-   "model_version": "2026-07-07",
-   "status": "active",
-   "shutdown_date": "2027-07-31",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": null,
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-realtime-2.1\t2026-07-07\tGA\t2027-07-31\t—",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "azure/gpt-realtime-2.1-mini@2026-07-07",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-realtime-2.1-mini",
-   "model_version": "2026-07-07",
-   "status": "active",
-   "shutdown_date": "2027-07-31",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": null,
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-realtime-2.1-mini\t2026-07-07\tGA\t2027-07-31\t—",
-    "row_continues": null
-   }
-  },
-  {
    "id": "azure/Cohere-Embed-V5-Fast@1",
    "provider": "Cohere",
    "platform": "Microsoft Foundry",
@@ -11781,9 +11756,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-Embed-V5-Fast\t1\tGA\t2027-08-10\t—",
     "row_continues": null
@@ -11807,9 +11782,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-Embed-V5-Pro\t1\tGA\t2027-08-10\t—",
     "row_continues": null
@@ -11833,9 +11808,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-rerank-v5-fast\t1\tGA\t2027-08-10\t—",
     "row_continues": null
@@ -11859,9 +11834,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-rerank-v5-pro\t1\tGA\t2027-08-10\t—",
     "row_continues": null
@@ -11885,9 +11860,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.3-codex\t2026-02-24\tGA\t2027-08-24\t—",
     "row_continues": null
@@ -11911,37 +11886,11 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-audio-1.5\t2026-02-23\tGA\t2027-08-24\t—",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "azure/gpt-realtime-1.5@2026-02-23",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-realtime-1.5",
-   "model_version": "2026-02-23",
-   "status": "active",
-   "shutdown_date": "2027-08-24",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": "gpt-realtime-2.1",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-realtime-1.5\t2026-02-23\tGA\t2027-08-24\tgpt-realtime-2.1",
     "row_continues": null
    }
   },
@@ -11963,9 +11912,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4.6\t1\tPreview\t2027-08-24\t—",
     "row_continues": null
@@ -12037,9 +11986,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-4-8\t2\tGA\t2027-09-01\t—",
     "row_continues": null
@@ -12063,9 +12012,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-opus-4-8\t1\tGA\t2027-09-01\t—",
     "row_continues": null
@@ -12089,9 +12038,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.4\t2026-03-05\tGA\t2027-09-02\t—",
     "row_continues": null
@@ -12115,9 +12064,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.4-pro\t2026-03-05\tGA\t2027-09-07\t—",
     "row_continues": null
@@ -12141,9 +12090,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-image-2.5-flare\t2026-09-09\tGA\t2027-09-09\t—",
     "row_continues": null
@@ -12167,37 +12116,11 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-image-2.5-sunburst\t2026-09-09\tGA\t2027-09-09\t—",
-    "row_continues": null
-   }
-  },
-  {
-   "id": "azure/gpt-live-1@2026-09-10",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-live-1",
-   "model_version": "2026-09-10",
-   "status": "active",
-   "shutdown_date": "2027-09-10",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": "gpt-live-1.1",
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-live-1\t2026-09-10\tGA\t2027-09-10\tgpt-live-1.1",
     "row_continues": null
    }
   },
@@ -12219,9 +12142,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-rerank-v4.0-fast\t1\tGA\t2027-09-14\tCohere-rerank-v5-fast",
     "row_continues": null
@@ -12245,9 +12168,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Cohere",
     "row": "3\tCohere-rerank-v4.0-pro\t1\tGA\t2027-09-14\tCohere-rerank-v5-pro",
     "row_continues": null
@@ -12271,9 +12194,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "OpenAI-OSS",
     "row": "9\tgpt-oss-120b\t1\tGA\t2027-09-15\t—",
     "row_continues": null
@@ -12297,9 +12220,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.4-mini\t2026-03-17\tGA\t2027-09-21\t—",
     "row_continues": null
@@ -12323,9 +12246,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.4-nano\t2026-03-17\tGA\t2027-09-21\t—",
     "row_continues": null
@@ -12397,9 +12320,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "15\tmistral-medium-3-5\t1\tPreview\t2027-10-01\t—",
     "row_continues": null
@@ -12423,9 +12346,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "7\tmistral-ocr-4-0\t1\tGA\t2027-10-01\t—",
     "row_continues": null
@@ -12449,9 +12372,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "xAI",
     "row": "10\tgrok-4.7\t1\tGA\t2027-10-05\t—",
     "row_continues": null
@@ -12482,32 +12405,6 @@
    }
   },
   {
-   "id": "azure/gpt-image-2@2026-04-21",
-   "provider": "Azure OpenAI",
-   "platform": "Microsoft Foundry",
-   "model_id": "gpt-image-2",
-   "model_version": "2026-04-21",
-   "status": "active",
-   "shutdown_date": "2027-10-21",
-   "shutdown_date_kind": "exact",
-   "notice_date": null,
-   "replacement": null,
-   "after_shutdown": null,
-   "scope": null,
-   "notes": [
-    "Page lifecycle label: GA."
-   ],
-   "source": {
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
-    "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
-    "table": "Azure OpenAI",
-    "row": "0\tgpt-image-2\t2026-04-21\tGA\t2027-10-21\t—",
-    "row_continues": null
-   }
-  },
-  {
    "id": "azure/gpt-5.5@2026-04-24",
    "provider": "Azure OpenAI",
    "platform": "Microsoft Foundry",
@@ -12525,9 +12422,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.5\t2026-04-24\tGA\t2027-10-26\t—",
     "row_continues": null
@@ -12551,9 +12448,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-6.1-terra\t2026-10-26\tGA\t2027-10-26\t—",
     "row_continues": null
@@ -12577,9 +12474,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V3.2-Speciale\t1\tGA\t2027-11-01\tDeepSeek-V4-Pro",
     "row_continues": null
@@ -12603,9 +12500,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V3.2\t1\tGA\t2027-11-02\tDeepSeek-V4.1-Flash",
     "row_continues": null
@@ -12629,9 +12526,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "MoonshotAI",
     "row": "8\tKimi-K3.1-Pro\t2026-11-04\tGA\t2027-11-04\t—",
     "row_continues": null
@@ -12703,9 +12600,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime-translate\t2026-05-06\tGA\t2027-11-09\t—",
     "row_continues": null
@@ -12729,9 +12626,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-realtime-whisper\t2026-05-06\tGA\t2027-11-09\t—",
     "row_continues": null
@@ -12755,9 +12652,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-fable-5\t1\tPreview\t2027-12-07\t—",
     "row_continues": null
@@ -12781,9 +12678,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-fable-5-1\t1\tPreview\t2027-12-07\t—",
     "row_continues": null
@@ -12807,9 +12704,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Anthropic",
     "row": "11\tclaude-mythos-5-1\t1\tPreview\t2027-12-07\t—",
     "row_continues": null
@@ -12833,9 +12730,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.6-luna\t2026-07-09\tGA\t2028-01-11\t—",
     "row_continues": null
@@ -12859,9 +12756,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.6-sol\t2026-07-09\tGA\t2028-01-11\t—",
     "row_continues": null
@@ -12885,9 +12782,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-5.6-terra\t2026-07-09\tGA\t2028-01-11\t—",
     "row_continues": null
@@ -12911,9 +12808,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-6-astra\t2026-09-03\tGA\t2028-01-11\t—",
     "row_continues": null
@@ -12937,9 +12834,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-live-transcribe\t2026-07-28\tGA\t2028-02-01\t—",
     "row_continues": null
@@ -12963,9 +12860,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-transcribe\t2026-07-28\tGA\t2028-02-01\t—",
     "row_continues": null
@@ -12989,9 +12886,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttext-embedding-3-large\t1\tGA\t2028-02-09\t—",
     "row_continues": null
@@ -13015,9 +12912,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttext-embedding-3-small\t1\tGA\t2028-02-09\t—",
     "row_continues": null
@@ -13041,9 +12938,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttext-embedding-ada-002\t1\tGA\t2028-02-09\t—",
     "row_continues": null
@@ -13067,9 +12964,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\ttext-embedding-ada-002\t2\tGA\t2028-02-09\t—",
     "row_continues": null
@@ -13093,9 +12990,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4-Flash\t2026-04-23\tGA\t2028-02-22\tDeepSeek-V4-Flash-0731",
     "row_continues": null
@@ -13119,9 +13016,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "DeepSeek",
     "row": "4\tDeepSeek-V4-Pro\t2026-04-23\tGA\t2028-02-22\t—",
     "row_continues": null
@@ -13145,9 +13042,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-6-luna\t2026-09-22\tGA\t2028-03-11\t—",
     "row_continues": null
@@ -13171,9 +13068,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-6-sol\t2026-09-22\tGA\t2028-03-11\t—",
     "row_continues": null
@@ -13197,9 +13094,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Azure OpenAI",
     "row": "0\tgpt-6.1-sol\t2026-09-29\tGA\t2028-03-11\t—",
     "row_continues": null
@@ -13221,11 +13118,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 13",
-    "row": "13\tgemini-embedding-001\tJuly 14, 2025\tMay 14, 2028\tgemini-embedding-2",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Embedding models link",
+    "row": "14\tgemini-embedding-001\tJuly 14, 2025\tMay 14, 2028\tgemini-embedding-2",
     "row_continues": null
    }
   },
@@ -13269,11 +13166,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tantigravity-preview-09-2026\tSeptember 17, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview agents link",
+    "row": "29\tantigravity-preview-09-2026\tSeptember 17, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13293,11 +13190,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tdeep-research-max-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview agents link",
+    "row": "29\tdeep-research-max-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13317,11 +13214,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 27",
-    "row": "27\tdeep-research-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview agents link",
+    "row": "29\tdeep-research-preview-04-2026\tApril 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13341,11 +13238,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 5",
-    "row": "5\tgemini-2.5-flash-lite\tJuly 22, 2025\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 2.5 Flash models link",
+    "row": "6\tgemini-2.5-flash-lite\tJuly 22, 2025\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13365,11 +13262,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3-flash-preview\tDecember 17, 2025\tNo shutdown date announced\tgemini-3.6-flash",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "3\tgemini-3-flash-preview\tDecember 17, 2025\tNo shutdown date announced\tgemini-3.6-flash",
     "row_continues": null
    }
   },
@@ -13389,11 +13286,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3-pro-image\tMay 28, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3-pro-image\tMay 28, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13413,11 +13310,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3.1-flash-image\tMay 28, 2026\tNo shutdown date announced\tgemini-nano-banana-3",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3.1-flash-image\tMay 28, 2026\tNo shutdown date announced\tgemini-nano-banana-3",
     "row_continues": null
    }
   },
@@ -13437,11 +13334,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-3.1-flash-lite-image\tJune 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-3.1-flash-lite-image\tJune 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13455,17 +13352,17 @@
    "shutdown_date": null,
    "shutdown_date_kind": "none",
    "notice_date": null,
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "after_shutdown": null,
    "scope": null,
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-3.1-flash-live-preview\tMarch 11, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview and experimental models link",
+    "row": "10\tgemini-3.1-flash-live-preview\tMarch 11, 2026\tNo shutdown date announced\tgemini-live-1",
     "row_continues": null
    }
   },
@@ -13485,11 +13382,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 2",
-    "row": "2\tgemini-3.1-pro-preview\tFebruary 19, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "3\tgemini-3.1-pro-preview\tFebruary 19, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13511,11 +13408,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.5-flash\tMay 19, 2026\tN/A\tgemini-3.6-flash (gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.5-flash\tMay 19, 2026\tN/A\tgemini-3.6-flash (gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash)",
     "row_continues": null
    }
   },
@@ -13535,11 +13432,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.5-flash-lite\tJuly 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.5-flash-lite\tJuly 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13559,11 +13456,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 9",
-    "row": "9\tgemini-3.5-live-translate-preview\tJune 2026\tNo shutdown date announced\tgemini-4-live-translate",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview and experimental models link",
+    "row": "10\tgemini-3.5-live-translate-preview\tJune 2026\tNo shutdown date announced\tgemini-4-live-translate",
     "row_continues": null
    }
   },
@@ -13583,11 +13480,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 11",
-    "row": "11\tgemini-3.5-transcribe\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-1",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Audio models link",
+    "row": "12\tgemini-3.5-transcribe\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-1",
     "row_continues": null
    }
   },
@@ -13607,11 +13504,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 8",
-    "row": "8\tgemini-3.5-transcribe-live\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-live-1",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Live API models link",
+    "row": "9\tgemini-3.5-transcribe-live\tAugust 2026\tNo shutdown date announced\tgemini-transcribe-live-1",
     "row_continues": null
    }
   },
@@ -13631,11 +13528,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.6-flash\tJuly 21, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.6-flash\tJuly 21, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13657,11 +13554,11 @@
    ],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.7-flash\tAugust 13, 2026\tN/A\tgemini-3.8-flash (gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash)",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.7-flash\tAugust 13, 2026\tN/A\tgemini-3.8-flash (gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash)",
     "row_continues": null
    }
   },
@@ -13681,11 +13578,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash\tSeptember 2, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash\tSeptember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13705,11 +13602,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash-lite-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash-lite-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13729,11 +13626,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-flash-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-flash-tts\tSeptember 22, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13747,17 +13644,17 @@
    "shutdown_date": null,
    "shutdown_date_kind": "none",
    "notice_date": null,
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "after_shutdown": null,
    "scope": null,
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-live\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-live\tSeptember 15, 2026\tNo shutdown date announced\tgemini-live-1",
     "row_continues": null
    }
   },
@@ -13771,17 +13668,17 @@
    "shutdown_date": null,
    "shutdown_date_kind": "none",
    "notice_date": null,
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "after_shutdown": null,
    "scope": null,
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 1",
-    "row": "1\tgemini-3.8-live-extended-thinking\tSeptember 15, 2026\tNo shutdown date announced\tgemini-4-live",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 3 models link",
+    "row": "2\tgemini-3.8-live-extended-thinking\tSeptember 15, 2026\tNo shutdown date announced\tgemini-live-1",
     "row_continues": null
    }
   },
@@ -13801,10 +13698,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-carbon\tNovember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13825,10 +13722,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-hydrogen\tNovember 12, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13849,10 +13746,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-live\tDecember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13873,10 +13770,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-live-translate\tDecember 2, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13897,10 +13794,10 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 0",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini 4 models link",
     "row": "0\tgemini-4-neon\tNovember 18, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
@@ -13921,11 +13818,35 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 26",
-    "row": "26\tgemini-decision-1\tNovember 11, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini Decision models link",
+    "row": "28\tgemini-decision-1\tNovember 11, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-decision-2",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-decision-2",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini Decision models link",
+    "row": "28\tgemini-decision-2\tDecember 15, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13945,11 +13866,59 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 13",
-    "row": "13\tgemini-embedding-2\tApril 22, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Embedding models link",
+    "row": "14\tgemini-embedding-2\tApril 22, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-live-1",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-live-1",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Live API models link",
+    "row": "9\tgemini-live-1\tDecember 16, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/gemini-live-duplex-1 (v1beta)",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "gemini-live-duplex-1 (v1beta)",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Live API models link",
+    "row": "9\tgemini-live-duplex-1 (v1beta)\tDecember 16, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13969,11 +13938,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-nano-banana-2.1\tOctober 6, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-nano-banana-2.1\tOctober 6, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -13993,11 +13962,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 15",
-    "row": "15\tgemini-nano-banana-3\tDecember 8, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Nano Banana models link",
+    "row": "16\tgemini-nano-banana-3\tDecember 8, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14017,11 +13986,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 19",
-    "row": "19\tgemini-omni-1.2-flash\tNovember 5, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Gemini Omni Flash models link",
+    "row": "20\tgemini-omni-1.2-flash\tNovember 5, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14041,11 +14010,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 24",
-    "row": "24\tgemini-robotics-er-2-preview\tJuly 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "26\tgemini-robotics-er-2-preview\tJuly 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14065,11 +14034,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 24",
-    "row": "24\tgemini-robotics-er-2-streaming-preview\tJuly 30, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "26\tgemini-robotics-er-2-streaming-preview\tJuly 30, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14089,11 +14058,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 11",
-    "row": "11\tgemini-transcribe-1\tDecember 10, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Audio models link",
+    "row": "12\tgemini-transcribe-1\tDecember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14113,11 +14082,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 8",
-    "row": "8\tgemini-transcribe-live-1\tDecember 10, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Live API models link",
+    "row": "9\tgemini-transcribe-live-1\tDecember 10, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14137,11 +14106,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 21",
-    "row": "21\tgenie-4\tNovember 19, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Genie models link",
+    "row": "22\tgenie-4\tNovember 19, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14161,11 +14130,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-3-clip-preview\tMarch 25, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "24\tlyria-3-clip-preview\tMarch 25, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14185,11 +14154,11 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 23",
-    "row": "23\tlyria-3-pro-preview\tMarch 25, 2026\tNo shutdown date announced\tlyria-3.5",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Preview models link",
+    "row": "24\tlyria-3-pro-preview\tMarch 25, 2026\tNo shutdown date announced\tlyria-3.5",
     "row_continues": null
    }
   },
@@ -14209,11 +14178,35 @@
    "notes": [],
    "source": {
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-14T17:57:00Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "google.tsv",
-    "snapshot_sha256": "67481c5d98084ff1e4d0207921859a7785a8164bbb64ed1cce2495d440a8d69e",
-    "table": "table 22",
-    "row": "22\tlyria-3.5\tSeptember 3, 2026\tNo shutdown date announced\t",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Lyria models link",
+    "row": "23\tlyria-3.5\tSeptember 3, 2026\tNo shutdown date announced\t",
+    "row_continues": null
+   }
+  },
+  {
+   "id": "google/lyria-4",
+   "provider": "Google",
+   "platform": "Gemini API",
+   "model_id": "lyria-4",
+   "model_version": null,
+   "status": "active",
+   "shutdown_date": null,
+   "shutdown_date_kind": "none",
+   "notice_date": null,
+   "replacement": null,
+   "after_shutdown": null,
+   "scope": null,
+   "notes": [],
+   "source": {
+    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "retrieved_at": "2026-12-18T09:43:45Z",
+    "snapshot": "google.tsv",
+    "snapshot_sha256": "21713748abf1f77c847be61aca3629b6bb9da415c2910d6471ddc6580a2a9041",
+    "table": "Lyria models link",
+    "row": "23\tlyria-4\tDecember 15, 2026\tNo shutdown date announced\t",
     "row_continues": null
    }
   },
@@ -14235,9 +14228,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "7\tMistral-Large-3\t1\tPreview\t—\t—",
     "row_continues": null
@@ -14261,9 +14254,9 @@
    ],
    "source": {
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-14T17:58:30Z",
+    "retrieved_at": "2026-12-18T09:43:45Z",
     "snapshot": "azure.tsv",
-    "snapshot_sha256": "9719b5f66bcc76b097b4639de33071042991ef199c6917190aa14465672cbc3c",
+    "snapshot_sha256": "171795c075a3869ce4c05c3814d8055b480198ba020984e8633cf2b1c7870dd8",
     "table": "Mistral AI",
     "row": "7\tmistral-large-4-latest\t1\tPreview\t—\t—",
     "row_continues": null
