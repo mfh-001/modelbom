@@ -10,28 +10,45 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: pip install -e ".[dev]" playwright && python -m playwright install --with-deps chromium
       - id: run
         continue-on-error: true
         run: python scripts/refresh.py --report /tmp/report.md
+      # PRs opened by this job don't get their checks run without a manual approval,
+      # so run the tests here and put the result in the PR description.
+      - name: Test the new data
+        id: tests
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          { python -m pytest -q 2>&1 | tail -15; node --test tests/app/ 2>&1 | grep -E '^# (pass|fail)|^not ok'; } > /tmp/tests.txt
       - name: Open a pull request if the calendar changed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- data site; then echo "no changes"; exit 0; fi
           day=$(date -u +%Y-%m-%d)
+          if [ "${{ steps.tests.outcome }}" = "success" ]; then result="Tests passed on this data."; else result="**Tests failed on this data. Do not merge until fixed.**"; fi
+          { echo "$result"; echo; echo '```'; cat /tmp/tests.txt; echo '```'; echo; cat /tmp/report.md; } > /tmp/body.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "refresh-$day"
           git add data site
           git commit -m "Update calendar from provider pages ($day)"
           git push -f origin "refresh-$day"
-          gh pr create --title "Calendar changes $day" --body-file /tmp/report.md --head "refresh-$day" \
-            || gh pr edit "refresh-$day" --body-file /tmp/report.md
+          gh pr create --title "Calendar changes $day" --body-file /tmp/body.md --head "refresh-$day" \
+            || gh pr edit "refresh-$day" --body-file /tmp/body.md
+          # each refresh starts from main, so an older open refresh PR is now out of date
+          gh pr list --state open --json number,headRefName \
+            -q ".[] | select(.headRefName | startswith(\"refresh-\")) | select(.headRefName != \"refresh-$day\") | .number" \
+            | xargs -r -I{} gh pr close {} --comment "Replaced by refresh-$day." --delete-branch
       - if: steps.run.outcome == 'failure'
         run: |
           cat /tmp/report.md || true
