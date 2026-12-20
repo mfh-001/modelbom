@@ -138,3 +138,9 @@ def test_model_ids_have_no_spaces(cal):
 
 def test_endpoints_are_not_models(cal):
     assert not [e.id for e in cal.entries if e.model_id.startswith("/")]
+
+
+def test_google_id_with_a_note_is_split(cal):
+    e = next(e for e in cal.entries if e.id == "google/gemini-live-duplex-1")
+    assert e.model_id == "gemini-live-duplex-1"
+    assert "Listed on the page as: gemini-live-duplex-1 (v1beta)." in e.notes

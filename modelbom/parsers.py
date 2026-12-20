@@ -273,6 +273,10 @@ def parse_google(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
         i_id, i_shut, i_repl = 0, h.index("shutdown date"), h.index("recommended replacement")
         for n, row in enumerate(t.rows):
             mid, shut, repl_text = row[i_id].strip(), row[i_shut].strip(), row[i_repl].strip()
+            listed_as = None
+            m_id = re.match(r"^(\S+)\s+\((.+)\)$", mid)
+            if m_id:  # e.g. "gemini-live-duplex-1 (v1beta)"
+                listed_as, mid = mid, m_id.group(1)
             routes = bool(re.search(r"\broute", repl_text))
             m = re.match(r"^(.*?)\s*\((.*)\)$", repl_text)
             replacement = (m.group(1) if m else repl_text) or None
@@ -307,7 +311,7 @@ def parse_google(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
                 shutdown_date_kind=kind,
                 replacement=replacement,
                 after_shutdown=after,
-                notes=[note] if note else [],
+                notes=([note] if note else []) + ([f"Listed on the page as: {listed_as}."] if listed_as else []),
                 source=ctx.source(t, n),
             )
             if mid in out:

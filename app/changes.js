@@ -75,7 +75,7 @@ export const BREAKING = {
           "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
         },
         {
-          "text": "On Azure, base inference for gpt-4o 2024-08-06 and 2024-11-20, gpt-4o-mini 2024-07-18 and gpt-4.1-mini 2025-04-14 retires on April 14, 2027, with no replacement named.",
+          "text": "On Azure, base inference for gpt-4o 2024-08-06 and 2024-11-20, gpt-4o-mini 2024-07-18 and gpt-4.1-mini 2025-04-14 retires on April 14, 2027. Microsoft names gpt-6-luna as the replacement for Global and Data Zone deployments, and gpt-5.1 (for gpt-4o) or gpt-5-mini (for the mini models) for Regional ones.",
           "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements"
         },
         {
