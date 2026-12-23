@@ -12,10 +12,10 @@
     "key": "anthropic",
     "platform": "Claude API and other Anthropic-operated platforms",
     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-    "retrieved_at": "2026-12-14T17:56:00Z",
+    "retrieved_at": "2026-12-23T10:14:23Z",
     "snapshot": "anthropic.tsv",
-    "sha256_at_capture": "ad11244199cfd8badcc7725b5ffcaf80aea6e4bd8a666aba0cec5ddea9e88765",
-    "method": "An early version of scripts/extract_tables.js (no heading lines) run on the live page; sha256 computed in the browser and matched against this file."
+    "sha256_at_capture": "294631e9807108f2b3d311afaf93f707f51e2850ca65b2e8b8b35d3b72fb4001",
+    "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   },
   {
     "key": "google",
@@ -39,9 +39,9 @@
     "key": "azure",
     "platform": "Microsoft Foundry",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-20T09:28:45Z",
+    "retrieved_at": "2026-12-23T10:14:23Z",
     "snapshot": "azure.tsv",
-    "sha256_at_capture": "5fb598fff666637a199490a9b33d3dc4e99aad2f12888d706397bfbb29f43c3a",
+    "sha256_at_capture": "72fe6273ff2d33e0ac0997df81a55e37082fb9b79f4cd39058d47faacc6fef2a",
     "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   }
 ]
