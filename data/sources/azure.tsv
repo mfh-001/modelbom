@@ -163,18 +163,18 @@
 11	Model	Version	Lifecycle	Retirement date	Replacement
 11	claude-sonnet-5	2	GA	2027-06-30	—
 11	claude-sonnet-5	1	GA	2027-06-30	—
-11	claude-sonnet-4-6	1	GA	2027-02-10	—
+11	claude-sonnet-4-6	1	GA	—	—
 11	claude-sonnet-4-5	1	GA	2026-11-30	claude-sonnet-5-5
-11	claude-opus-5-5-fast	2	GA	2027-01-15	—
+11	claude-opus-5-5-fast	2	GA	—	—
 11	claude-opus-5	2	GA	2027-07-08	—
 11	claude-opus-5	1	GA	2027-07-08	—
 11	claude-opus-4-8	2	GA	2027-09-01	—
 11	claude-opus-4-8	1	GA	2027-09-01	—
 11	claude-opus-4-7	1	GA	2027-04-06	—
-11	claude-opus-4-6	1	GA	2027-02-02	—
+11	claude-opus-4-6	1	GA	—	—
 11	claude-opus-4-5	1	GA	2027-02-22	claude-opus-5-5
-11	claude-haiku-4-5	1	GA	2027-02-22	claude-haiku-5-5
-11	claude-haiku-4-5	2	GA	2027-02-22	claude-haiku-5-5
+11	claude-haiku-4-5	1	GA	—	—
+11	claude-haiku-4-5	2	GA	—	—
 11	claude-fable-5-1	1	Preview	2027-12-07	—
 11	claude-fable-5	1	Preview	2027-12-07	—
 11	claude-mythos-5-1	1	Preview	2027-12-07	—
