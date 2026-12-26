@@ -63,7 +63,7 @@ def test_committed_calendar_is_up_to_date(cal):
     ("openai/o3", "retired", "2026-12-11", "gpt-6.2-sol"),  # moved to past deprecations, rechecked 2026-12-15
     ("openai/gpt-image-2", "deprecated", "2027-02-10", "gpt-image-2.6-sunburst or gpt-image-2.6-flare"),
     ("openai/gpt-4-0314", "retired", "2026-03-26", None),
-    ("anthropic/claude-opus-4-5-20251101", "deprecated", "2027-01-22", "claude-opus-5-5"),
+    ("anthropic/claude-opus-4-5-20251101", "deprecated", "2027-01-22", "claude-opus-5-6 or claude-opus-5-5"),  # Anthropic added 5-6 on 2026-12-25
     ("anthropic/claude-3-opus-20240229", "retired", "2026-01-05", "claude-opus-4-8"),
     ("google/gemini-2.5-flash", "rerouted", "2026-12-01", "gemini-3.5-flash-lite"),
     ("google/gemini-3.1-flash-lite", "deprecated", "2027-05-07", "gemini-3.5-flash-lite"),
