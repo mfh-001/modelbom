@@ -39,9 +39,9 @@
     "key": "azure",
     "platform": "Microsoft Foundry",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "retrieved_at": "2026-12-25T10:41:54Z",
+    "retrieved_at": "2026-12-30T10:51:26Z",
     "snapshot": "azure.tsv",
-    "sha256_at_capture": "72fe6273ff2d33e0ac0997df81a55e37082fb9b79f4cd39058d47faacc6fef2a",
+    "sha256_at_capture": "f815f5dde39c8b4a2ff3d33cc08dbe48184c64b791ca52728ee86239d99870ba",
     "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   }
 ]
