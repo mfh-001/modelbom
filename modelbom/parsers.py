@@ -268,6 +268,8 @@ def parse_google(tables: dict[int, Table], ctx: Ctx) -> list[Entry]:
     out: dict[str, Entry] = {}
     for t in tables.values():
         h = [c.lower() for c in t.header]
+        if h and h[0] == "feature or field":
+            continue  # API feature/field removals, not model IDs (same as OpenAI endpoints)
         if "shutdown date" not in h:
             raise ValueError(f"Google table {t.number}: unexpected header {t.header}")
         i_id, i_shut, i_repl = 0, h.index("shutdown date"), h.index("recommended replacement")

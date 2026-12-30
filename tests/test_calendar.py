@@ -144,3 +144,27 @@ def test_google_id_with_a_note_is_split(cal):
     e = next(e for e in cal.entries if e.id == "google/gemini-live-duplex-1")
     assert e.model_id == "gemini-live-duplex-1"
     assert "Listed on the page as: gemini-live-duplex-1 (v1beta)." in e.notes
+
+
+def _google_ctx():
+    from modelbom.parsers import Ctx
+    return Ctx("google", "Gemini API", "https://ai.google.dev/gemini-api/docs/deprecations",
+               dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc), "google.tsv", "0" * 64)
+
+
+def test_google_feature_tables_are_skipped():
+    from modelbom.parsers import Table, parse_google
+    model = Table(1, "Models", ["Model", "Release date", "Shutdown date", "Recommended replacement"],
+                  rows=[["gemini-x-1", "2025-01-01", "February 1, 2027", "gemini-x-2"]], raw=["1\tgemini-x-1"],
+                  span_origin=[None])
+    feature = Table(2, "Features", ["Feature or field", "Deprecation date", "Removal date", "Recommended replacement"],
+                    rows=[["thinking_budget", "2026-12-01", "2027-03-01", "thinking_level"]], raw=["2\tthinking_budget"])
+    ids = [e.model_id for e in parse_google({1: model, 2: feature}, _google_ctx())]
+    assert ids == ["gemini-x-1"]
+
+
+def test_google_unknown_table_still_fails():
+    from modelbom.parsers import Table, parse_google
+    odd = Table(3, "Odd", ["Something", "Else"], rows=[["a", "b"]], raw=["3\ta"])
+    with pytest.raises(ValueError, match="unexpected header"):
+        parse_google({3: odd}, _google_ctx())
