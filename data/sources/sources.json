@@ -21,9 +21,9 @@
     "key": "google",
     "platform": "Gemini API",
     "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "retrieved_at": "2026-12-20T09:28:45Z",
+    "retrieved_at": "2027-01-02T10:29:52Z",
     "snapshot": "google.tsv",
-    "sha256_at_capture": "6b0c9ebecbd720a2d29d8657eca9ef0e3e3b76995c20feea6262cb13b9502ea0",
+    "sha256_at_capture": "ac8742fc7b3f755915968c06dd28cb1187ad65d1108b63e9c6ba52a3bc0fd1db",
     "method": "scripts/refresh.py in GitHub Actions (Playwright + scripts/extract_tables.js)"
   },
   {
